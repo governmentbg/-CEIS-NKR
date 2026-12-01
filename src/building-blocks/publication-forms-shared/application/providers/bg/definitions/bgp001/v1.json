@@ -1,0 +1,4497 @@
+{
+    "formKey": "bg:bgp001",
+    "version": "v1",
+    "title": "Национално обявление за откриване на процедура за определяне на концесионер",
+    "nodes": [
+        {
+            "id": "grantor.type",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концедент е",
+                "en": "The grantor is"
+            },
+            "options": [
+                {
+                    "value": "minister",
+                    "label": {
+                        "bg": "Министър",
+                        "en": "Minister"
+                    }
+                },
+                {
+                    "value": "mayor",
+                    "label": {
+                        "bg": "Кмет на община",
+                        "en": "Mayor of a municipality"
+                    }
+                },
+                {
+                    "value": "jointConcessionAuthority",
+                    "label": {
+                        "bg": "Министър или кмет на община в качеството на орган, определен със споразумение за съвместна концесия",
+                        "en": "A minister or a mayor of a municipality acting as the authority designated by a joint concession agreement"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            },
+            "bindingSourceId": "procedure.grantorTypeCode"
+        },
+        {
+            "id": "grantor.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Наименование на концедента",
+                "en": "Grantor name"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            },
+            "bindingSourceId": "procedure.concedentName"
+        },
+        {
+            "id": "grantor.jointAuthorities.authority",
+            "fieldType": "text",
+            "label": {
+                "bg": "Орган",
+                "en": "Authority"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "grantor.jointAuthorities.authorityType",
+            "fieldType": "text",
+            "label": {
+                "bg": "Вид на органа",
+                "en": "Authority type"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "grantor.address.settlement",
+            "fieldType": "text",
+            "label": {
+                "bg": "Град/село",
+                "en": "Town/village"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "grantor.address.nutsCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Код по NUTS",
+                "en": "NUTS code"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 20
+            }
+        },
+        {
+            "id": "grantor.address.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 10
+            }
+        },
+        {
+            "id": "grantor.address.streetAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Улица/номер",
+                "en": "Street/number"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "grantor.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронен адрес (електронна поща)",
+                "en": "Email address (electronic mail)"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+"
+            }
+        },
+        {
+            "id": "grantor.website",
+            "fieldType": "url",
+            "label": {
+                "bg": "Интернет адрес (интернет страница)",
+                "en": "Internet address (website)"
+            },
+            "constraints": {
+                "maxLength": 400
+            }
+        },
+        {
+            "id": "grantor.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "grantor.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "additionalInformationOffice.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Наименование на службата",
+                "en": "Office name"
+            },
+            "pointNumber": "1.3.1",
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "additionalInformationOffice.addressType",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Адрес",
+                "en": "Address"
+            },
+            "pointNumber": "1.3.2",
+            "options": [
+                {
+                    "value": "sameAsGrantor",
+                    "label": {
+                        "bg": "Адресът на службата съвпада с този по т. 1.2",
+                        "en": "The office address is the same as the one in point 1.2"
+                    }
+                },
+                {
+                    "value": "different",
+                    "label": {
+                        "bg": "Адресът на службата е различен от този по т. 1.2",
+                        "en": "The office address differs from the one in point 1.2"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "additionalInformationOffice.address.settlement",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Град/село",
+                "en": "Town/village"
+            },
+            "nomenclature": {
+                "source": "settlement"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "additionalInformationOffice.address.nutsCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Код по NUTS",
+                "en": "NUTS code"
+            },
+            "nomenclature": {
+                "source": "nuts"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "additionalInformationOffice.address.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "constraints": {
+                "required": true,
+                "pattern": "\\d{4}"
+            }
+        },
+        {
+            "id": "additionalInformationOffice.address.streetAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Улица/номер",
+                "en": "Street/number"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "additionalInformationOffice.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронен адрес (електронна поща)",
+                "en": "Email address (electronic mail)"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+"
+            }
+        },
+        {
+            "id": "additionalInformationOffice.website",
+            "fieldType": "url",
+            "label": {
+                "bg": "Интернет адрес (интернет страница)",
+                "en": "Internet address (website)"
+            },
+            "constraints": {
+                "maxLength": 400
+            }
+        },
+        {
+            "id": "additionalInformationOffice.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "additionalInformationOffice.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "communicationMeans.electronic",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Електронни средства",
+                "en": "Electronic means"
+            }
+        },
+        {
+            "id": "communicationMeans.electronic.emailFromGrantor",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "електронния адрес (електронната поща), посочен в т. 1.2",
+                "en": "the email address given in point 1.2"
+            }
+        },
+        {
+            "id": "communicationMeans.electronic.emailFromAdditionalOffice",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "електронния адрес (електронната поща), посочен в т. 1.3.2",
+                "en": "the email address given in point 1.3.2"
+            }
+        },
+        {
+            "id": "communicationMeans.electronic.otherEmailSelected",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "електронен адрес (електронна поща)",
+                "en": "e-mail address"
+            }
+        },
+        {
+            "id": "communicationMeans.electronic.otherEmail",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Друг електронен адрес",
+                "en": "Another email address"
+            },
+            "constraints": {
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+",
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "communicationMeans.electronic.otherEmailSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "communicationMeans.electronic.otherEmailSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "communicationMeans.postal",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Пощенска услуга",
+                "en": "Postal service"
+            }
+        },
+        {
+            "id": "communicationMeans.postal.addressFromGrantor",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "адреса, посочен в т. 1.2",
+                "en": "the address given in point 1.2"
+            }
+        },
+        {
+            "id": "communicationMeans.postal.addressFromAdditionalOffice",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "адреса, посочен в т. 1.3.2",
+                "en": "the address given in point 1.3.2"
+            }
+        },
+        {
+            "id": "communicationMeans.postal.otherAddressSelected",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "друг адрес",
+                "en": "another address"
+            }
+        },
+        {
+            "id": "communicationMeans.postal.otherAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Друг адрес за пощенска услуга",
+                "en": "Another address for the postal service"
+            },
+            "constraints": {
+                "maxLength": 500,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "communicationMeans.postal.otherAddressSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "communicationMeans.postal.otherAddressSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "communicationMeans.handDelivery",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Връчване срещу подпис",
+                "en": "Delivery against signature"
+            }
+        },
+        {
+            "id": "communicationElectronicRequirements",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Изисквания и условия, свързани с използването на електронни средства за комуникация",
+                "en": "Requirements and conditions for the use of electronic means of communication"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "concessionName",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Наименование на концесията",
+                "en": "Concession name"
+            },
+            "constraints": {
+                "maxLength": 1000
+            },
+            "bindingSourceId": "procedure.concessionName"
+        },
+        {
+            "id": "concessionSubject.type",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Предмет на концесията",
+                "en": "Concession subject"
+            },
+            "options": [
+                {
+                    "value": "construction",
+                    "label": {
+                        "bg": "Концесия за строителство",
+                        "en": "Works concession"
+                    }
+                },
+                {
+                    "value": "services",
+                    "label": {
+                        "bg": "Концесия за услуги",
+                        "en": "Services concession"
+                    }
+                },
+                {
+                    "value": "legacyUseZk2018",
+                    "label": {
+                        "bg": "Концесия за ползване",
+                        "en": "Use concession"
+                    },
+                    "printOnly": true
+                }
+            ],
+            "bindingSourceId": "procedure.concessionSubjectTypeCode"
+        },
+        {
+            "id": "concessionSubject.construction.includesConstructionExecution",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Изпълнение или едновременно проектиране и изпълнение на строеж",
+                "en": "Execution, or design and execution, of a work"
+            },
+            "bindingSourceId": "procedure.constructionIncludesConstructionExecution"
+        },
+        {
+            "id": "concessionSubject.construction.includesReconstructionOrMajorRepair",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Изпълнение или едновременно проектиране и изпълнение на строителни и монтажни работи и дейности, посочени в приложение № 1 към Закона за концесиите, чрез които съществуващ строеж се реконструира, преустройва или му се извършва основен ремонт",
+                "en": "Execution, or design and execution, of the construction and installation works and activities listed in Annex 1 to the Concessions Act by which an existing work is reconstructed, converted or overhauled"
+            },
+            "bindingSourceId": "procedure.constructionIncludesReconstructionOrMajorRepair"
+        },
+        {
+            "id": "concessionSubject.construction.includesCurrentRepairAndMaintenance",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Изпълнение на строителни и монтажни работи за извършване на текущи ремонти и за поддържане на съществуващ строеж в експлоатационна годност",
+                "en": "Execution of construction and installation works for routine repairs and for keeping an existing work fit for use"
+            },
+            "bindingSourceId": "procedure.constructionIncludesCurrentRepairAndMaintenance"
+        },
+        {
+            "id": "concessionSubject.construction.includesServicesManagement",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Предоставяне и управление на услуги (концесия по чл. 10, ал. 1 от Закона за концесиите)",
+                "en": "Provision and management of services (a concession under Art. 10(1) of the Concessions Act)"
+            },
+            "bindingSourceId": "procedure.constructionIncludesServicesManagement"
+        },
+        {
+            "id": "concessionSubject.construction.includesEconomicActivities",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Извършване на една или повече стопански дейности с обекта на концесията",
+                "en": "Carrying out one or more economic activities with the concession object"
+            },
+            "bindingSourceId": "procedure.constructionIncludesEconomicActivities"
+        },
+        {
+            "id": "concessionSubject.services.includesWorksArt7_2_3",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Възлагане на строителство по чл. 7, ал. 2, т. 3 от Закона за концесиите",
+                "en": "Award of works under Art. 7(2)(3) of the Concessions Act"
+            },
+            "bindingSourceId": "procedure.servicesIncludesWorksArt723"
+        },
+        {
+            "id": "concessionSubject.services.includesSocialOrSpecificServices",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Социални и други специфични услуги по приложение № 3 от Закона за концесиите",
+                "en": "Social and other specific services under Annex 3 to the Concessions Act"
+            },
+            "bindingSourceId": "procedure.servicesIncludesSocialOrSpecificServices"
+        },
+        {
+            "id": "concessionSubject.services.includesEconomicActivities",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Извършване на една или повече стопански дейности с обекта на концесията",
+                "en": "Carrying out one or more economic activities with the concession object"
+            },
+            "bindingSourceId": "procedure.servicesIncludesEconomicActivities"
+        },
+        {
+            "id": "isSectoralActivity",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Включените в предмета на концесията строителство и/или услуги са предназначени за извършване на една или повече дейности по приложение № 2 от Закона за концесиите (секторни дейности)",
+                "en": "The construction and/or services included in the subject of the concession are intended for performing one or more activities under Annex No. 2 to the Concessions Act (sector activities)"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "bindingSourceId": "procedure.isSectoralActivityCode"
+        },
+        {
+            "id": "isReservedConcession",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концесията е запазена",
+                "en": "The concession is reserved"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "bindingSourceId": "procedure.isReservedConcessionCode"
+        },
+        {
+            "id": "concessionSubject.shortDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Кратко описание на предмета на концесията",
+                "en": "Short description of the concession subject"
+            },
+            "bindingSourceId": "procedure.subjectShortDescription"
+        },
+        {
+            "id": "concessionSubject.mainCpvCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Основен CPV код",
+                "en": "Main CPV code"
+            },
+            "pointNumber": "2.2.4.1",
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "bindingSourceId": "procedure.cpvMain"
+        },
+        {
+            "id": "concessionSubject.additionalCpvCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Допълнителен CPV код",
+                "en": "Additional CPV code"
+            },
+            "nomenclature": {
+                "source": "cpv"
+            }
+        },
+        {
+            "id": "concessionObject.locations.settlement",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Населено място",
+                "en": "Settlement"
+            },
+            "pointNumber": "2.2.5.1.1",
+            "nomenclature": {
+                "source": "settlement",
+                "cascadeFromNodeId": "concessionObject.locations.municipality"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "concessionObject.locations.municipality",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Община",
+                "en": "Municipality"
+            },
+            "pointNumber": "2.2.5.1.2",
+            "nomenclature": {
+                "source": "municipality"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "concessionObject.locations.nutsCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Код по NUTS",
+                "en": "NUTS code"
+            },
+            "pointNumber": "2.2.5.1.3",
+            "nomenclature": {
+                "source": "nuts"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "concessionObject.locations.identifier",
+            "fieldType": "text",
+            "label": {
+                "bg": "Идентификатор",
+                "en": "Identifier"
+            },
+            "pointNumber": "2.2.5.1.4",
+            "constraints": {
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "concessionObject.shortDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Кратко описание на обекта",
+                "en": "Short description of the object"
+            },
+            "pointNumber": "2.2.5.2",
+            "bindingSourceId": "procedure.objectShortDescription"
+        },
+        {
+            "id": "concessionTerritory.shortDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Кратко описание на територията",
+                "en": "Short description of the territory"
+            },
+            "pointNumber": "2.2.5.3.1",
+            "constraints": {
+                "maxLength": 8000,
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionSubject.type",
+                        "absolute": false
+                    },
+                    "value": "construction"
+                }
+            },
+            "bindingSourceId": "procedure.concessionTerritory"
+        },
+        {
+            "id": "concessionTerritory.identifier",
+            "fieldType": "text",
+            "label": {
+                "bg": "Идентификатор",
+                "en": "Identifier"
+            },
+            "pointNumber": "2.2.5.3.2",
+            "constraints": {
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "estimatedConcessionValueEurExclVat",
+            "fieldType": "number",
+            "label": {
+                "bg": "Прогнозна стойност на концесията (EUR без ДДС)",
+                "en": "Estimated concession value (EUR excluding VAT)"
+            },
+            "constraints": {
+                "min": 0
+            },
+            "bindingSourceId": "procedure.estimatedValueEur"
+        },
+        {
+            "id": "concessionDuration.maxDurationMonths",
+            "fieldType": "number",
+            "label": {
+                "bg": "Максимален срок на концесията, без допустимите удължавания (месеци)",
+                "en": "Maximum term of the concession, excluding the permitted extensions (months)"
+            },
+            "pointNumber": "2.4.1",
+            "constraints": {
+                "min": 1
+            },
+            "bindingSourceId": "procedure.maxDurationMonths"
+        },
+        {
+            "id": "concessionDuration.canChangeByOffer",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Максималният срок на концесията може да се промени с офертата",
+                "en": "The maximum term of the concession may be changed by the offer"
+            },
+            "pointNumber": "2.4.2",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "bindingSourceId": "procedure.durationCanChangeByOfferCode"
+        },
+        {
+            "id": "concessionDuration.hasReviewClauseExtensions",
+            "fieldType": "radio",
+            "label": {
+                "bg": "С клауза за преразглеждане са предвидени удължавания на срока на концесията в съответствие с чл. 34, ал. 2 от Закона за концесиите",
+                "en": "A review clause provides for extensions of the term of the concession in accordance with Art. 34(2) of the Concessions Act"
+            },
+            "pointNumber": "2.4.3",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "concessionDuration.extensionTotalMonths",
+            "fieldType": "number",
+            "label": {
+                "bg": "Прогнозен общ срок на всички допустими удължавания на срока на концесията (месеци)",
+                "en": "Estimated total duration of all permitted extensions of the term of the concession (months)"
+            },
+            "constraints": {
+                "min": 1,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionDuration.hasReviewClauseExtensions",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionDuration.hasReviewClauseExtensions",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "concessionEstimatedStartDate",
+            "fieldType": "date",
+            "label": {
+                "bg": "Начална дата на концесията (прогнозна)",
+                "en": "Start date of the concession (estimated)"
+            }
+        },
+        {
+            "id": "economicBalanceRisk",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Обстоятелства от фактически или правен характер, настъпването или изменението на които може да доведе до нарушаване на икономическия баланс",
+                "en": "Circumstances of a factual or legal nature whose occurrence or change may lead to a disruption of the economic balance"
+            },
+            "pointNumber": "2.6.1",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "noOtherThanArt123_2",
+                    "label": {
+                        "bg": "Не се предвиждат обстоятелства, различни от изброените в чл. 123, ал. 2 от Закона за концесиите",
+                        "en": "No circumstances other than those listed in Art. 123(2) of the Concessions Act are envisaged"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "economicBalanceRisk.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Описание на обстоятелствата",
+                "en": "Description of the circumstances"
+            },
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "economicBalanceRisk",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "economicBalanceRisk",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "environmentalSocialLabourObligations",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Приложими задължения в областта на екологичното, социалното и трудовото законодателство, установени с националното законодателство, правото на Европейския съюз, колективни споразумения или с международните конвенции в социалната област и в областта на околната среда по приложение № 5 към чл. 60, ал. 2, т. 4, б. „б“ от Закона за концесиите",
+                "en": "Applicable obligations in the field of environmental, social and labour law established by national law, European Union law, collective agreements or the international social and environmental conventions listed in Annex No. 5 to Art. 60(2)(4)(b) of the Concessions Act"
+            },
+            "pointNumber": "2.6.2",
+            "constraints": {
+                "required": true,
+                "maxLength": 20000
+            }
+        },
+        {
+            "id": "securityAndPublicInterestObligations",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Задължения, свързани с националната сигурност и отбраната на страната, живота и здравето на гражданите, околната среда, защитените територии, зони и обекти и обществения ред",
+                "en": "Obligations relating to national security and the defence of the country, the life and health of citizens, the environment, protected areas, zones and sites, and public order"
+            },
+            "pointNumber": "2.6.3",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не се предвиждат",
+                        "en": "None envisaged"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "securityAndPublicInterestObligations.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Описание на задълженията",
+                "en": "Description of the obligations"
+            },
+            "constraints": {
+                "maxLength": 8000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "securityAndPublicInterestObligations",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "securityAndPublicInterestObligations",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "insuranceObligations",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Задължения за застраховане на обекта на концесията",
+                "en": "Obligations to insure the concession object"
+            },
+            "pointNumber": "2.6.4",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "insuranceObligations.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Описание на задълженията за застраховане",
+                "en": "Description of the insurance obligations"
+            },
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "insuranceObligations",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "insuranceObligations",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "mainServicesEstimatedPrices.serviceName",
+            "fieldType": "text",
+            "label": {
+                "bg": "Услуга",
+                "en": "Service"
+            },
+            "pointNumber": "2.6.5.1",
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "mainServicesEstimatedPrices.cpvCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "CPV код",
+                "en": "CPV code"
+            },
+            "pointNumber": "2.6.5.1.1",
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "mainServicesEstimatedPrices.estimatedPriceEurExclVat",
+            "fieldType": "number",
+            "label": {
+                "bg": "Прогнозна цена (EUR без ДДС)",
+                "en": "Estimated price (EUR excluding VAT)"
+            },
+            "pointNumber": "2.6.5.1.2",
+            "constraints": {
+                "required": true,
+                "min": 0
+            }
+        },
+        {
+            "id": "otherImplementationConditions",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Други условия за осъществяване (изпълнение) на концесията",
+                "en": "Other conditions for the performance (implementation) of the concession"
+            },
+            "pointNumber": "2.6.6",
+            "constraints": {
+                "maxLength": 20000
+            }
+        },
+        {
+            "id": "mainContractRightsAndObligations",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Основни права и задължения по концесионния договор, извън посочените в т. 2.6.2. – 2.6.4. задължения",
+                "en": "Main rights and obligations under the concession contract, other than the obligations given in points 2.6.2. – 2.6.4."
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "subcontractingConditions",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Условия относно възлагането от концесионера на договори за подизпълнение",
+                "en": "Conditions on the concessionaire awarding subcontracts"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не се предвиждат",
+                        "en": "None envisaged"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "subcontractingConditions.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Описание на условията за подизпълнение",
+                "en": "Description of the subcontracting conditions"
+            },
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "subcontractingConditions",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "subcontractingConditions",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "leasingAllowed",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Обектът на концесията може да се отдава под наем от концесионера",
+                "en": "The object of the concession may be leased by the concessionaire"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не се предвиждат",
+                        "en": "Not provided for"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "leasingConditions.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Описание на условията и/или забраните",
+                "en": "Description of the conditions and/or prohibitions"
+            },
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "leasingAllowed",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "leasingAllowed",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "performanceGuarantees",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Гаранции за изпълнение на задълженията",
+                "en": "Performance guarantees"
+            },
+            "pointNumber": "2.10.1",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не се предвиждат",
+                        "en": "None envisaged"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "performanceGuarantees.items.typeAndSecuredObligation",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Вид на гаранцията",
+                "en": "Type of guarantee"
+            },
+            "pointNumber": "2.10.1.1",
+            "constraints": {
+                "required": true,
+                "maxLength": 1000
+            }
+        },
+        {
+            "id": "performanceGuarantees.items.amountEurExclVat",
+            "fieldType": "number",
+            "label": {
+                "bg": "Размер (EUR без ДДС)",
+                "en": "Amount (EUR excluding VAT)"
+            },
+            "pointNumber": "2.10.1.1.1",
+            "constraints": {
+                "required": true,
+                "min": 0
+            }
+        },
+        {
+            "id": "performanceGuarantees.items.provisionMethod",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Начин на предоставяне",
+                "en": "Method of provision"
+            },
+            "pointNumber": "2.10.1.1.2",
+            "constraints": {
+                "required": true,
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "otherSecurities",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Други обезпечения",
+                "en": "Other securities"
+            },
+            "pointNumber": "2.10.2",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не се предвиждат",
+                        "en": "None envisaged"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "otherSecurities.items.typeAndSecuredObligation",
+            "fieldType": "text",
+            "label": {
+                "bg": "Вид на обезпечението",
+                "en": "Type of security"
+            },
+            "pointNumber": "2.10.2.1",
+            "constraints": {
+                "required": true,
+                "maxLength": 1000
+            }
+        },
+        {
+            "id": "concessionRemuneration.oneTimeFee",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Еднократно концесионно възнаграждение, дължимо към датата на влизане в сила на концесионния договор",
+                "en": "One-off concession fee payable as of the date the concession contract enters into force"
+            },
+            "pointNumber": "2.11.1",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "concessionRemuneration.oneTimeFee.amountOrFormula",
+            "fieldType": "text",
+            "label": {
+                "bg": "Размер (EUR без ДДС) или формат",
+                "en": "Amount (EUR excluding VAT) or format"
+            },
+            "constraints": {
+                "maxLength": 1000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.oneTimeFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.oneTimeFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "concessionRemuneration.oneTimeFee.paymentTerms",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Условия и ред за плащане",
+                "en": "Payment terms and procedure"
+            },
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.oneTimeFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.oneTimeFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "concessionRemuneration.oneTimeFee.canChangeByOffer",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Еднократното концесионно възнаграждение може да се промени с офертата",
+                "en": "The one-off concession fee may be changed by the offer"
+            },
+            "pointNumber": "2.11.2",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.oneTimeFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.oneTimeFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "concessionRemuneration.annualFee",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Годишно (минимално) концесионно възнаграждение",
+                "en": "Annual (minimum) concession fee"
+            },
+            "pointNumber": "2.11.3",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "concessionRemuneration.annualFee.amountOrFormula",
+            "fieldType": "text",
+            "label": {
+                "bg": "Размер (EUR без ДДС) или формат",
+                "en": "Amount (EUR excluding VAT) or formula"
+            },
+            "constraints": {
+                "maxLength": 1000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.annualFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.annualFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "concessionRemuneration.annualFee.paymentTerms",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Условия и ред за плащане за срока на концесията",
+                "en": "Payment terms and procedure for the concession duration"
+            },
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.annualFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.annualFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "concessionRemuneration.annualFee.canChangeByOffer",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Годишното концесионно възнаграждение може да се промени с офертата",
+                "en": "The annual concession fee may be changed by the offer"
+            },
+            "pointNumber": "2.11.4",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.annualFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.annualFee",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "concessionRemuneration.gracePeriod",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Максимален гратисен период, през който концесионерът се освобождава от концесионното възнаграждение",
+                "en": "Maximum grace period during which the concessionaire is exempt from the concession remuneration"
+            },
+            "pointNumber": "2.11.5",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "concessionRemuneration.gracePeriod.months",
+            "fieldType": "number",
+            "label": {
+                "bg": "Срок на гратисния период (месеци)",
+                "en": "Grace period duration (months)"
+            },
+            "constraints": {
+                "min": 1,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.gracePeriod",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionRemuneration.gracePeriod",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "grantorPaymentsToConcessionaire",
+            "fieldType": "radio",
+            "label": {
+                "bg": "С документацията за концесията са предвидени плащания от концедента към концесионера",
+                "en": "The concession documentation provides for payments from the grantor to the concessionaire"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "euFundedProject",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концесията е свързана с проект и/или програма, финансирана със средства на Европейския съюз",
+                "en": "The concession is related to a project and/or programme financed by European Union funds"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "bindingSourceId": "procedure.euFundedProjectCode"
+        },
+        {
+            "id": "euFundedProject.projectInformation",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Информация за проекта",
+                "en": "Project information"
+            },
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "euFundedProject",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "euFundedProject",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            },
+            "bindingSourceId": "procedure.euProjectInfo"
+        },
+        {
+            "id": "esifGrantSupportAvailable",
+            "fieldType": "radio",
+            "label": {
+                "bg": "За концесията е предвидена възможност за получаване на подкрепа под формата на безвъзмездна финансова помощ от Европейските структурни и инвестиционни фондове",
+                "en": "The concession provides for the possibility of receiving support in the form of grants from the European Structural and Investment Funds"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "delegatedStateActivity",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концесията включва делегирана от държавата дейност",
+                "en": "The concession includes an activity delegated by the State"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "delegatedStateActivity.activityDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Делегирана дейност",
+                "en": "Delegated activity"
+            },
+            "pointNumber": "2.15.1",
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "delegatedStateActivity",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "delegatedStateActivity",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "delegatedStateActivity.competentAuthority",
+            "fieldType": "text",
+            "label": {
+                "bg": "Компетентен държавен орган в областта на делегираната дейност",
+                "en": "Competent State authority in the field of the delegated activity"
+            },
+            "pointNumber": "2.15.2",
+            "constraints": {
+                "maxLength": 500,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "delegatedStateActivity",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "delegatedStateActivity",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "otherConcessionRequirements.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Изискване",
+                "en": "Requirement"
+            },
+            "constraints": {
+                "maxLength": 20000
+            }
+        },
+        {
+            "id": "concessionDocumentationAccess.nkrFullAccess",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Документацията за концесията е достъпна чрез неограничен и пълен пряк безплатен достъп на интернет адрес: https://www.nkr.government.bg",
+                "en": "The concession documentation is available through unrestricted, full, direct and free access at the internet address: https://www.nkr.government.bg"
+            }
+        },
+        {
+            "id": "concessionDocumentationAccess.additionalUrlSelected",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Документацията за концесията е достъпна чрез неограничен и пълен пряк безплатен достъп и на интернет адрес",
+                "en": "The concession documentation is also available through unrestricted, full, direct and free access at the internet address"
+            },
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionDocumentationAccess.nkrFullAccess",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "concessionDocumentationAccess.additionalUrl",
+            "fieldType": "url",
+            "label": {
+                "bg": "Друг интернет адрес",
+                "en": "Another website address"
+            },
+            "constraints": {
+                "maxLength": 400,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionDocumentationAccess.additionalUrlSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionDocumentationAccess.additionalUrlSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "concessionDocumentationAccess.redactedDocumentation",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Документацията, която е достъпна на интернет адрес: https://www.nkr.government.bg, съдържа заличена информация",
+                "en": "The documentation available at the internet address: https://www.nkr.government.bg contains redacted information"
+            }
+        },
+        {
+            "id": "concessionDocumentationAccess.redactedAccessDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Достъп до заличената част от документацията за концесията може да се получи по следния начин",
+                "en": "Access to the redacted part of the concession documentation may be obtained as follows"
+            },
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionDocumentationAccess.redactedDocumentation",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionDocumentationAccess.redactedDocumentation",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "submissionDeadline.date",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата",
+                "en": "Date"
+            },
+            "pointNumber": "3.2.1",
+            "bindingSourceId": "procedure.submissionDeadlineDate"
+        },
+        {
+            "id": "submissionDeadline.time",
+            "fieldType": "time",
+            "label": {
+                "bg": "Час",
+                "en": "Time"
+            },
+            "pointNumber": "3.2.2",
+            "bindingSourceId": "procedure.submissionDeadlineTime"
+        },
+        {
+            "id": "submissionDeadline.places.grantorAddress",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "На адреса, посочен в т. 1.2 от Раздел I",
+                "en": "At the address stated in point 1.2 of Section I"
+            }
+        },
+        {
+            "id": "submissionDeadline.places.additionalInformationOfficeAddress",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "На адреса, посочен в т. 1.3.2 от Раздел I",
+                "en": "At the address stated in point 1.3.2 of Section I"
+            }
+        },
+        {
+            "id": "submissionDeadline.places.otherAddressSelected",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "На адрес",
+                "en": "At the address"
+            }
+        },
+        {
+            "id": "submissionDeadline.places.otherAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Друг адрес",
+                "en": "Another address"
+            },
+            "constraints": {
+                "maxLength": 500,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "submissionDeadline.places.otherAddressSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "submissionDeadline.places.otherAddressSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "offerRequirements.minimumRequirements.technicalFunctional",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Технически и функционални изисквания",
+                "en": "Technical and functional requirements"
+            },
+            "pointNumber": "3.3.1.1",
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "offerRequirements.minimumRequirements.financialEconomic",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Финансово-икономически изисквания",
+                "en": "Financial and economic requirements"
+            },
+            "pointNumber": "3.3.1.2",
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "offerRequirements.minimumRequirements.legal",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Правни изисквания, включително относно защита на конкуренцията, относно обекта на концесията и включените в предмета на концесията строителство и/или услуги",
+                "en": "Legal requirements, including on the protection of competition, on the object of the concession and on the construction and/or services included in the subject of the concession"
+            },
+            "pointNumber": "3.3.1.3",
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "offerRequirements.offersWithVariants",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Офертите може да се представят във варианти",
+                "en": "Offers may be submitted in variants"
+            },
+            "pointNumber": "3.3.2.1",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "offerRequirements.otherRequirements.item",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Изискване",
+                "en": "Requirement"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "participationConditions.professionalOrTradeRegister",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Участникът трябва да е вписан в следния регистър",
+                "en": "The participant must be entered in the following register"
+            }
+        },
+        {
+            "id": "participationConditions.professionalOrTradeRegister.registerDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Регистър",
+                "en": "Register"
+            },
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "participationConditions.professionalOrTradeRegister",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "participationConditions.professionalOrTradeRegister",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "participationConditions.specialPermissionOrMembership",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Участникът трябва да притежава специално разрешение или да членува в определена организация, когато законодателството на държавата, в която е установен, поставя такова изискване като условие за изпълнение на включена в предмета на концесията услуга или стопанска дейност",
+                "en": "The participant must hold a special permit or be a member of a particular organisation where the law of the state in which it is established imposes such a requirement as a condition for performing a service or business activity included in the subject of the concession"
+            },
+            "bindingConstant": "true"
+        },
+        {
+            "id": "participationConditions.disabledWorkersRequirement",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Най-малко 70 на сто от работниците и служителите на участника да са хора с увреждания или хора в неравностойно положение",
+                "en": "At least 70 per cent of the participant's workers and employees are persons with disabilities or disadvantaged persons"
+            },
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "isReservedConcession",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            },
+            "bindingConstant": "true"
+        },
+        {
+            "id": "participationConditions.licenseOrRegistrationConditions",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Участникът трябва да отговаря на следните изисквания, при които може да бъде издаден лиценз/да бъде извършена регистрация",
+                "en": "The participant must meet the following requirements under which a licence may be issued or a registration made"
+            }
+        },
+        {
+            "id": "participationConditions.licenseOrRegistrationConditions.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Условия за лиценз/регистрация",
+                "en": "Licence or registration conditions"
+            },
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "participationConditions.licenseOrRegistrationConditions",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "participationConditions.licenseOrRegistrationConditions",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "capabilityRequirements.professionalCapabilities.minimumLevel",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Минимално ниво за изпълнение на изискванията",
+                "en": "Minimum level for meeting the requirements"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "capabilityRequirements.professionalCapabilities.evidenceDocuments",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Документи за доказване на изискваното минимално ниво",
+                "en": "Documents proving the required minimum level"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "capabilityRequirements.technicalCapabilities.minimumLevel",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Минимално ниво за изпълнение на изискванията",
+                "en": "Minimum level for meeting the requirements"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "capabilityRequirements.technicalCapabilities.evidenceDocuments",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Документи за доказване на изискваното минимално ниво",
+                "en": "Documents proving the required minimum level"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "capabilityRequirements.financialEconomicStanding.minimumLevel",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Минимално ниво за изпълнение на изискванията",
+                "en": "Minimum level for meeting the requirements"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "capabilityRequirements.financialEconomicStanding.evidenceDocuments",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Документи за доказване на изискваното минимално ниво",
+                "en": "Documents proving the required minimum level"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "awardCriteria.criterion",
+            "fieldType": "text",
+            "label": {
+                "bg": "Критерий",
+                "en": "Criterion"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "awardCriteria.relativeWeight",
+            "fieldType": "number",
+            "label": {
+                "bg": "Относителна тежест",
+                "en": "Relative weighting"
+            },
+            "constraints": {
+                "required": true,
+                "min": 0,
+                "max": 100
+            }
+        },
+        {
+            "id": "contractSigningSubject.publicPrivateCompany",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Публично-частно дружество по чл. 22 от Закона за концесиите",
+                "en": "Public-private company under Art. 22 of the Concessions Act"
+            },
+            "pointNumber": "3.7.1",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "contractSigningSubject.publicPrivateCompany.shareDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Размер на дела на публичния и на частния съдружник в капитала на публично-частното дружество",
+                "en": "Share of the public and the private partner in the capital of the public-private company"
+            },
+            "pointNumber": "3.7.1.1",
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "contractSigningSubject.publicPrivateCompany",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "contractSigningSubject.publicPrivateCompany",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "contractSigningSubject.publicPrivateCompany.contributionsDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Вид и размер на вноските, с които публичният и частният съдружник участват в капитала",
+                "en": "Type and amount of the contributions by which the public and the private partner participate in the capital"
+            },
+            "pointNumber": "3.7.1.2",
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "contractSigningSubject.publicPrivateCompany",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "contractSigningSubject.publicPrivateCompany",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "contractSigningSubject.publicPrivateCompany.publicPartnerNonCashContribution",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Непарична вноска, с която публичният съдружник участва в капитала, когато такава е предвидена",
+                "en": "Non-cash contribution by which the public partner participates in the capital, where one is envisaged"
+            },
+            "pointNumber": "3.7.1.3",
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "contractSigningSubject.publicPrivateCompany",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "contractSigningSubject.publicPrivateCompany",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "contractSigningSubject.publicPrivateCompany.financingConditions",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Условия за финансиране дейността на дружеството",
+                "en": "Conditions for financing the company's activity"
+            },
+            "pointNumber": "3.7.1.4",
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "contractSigningSubject.publicPrivateCompany",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "contractSigningSubject.publicPrivateCompany",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "contractSigningSubject.publicPrivateCompany.controlChangeNotificationProcedure",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Ред за уведомяване на публичния съдружник при промяна на контрола на частния съдружник и последиците от промяната",
+                "en": "Procedure for notifying the public partner of a change of control of the private partner and the consequences of the change"
+            },
+            "pointNumber": "3.7.1.5",
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "contractSigningSubject.publicPrivateCompany",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "contractSigningSubject.publicPrivateCompany",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "contractSigningSubject.projectCompanyForGroup",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Проектно дружество, когато участникът, определен за концесионер, е група от икономически оператори",
+                "en": "Project company, where the participant selected as concessionaire is a group of economic operators"
+            },
+            "pointNumber": "3.7.2",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "yesIfOffered",
+                    "label": {
+                        "bg": "Да, ако това е предложено с офертата в съответствие с чл. 21, ал. 3 от Закона за концесиите",
+                        "en": "Yes, if this is proposed in the tender in accordance with Art. 21(3) of the Concessions Act"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "contractSigningSubject.projectCompanyIfOfferedByParticipant",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Проектно дружество, когато участникът, определен за концесионер, е посочил това с офертата си",
+                "en": "Project company, where the participant selected as concessionaire has stated so in its tender"
+            },
+            "pointNumber": "3.7.3",
+            "bindingConstant": "true"
+        },
+        {
+            "id": "reviewInformation.reviewBody.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Наименование на органа по обжалване",
+                "en": "Name of the review body"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.country",
+            "fieldType": "text",
+            "label": {
+                "bg": "Държава",
+                "en": "Country"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 100
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 10
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.settlement",
+            "fieldType": "text",
+            "label": {
+                "bg": "Населено място",
+                "en": "Settlement"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.streetAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Адрес",
+                "en": "Address"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.website",
+            "fieldType": "url",
+            "label": {
+                "bg": "Интернет страница",
+                "en": "Website"
+            },
+            "constraints": {
+                "maxLength": 400
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронна поща",
+                "en": "E-mail"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+"
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "reviewInformation.deadlineInformationOffice",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Информация за службата, от която може да бъде получена информация относно сроковете за подаване на жалби",
+                "en": "Information on the service from which information on the deadlines for lodging appeals may be obtained"
+            },
+            "pointNumber": "3.8.2",
+            "options": [
+                {
+                    "value": "grantorAddress",
+                    "label": {
+                        "bg": "На адреса, посочен в т. 1.2 от Раздел I",
+                        "en": "At the address stated in point 1.2 of Section I"
+                    }
+                },
+                {
+                    "value": "additionalInformationOfficeAddress",
+                    "label": {
+                        "bg": "На адреса, посочен в т. 1.3 от Раздел I",
+                        "en": "At the address stated in point 1.3 of Section I"
+                    }
+                },
+                {
+                    "value": "otherAddressSelected",
+                    "label": {
+                        "bg": "На адрес",
+                        "en": "At the address"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "reviewInformation.deadlineInformationOffice.otherAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Друг адрес",
+                "en": "Another address"
+            },
+            "constraints": {
+                "maxLength": 500,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "reviewInformation.deadlineInformationOffice",
+                        "absolute": false
+                    },
+                    "value": "otherAddressSelected"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "reviewInformation.deadlineInformationOffice",
+                        "absolute": false
+                    },
+                    "value": "otherAddressSelected"
+                }
+            }
+        },
+        {
+            "id": "reviewInformation.communicationWithGrantor",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Средства за комуникация с концедента във връзка с обжалването",
+                "en": "Means of communication with the grantor regarding the review"
+            },
+            "pointNumber": "3.8.3",
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "reviewInformation.appealDeadline",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Срок за подаване на жалба",
+                "en": "Deadline for lodging an appeal"
+            },
+            "pointNumber": "3.8.4",
+            "constraints": {
+                "required": true,
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "approvalDecision.number",
+            "fieldType": "text",
+            "label": {
+                "bg": "Номер на решението",
+                "en": "Decision number"
+            },
+            "bindingSourceId": "openingDecision.decisionNumber"
+        },
+        {
+            "id": "approvalDecision.date",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата на решението",
+                "en": "Decision date"
+            },
+            "bindingSourceId": "openingDecision.decisionDate"
+        },
+        {
+            "id": "otherRelevantInformation",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Друга информация от значение за концесията",
+                "en": "Other information relevant to the concession"
+            },
+            "constraints": {
+                "maxLength": 10000
+            }
+        },
+        {
+            "id": "stateGazetteSubmissionDate",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата на изпращане на обявлението за публикуване в Държавен вестник",
+                "en": "Date the notice was sent for publication in the State Gazette"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.correctedNoticeVersionIdentifier",
+            "fieldType": "text",
+            "hidden": true,
+            "label": {
+                "bg": "Идентификатор на версията на коригираното обявление",
+                "en": "Version identifier of the corrected notice"
+            }
+        }
+    ],
+    "sections": [
+        {
+            "id": "1",
+            "label": {
+                "bg": "Административна информация за концедента",
+                "en": "Administrative information about the grantor"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "1.1",
+                        "label": {
+                            "bg": "Концедент",
+                            "en": "Grantor"
+                        },
+                        "children": [
+                            {
+                                "node": "grantor.type"
+                            },
+                            {
+                                "node": "grantor.name"
+                            },
+                            {
+                                "section": {
+                                    "id": "grantor.jointAuthorities",
+                                    "label": {
+                                        "bg": "Органи по споразумението за съвместна концесия",
+                                        "en": "Authorities under the joint concession agreement"
+                                    },
+                                    "repeatable": true,
+                                    "readOnly": true,
+                                    "bindings": [
+                                        {
+                                            "nodeId": "grantor.jointAuthorities.authority",
+                                            "sourceId": "procedure.jointAuthorityNames"
+                                        },
+                                        {
+                                            "nodeId": "grantor.jointAuthorities.authorityType",
+                                            "sourceId": "procedure.jointAuthorityTypes"
+                                        }
+                                    ],
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "grantor.type",
+                                            "absolute": false
+                                        },
+                                        "value": "jointConcessionAuthority"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "grantor.jointAuthorities.authority"
+                                        },
+                                        {
+                                            "node": "grantor.jointAuthorities.authorityType"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "1.2",
+                        "label": {
+                            "bg": "Адрес на концедента",
+                            "en": "Grantor address"
+                        },
+                        "children": [
+                            {
+                                "node": "grantor.address.settlement"
+                            },
+                            {
+                                "node": "grantor.address.nutsCode"
+                            },
+                            {
+                                "node": "grantor.address.postalCode"
+                            },
+                            {
+                                "node": "grantor.address.streetAddress"
+                            },
+                            {
+                                "node": "grantor.email"
+                            },
+                            {
+                                "node": "grantor.website"
+                            },
+                            {
+                                "node": "grantor.phone"
+                            },
+                            {
+                                "node": "grantor.fax"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "1.3",
+                        "label": {
+                            "bg": "Служба, от която може да се получи допълнителна информация",
+                            "en": "Office from which further information may be obtained"
+                        },
+                        "children": [
+                            {
+                                "node": "additionalInformationOffice.name"
+                            },
+                            {
+                                "node": "additionalInformationOffice.addressType"
+                            },
+                            {
+                                "section": {
+                                    "id": "additionalInformationOffice.address",
+                                    "label": {
+                                        "bg": "Различен адрес на службата",
+                                        "en": "Different office address"
+                                    },
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "additionalInformationOffice.addressType",
+                                            "absolute": false
+                                        },
+                                        "value": "different"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "additionalInformationOffice.address.settlement"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.address.nutsCode"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.address.postalCode"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.address.streetAddress"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.email"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.website"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.phone"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.fax"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "1.4",
+                        "label": {
+                            "bg": "Средства за комуникация. Обменът на информация от концедента и комисията за провеждане на процедурата за определяне на концесионер с икономическите оператори при провеждането на процедурата се осъществява чрез:",
+                            "en": "Means of communication. The exchange of information between the grantor and the commission conducting the concessionaire selection procedure and the economic operators during the procedure is carried out via:"
+                        },
+                        "children": [
+                            {
+                                "node": "communicationMeans.electronic"
+                            },
+                            {
+                                "section": {
+                                    "id": "communicationMeans.electronic.channels",
+                                    "label": {
+                                        "bg": "Електронни средства, чрез",
+                                        "en": "Electronic means, via"
+                                    },
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "communicationMeans.electronic",
+                                            "absolute": false
+                                        },
+                                        "value": "true"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "communicationMeans.electronic.emailFromGrantor"
+                                        },
+                                        {
+                                            "node": "communicationMeans.electronic.emailFromAdditionalOffice"
+                                        },
+                                        {
+                                            "node": "communicationMeans.electronic.otherEmailSelected"
+                                        },
+                                        {
+                                            "node": "communicationMeans.electronic.otherEmail"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "communicationMeans.postal"
+                            },
+                            {
+                                "section": {
+                                    "id": "communicationMeans.postal.channels",
+                                    "label": {
+                                        "bg": "Пощенска услуга, на",
+                                        "en": "Postal service, to"
+                                    },
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "communicationMeans.postal",
+                                            "absolute": false
+                                        },
+                                        "value": "true"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "communicationMeans.postal.addressFromGrantor"
+                                        },
+                                        {
+                                            "node": "communicationMeans.postal.addressFromAdditionalOffice"
+                                        },
+                                        {
+                                            "node": "communicationMeans.postal.otherAddressSelected"
+                                        },
+                                        {
+                                            "node": "communicationMeans.postal.otherAddress"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "communicationMeans.handDelivery"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "1.5",
+                        "label": {
+                            "bg": "Изисквания и условия, свързани с използването на електронни средства за комуникация",
+                            "en": "Requirements and conditions for the use of electronic means of communication"
+                        },
+                        "children": [
+                            {
+                                "node": "communicationElectronicRequirements"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "2",
+            "label": {
+                "bg": "Информация за концесията",
+                "en": "Concession information"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "2-a",
+                        "label": {
+                            "bg": "Предмет и обект",
+                            "en": "Subject and object"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "2.1",
+                                    "label": {
+                                        "bg": "Наименование на концесията",
+                                        "en": "Concession name"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "concessionName"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.2",
+                                    "label": {
+                                        "bg": "Предмет и обект на концесията",
+                                        "en": "Subject and object of the concession"
+                                    },
+                                    "children": [
+                                        {
+                                            "section": {
+                                                "id": "2.2.1",
+                                                "label": {
+                                                    "bg": "Предмет на концесията",
+                                                    "en": "Concession subject"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "concessionSubject.type"
+                                                    },
+                                                    {
+                                                        "section": {
+                                                            "id": "concessionSubject.construction",
+                                                            "label": {
+                                                                "bg": "Концесията включва",
+                                                                "en": "The concession includes"
+                                                            },
+                                                            "visibleWhen": {
+                                                                "op": "eq",
+                                                                "field": {
+                                                                    "id": "concessionSubject.type",
+                                                                    "absolute": false
+                                                                },
+                                                                "value": "construction"
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "node": "concessionSubject.construction.includesConstructionExecution"
+                                                                },
+                                                                {
+                                                                    "node": "concessionSubject.construction.includesReconstructionOrMajorRepair"
+                                                                },
+                                                                {
+                                                                    "node": "concessionSubject.construction.includesCurrentRepairAndMaintenance"
+                                                                },
+                                                                {
+                                                                    "node": "concessionSubject.construction.includesServicesManagement"
+                                                                },
+                                                                {
+                                                                    "node": "concessionSubject.construction.includesEconomicActivities"
+                                                                }
+                                                            ]
+                                                        }
+                                                    },
+                                                    {
+                                                        "section": {
+                                                            "id": "concessionSubject.services",
+                                                            "label": {
+                                                                "bg": "Концесията включва",
+                                                                "en": "The concession includes"
+                                                            },
+                                                            "visibleWhen": {
+                                                                "op": "eq",
+                                                                "field": {
+                                                                    "id": "concessionSubject.type",
+                                                                    "absolute": false
+                                                                },
+                                                                "value": "services"
+                                                            },
+                                                            "children": [
+                                                                {
+                                                                    "node": "concessionSubject.services.includesWorksArt7_2_3"
+                                                                },
+                                                                {
+                                                                    "node": "concessionSubject.services.includesSocialOrSpecificServices"
+                                                                },
+                                                                {
+                                                                    "node": "concessionSubject.services.includesEconomicActivities"
+                                                                }
+                                                            ]
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "2.2.2",
+                                                "label": {
+                                                    "bg": "Включените в предмета на концесията строителство и/или услуги са предназначени за извършване на една или повече дейности по приложение № 2 от Закона за концесиите (секторни дейности)",
+                                                    "en": "The construction and/or services included in the subject of the concession are intended for performing one or more activities under Annex No. 2 to the Concessions Act (sector activities)"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "isSectoralActivity"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "2.2.3",
+                                                "label": {
+                                                    "bg": "Концесията е запазена",
+                                                    "en": "The concession is reserved"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "isReservedConcession"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "2.2.4",
+                                                "label": {
+                                                    "bg": "Кратко описание на предмета на концесията",
+                                                    "en": "Short description of the concession subject"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "concessionSubject.shortDescription"
+                                                    },
+                                                    {
+                                                        "node": "concessionSubject.mainCpvCode"
+                                                    },
+                                                    {
+                                                        "section": {
+                                                            "id": "concessionSubject.additionalCpvCodes",
+                                                            "label": {
+                                                                "bg": "Допълнителни CPV кодове",
+                                                                "en": "Additional CPV codes"
+                                                            },
+                                                            "pointNumber": "2.2.4.2",
+                                                            "repeatable": true,
+                                                            "bindings": [
+                                                                {
+                                                                    "nodeId": "concessionSubject.additionalCpvCode",
+                                                                    "sourceId": "procedure.cpvAdditional"
+                                                                }
+                                                            ],
+                                                            "children": [
+                                                                {
+                                                                    "node": "concessionSubject.additionalCpvCode"
+                                                                }
+                                                            ]
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "2.2.5",
+                                                "label": {
+                                                    "bg": "Обект на концесията",
+                                                    "en": "Concession object"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "section": {
+                                                            "id": "concessionObject.locations",
+                                                            "label": {
+                                                                "bg": "Местонахождение",
+                                                                "en": "Location"
+                                                            },
+                                                            "pointNumber": "2.2.5.1",
+                                                            "repeatable": true,
+                                                            "bindings": [
+                                                                {
+                                                                    "nodeId": "concessionObject.locations.settlement",
+                                                                    "sourceId": "procedure.objectLocationSettlements"
+                                                                },
+                                                                {
+                                                                    "nodeId": "concessionObject.locations.municipality",
+                                                                    "sourceId": "procedure.objectLocationMunicipalities"
+                                                                },
+                                                                {
+                                                                    "nodeId": "concessionObject.locations.nutsCode",
+                                                                    "sourceId": "procedure.objectLocationNutsCodes"
+                                                                }
+                                                            ],
+                                                            "children": [
+                                                                {
+                                                                    "node": "concessionObject.locations.settlement"
+                                                                },
+                                                                {
+                                                                    "node": "concessionObject.locations.municipality"
+                                                                },
+                                                                {
+                                                                    "node": "concessionObject.locations.nutsCode"
+                                                                },
+                                                                {
+                                                                    "node": "concessionObject.locations.identifier"
+                                                                }
+                                                            ]
+                                                        }
+                                                    },
+                                                    {
+                                                        "node": "concessionObject.shortDescription"
+                                                    },
+                                                    {
+                                                        "section": {
+                                                            "id": "concessionTerritory",
+                                                            "label": {
+                                                                "bg": "Концесионна територия",
+                                                                "en": "Concession territory"
+                                                            },
+                                                            "pointNumber": "2.2.5.3",
+                                                            "children": [
+                                                                {
+                                                                    "node": "concessionTerritory.shortDescription"
+                                                                },
+                                                                {
+                                                                    "node": "concessionTerritory.identifier"
+                                                                }
+                                                            ]
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "2-b",
+                        "label": {
+                            "bg": "Стойност и времеви параметри",
+                            "en": "Value and time parameters"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "2.3",
+                                    "label": {
+                                        "bg": "Прогнозна стойност на концесията",
+                                        "en": "Estimated concession value"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "estimatedConcessionValueEurExclVat"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.4",
+                                    "label": {
+                                        "bg": "Срок на концесията",
+                                        "en": "Concession duration"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "concessionDuration.maxDurationMonths"
+                                        },
+                                        {
+                                            "node": "concessionDuration.canChangeByOffer"
+                                        },
+                                        {
+                                            "node": "concessionDuration.hasReviewClauseExtensions"
+                                        },
+                                        {
+                                            "node": "concessionDuration.extensionTotalMonths"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.5",
+                                    "label": {
+                                        "bg": "Начална дата на концесията (прогнозна)",
+                                        "en": "Start date of the concession (estimated)"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "concessionEstimatedStartDate"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "2-c",
+                        "label": {
+                            "bg": "Условия за изпълнение",
+                            "en": "Implementation conditions"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "2.6",
+                                    "label": {
+                                        "bg": "Условия за осъществяване (изпълнение) на концесията, определени в зависимост от предмета и обекта, от особеностите на концесията и от вида и характеристиките на предоставяните услуги",
+                                        "en": "Conditions for the performance (implementation) of the concession, determined according to the subject and object, the specific features of the concession and the type and characteristics of the services provided"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "economicBalanceRisk"
+                                        },
+                                        {
+                                            "node": "economicBalanceRisk.description"
+                                        },
+                                        {
+                                            "node": "environmentalSocialLabourObligations"
+                                        },
+                                        {
+                                            "node": "securityAndPublicInterestObligations"
+                                        },
+                                        {
+                                            "node": "securityAndPublicInterestObligations.description"
+                                        },
+                                        {
+                                            "node": "insuranceObligations"
+                                        },
+                                        {
+                                            "node": "insuranceObligations.description"
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "mainServicesEstimatedPrices",
+                                                "label": {
+                                                    "bg": "Прогнозната цена на основните услуги, включени в предмета на концесията",
+                                                    "en": "Estimated price of the main services included in the subject of the concession"
+                                                },
+                                                "pointNumber": "2.6.5",
+                                                "repeatable": true,
+                                                "children": [
+                                                    {
+                                                        "node": "mainServicesEstimatedPrices.serviceName"
+                                                    },
+                                                    {
+                                                        "node": "mainServicesEstimatedPrices.cpvCode"
+                                                    },
+                                                    {
+                                                        "node": "mainServicesEstimatedPrices.estimatedPriceEurExclVat"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "node": "otherImplementationConditions"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.7",
+                                    "label": {
+                                        "bg": "Основни права и задължения по концесионния договор, извън посочените в т. 2.6.2. – 2.6.4. задължения",
+                                        "en": "Main rights and obligations under the concession contract, other than the obligations given in points 2.6.2. – 2.6.4."
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "mainContractRightsAndObligations"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.8",
+                                    "label": {
+                                        "bg": "Условия относно възлагането от концесионера на договори за подизпълнение",
+                                        "en": "Conditions on the concessionaire awarding subcontracts"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "subcontractingConditions"
+                                        },
+                                        {
+                                            "node": "subcontractingConditions.description"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.9",
+                                    "label": {
+                                        "bg": "Условия и/или забрани за отдаване на обекта на концесията под наем",
+                                        "en": "Conditions and/or prohibitions on leasing out the concession object"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "leasingAllowed"
+                                        },
+                                        {
+                                            "node": "leasingConditions.description"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "2-d",
+                        "label": {
+                            "bg": "Финансови параметри",
+                            "en": "Financial parameters"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "2.10",
+                                    "label": {
+                                        "bg": "Вид, размер и начин на предоставяне на гаранциите за изпълнение на задълженията по концесионния договор. Други обезпечения:",
+                                        "en": "Type, amount and method of providing guarantees for the performance of obligations under the concession contract. Other securities:"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "performanceGuarantees"
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "performanceGuarantees.items",
+                                                "label": {
+                                                    "bg": "Гаранции",
+                                                    "en": "Guarantees"
+                                                },
+                                                "repeatable": true,
+                                                "visibleWhen": {
+                                                    "op": "eq",
+                                                    "field": {
+                                                        "id": "performanceGuarantees",
+                                                        "absolute": false
+                                                    },
+                                                    "value": "yes"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "performanceGuarantees.items.typeAndSecuredObligation"
+                                                    },
+                                                    {
+                                                        "node": "performanceGuarantees.items.amountEurExclVat"
+                                                    },
+                                                    {
+                                                        "node": "performanceGuarantees.items.provisionMethod"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "node": "otherSecurities"
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "otherSecurities.items",
+                                                "label": {
+                                                    "bg": "Обезпечения",
+                                                    "en": "Securities"
+                                                },
+                                                "repeatable": true,
+                                                "visibleWhen": {
+                                                    "op": "eq",
+                                                    "field": {
+                                                        "id": "otherSecurities",
+                                                        "absolute": false
+                                                    },
+                                                    "value": "yes"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "otherSecurities.items.typeAndSecuredObligation"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.11",
+                                    "label": {
+                                        "bg": "Размер, формат и условия за предоставяне на концесионното възнаграждение, EUR без ДДС",
+                                        "en": "Amount, format and terms for paying the concession fee, EUR excluding VAT"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "concessionRemuneration.oneTimeFee"
+                                        },
+                                        {
+                                            "node": "concessionRemuneration.oneTimeFee.amountOrFormula"
+                                        },
+                                        {
+                                            "node": "concessionRemuneration.oneTimeFee.paymentTerms"
+                                        },
+                                        {
+                                            "node": "concessionRemuneration.oneTimeFee.canChangeByOffer"
+                                        },
+                                        {
+                                            "node": "concessionRemuneration.annualFee"
+                                        },
+                                        {
+                                            "node": "concessionRemuneration.annualFee.amountOrFormula"
+                                        },
+                                        {
+                                            "node": "concessionRemuneration.annualFee.paymentTerms"
+                                        },
+                                        {
+                                            "node": "concessionRemuneration.annualFee.canChangeByOffer"
+                                        },
+                                        {
+                                            "node": "concessionRemuneration.gracePeriod"
+                                        },
+                                        {
+                                            "node": "concessionRemuneration.gracePeriod.months"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.12",
+                                    "label": {
+                                        "bg": "С документацията за концесията са предвидени плащания от концедента към концесионера",
+                                        "en": "The concession documentation provides for payments from the grantor to the concessionaire"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "grantorPaymentsToConcessionaire"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.13",
+                                    "label": {
+                                        "bg": "Концесията е свързана с проект и/или програма, финансирана със средства на Европейския съюз",
+                                        "en": "The concession is related to a project and/or programme financed by European Union funds"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "euFundedProject"
+                                        },
+                                        {
+                                            "node": "euFundedProject.projectInformation"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.14",
+                                    "label": {
+                                        "bg": "За концесията е предвидена възможност за получаване на подкрепа под формата на безвъзмездна финансова помощ от Европейските структурни и инвестиционни фондове",
+                                        "en": "The concession provides for the possibility of receiving support in the form of grants from the European Structural and Investment Funds"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "esifGrantSupportAvailable"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2.15",
+                                    "label": {
+                                        "bg": "Концесията включва делегирана от държавата дейност",
+                                        "en": "The concession includes an activity delegated by the State"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "delegatedStateActivity"
+                                        },
+                                        {
+                                            "node": "delegatedStateActivity.activityDescription"
+                                        },
+                                        {
+                                            "node": "delegatedStateActivity.competentAuthority"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "2-e",
+                        "label": {
+                            "bg": "Други",
+                            "en": "Other"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "2.16",
+                                    "label": {
+                                        "bg": "Други изисквания относно концесията, свързани с предмета или обекта на концесията, които не са нормативно определени",
+                                        "en": "Other requirements concerning the concession, related to its subject or object, that are not laid down by law"
+                                    },
+                                    "children": [
+                                        {
+                                            "section": {
+                                                "id": "otherConcessionRequirements",
+                                                "label": {
+                                                    "bg": "Други изисквания относно концесията, свързани с предмета или обекта на концесията, които не са нормативно определени",
+                                                    "en": "Other requirements concerning the concession, related to its subject or object, that are not laid down by law"
+                                                },
+                                                "repeatable": true,
+                                                "children": [
+                                                    {
+                                                        "node": "otherConcessionRequirements.description"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "3",
+            "label": {
+                "bg": "Информация за процедурата за определяне на концесионер",
+                "en": "Information about the concessionaire selection procedure"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "3-a",
+                        "label": {
+                            "bg": "Документация и срокове",
+                            "en": "Documentation and deadlines"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "3.1",
+                                    "label": {
+                                        "bg": "Документация за концесията",
+                                        "en": "Concession documentation"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "concessionDocumentationAccess.nkrFullAccess"
+                                        },
+                                        {
+                                            "node": "concessionDocumentationAccess.additionalUrlSelected"
+                                        },
+                                        {
+                                            "node": "concessionDocumentationAccess.additionalUrl"
+                                        },
+                                        {
+                                            "node": "concessionDocumentationAccess.redactedDocumentation"
+                                        },
+                                        {
+                                            "node": "concessionDocumentationAccess.redactedAccessDescription"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "3.2",
+                                    "label": {
+                                        "bg": "Срок за получаване на заявленията и офертите",
+                                        "en": "Deadline for receipt of applications and offers"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "submissionDeadline.date"
+                                        },
+                                        {
+                                            "node": "submissionDeadline.time"
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "3.2.3",
+                                                "label": {
+                                                    "bg": "Място",
+                                                    "en": "Place"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "submissionDeadline.places.grantorAddress"
+                                                    },
+                                                    {
+                                                        "node": "submissionDeadline.places.additionalInformationOfficeAddress"
+                                                    },
+                                                    {
+                                                        "node": "submissionDeadline.places.otherAddressSelected"
+                                                    },
+                                                    {
+                                                        "node": "submissionDeadline.places.otherAddress"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "3-b",
+                        "label": {
+                            "bg": "Изисквания и оценяване",
+                            "en": "Requirements and evaluation"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "3.3",
+                                    "label": {
+                                        "bg": "Изисквания към офертите",
+                                        "en": "Requirements for offers"
+                                    },
+                                    "children": [
+                                        {
+                                            "section": {
+                                                "id": "3.3.1",
+                                                "label": {
+                                                    "bg": "Минимални изисквания към офертите съгласно чл. 65 от Закона за концесиите",
+                                                    "en": "Minimum requirements for offers under Art. 65 of the Concessions Act"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "offerRequirements.minimumRequirements.technicalFunctional"
+                                                    },
+                                                    {
+                                                        "node": "offerRequirements.minimumRequirements.financialEconomic"
+                                                    },
+                                                    {
+                                                        "node": "offerRequirements.minimumRequirements.legal"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "3.3.2",
+                                                "label": {
+                                                    "bg": "Други изисквания към офертите",
+                                                    "en": "Other requirements for offers"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "offerRequirements.offersWithVariants"
+                                                    },
+                                                    {
+                                                        "section": {
+                                                            "id": "offerRequirements.otherRequirements.items",
+                                                            "label": {
+                                                                "bg": "Изисквания",
+                                                                "en": "Requirements"
+                                                            },
+                                                            "repeatable": true,
+                                                            "children": [
+                                                                {
+                                                                    "node": "offerRequirements.otherRequirements.item"
+                                                                }
+                                                            ]
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "3.4",
+                                    "label": {
+                                        "bg": "Условия за участие в процедурата, когато такива се предвиждат съгласно чл. 61 и чл. 64 от Закона за концесиите",
+                                        "en": "Conditions for participation in the procedure, where provided for under Art. 61 and Art. 64 of the Concessions Act"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "participationConditions.professionalOrTradeRegister"
+                                        },
+                                        {
+                                            "node": "participationConditions.professionalOrTradeRegister.registerDescription"
+                                        },
+                                        {
+                                            "node": "participationConditions.specialPermissionOrMembership"
+                                        },
+                                        {
+                                            "node": "participationConditions.disabledWorkersRequirement"
+                                        },
+                                        {
+                                            "node": "participationConditions.licenseOrRegistrationConditions"
+                                        },
+                                        {
+                                            "node": "participationConditions.licenseOrRegistrationConditions.description"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "3.5",
+                                    "label": {
+                                        "bg": "Изисквания към професионалните или техническите способности на икономическите оператори и/или към тяхното финансово и икономическо състояние, определени съгласно чл. 62 от Закона за концесиите",
+                                        "en": "Requirements for the professional or technical abilities of economic operators and/or their economic and financial standing, set under Art. 62 of the Concessions Act"
+                                    },
+                                    "children": [
+                                        {
+                                            "section": {
+                                                "id": "capabilityRequirements.professionalCapabilities",
+                                                "label": {
+                                                    "bg": "Професионални способности",
+                                                    "en": "Professional capabilities"
+                                                },
+                                                "pointNumber": "3.5.1",
+                                                "repeatable": true,
+                                                "children": [
+                                                    {
+                                                        "node": "capabilityRequirements.professionalCapabilities.minimumLevel"
+                                                    },
+                                                    {
+                                                        "node": "capabilityRequirements.professionalCapabilities.evidenceDocuments"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "capabilityRequirements.technicalCapabilities",
+                                                "label": {
+                                                    "bg": "Технически способности",
+                                                    "en": "Technical capabilities"
+                                                },
+                                                "pointNumber": "3.5.2",
+                                                "repeatable": true,
+                                                "children": [
+                                                    {
+                                                        "node": "capabilityRequirements.technicalCapabilities.minimumLevel"
+                                                    },
+                                                    {
+                                                        "node": "capabilityRequirements.technicalCapabilities.evidenceDocuments"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "capabilityRequirements.financialEconomicStanding",
+                                                "label": {
+                                                    "bg": "Финансово и икономическо състояние",
+                                                    "en": "Financial and economic standing"
+                                                },
+                                                "pointNumber": "3.5.3",
+                                                "repeatable": true,
+                                                "children": [
+                                                    {
+                                                        "node": "capabilityRequirements.financialEconomicStanding.minimumLevel"
+                                                    },
+                                                    {
+                                                        "node": "capabilityRequirements.financialEconomicStanding.evidenceDocuments"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "3.6",
+                                    "label": {
+                                        "bg": "Критерии за възлагане и тяхната относителна тежест",
+                                        "en": "Award criteria and their relative weight"
+                                    },
+                                    "children": [
+                                        {
+                                            "section": {
+                                                "id": "awardCriteria",
+                                                "label": {
+                                                    "bg": "Критерии за възлагане и тяхната относителна тежест",
+                                                    "en": "Award criteria and their relative weight"
+                                                },
+                                                "repeatable": true,
+                                                "bindings": [
+                                                    {
+                                                        "nodeId": "awardCriteria.criterion",
+                                                        "sourceId": "procedure.awardCriteriaNames"
+                                                    },
+                                                    {
+                                                        "nodeId": "awardCriteria.relativeWeight",
+                                                        "sourceId": "procedure.awardCriteriaWeights"
+                                                    }
+                                                ],
+                                                "children": [
+                                                    {
+                                                        "node": "awardCriteria.criterion"
+                                                    },
+                                                    {
+                                                        "node": "awardCriteria.relativeWeight"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "3-c",
+                        "label": {
+                            "bg": "Договор и обжалване",
+                            "en": "Contract and review"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "3.7",
+                                    "label": {
+                                        "bg": "Концесионният договор ще се сключи с:",
+                                        "en": "The concession contract will be concluded with:"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "contractSigningSubject.publicPrivateCompany"
+                                        },
+                                        {
+                                            "node": "contractSigningSubject.publicPrivateCompany.shareDescription"
+                                        },
+                                        {
+                                            "node": "contractSigningSubject.publicPrivateCompany.contributionsDescription"
+                                        },
+                                        {
+                                            "node": "contractSigningSubject.publicPrivateCompany.publicPartnerNonCashContribution"
+                                        },
+                                        {
+                                            "node": "contractSigningSubject.publicPrivateCompany.financingConditions"
+                                        },
+                                        {
+                                            "node": "contractSigningSubject.publicPrivateCompany.controlChangeNotificationProcedure"
+                                        },
+                                        {
+                                            "node": "contractSigningSubject.projectCompanyForGroup"
+                                        },
+                                        {
+                                            "node": "contractSigningSubject.projectCompanyIfOfferedByParticipant"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "3.8",
+                                    "label": {
+                                        "bg": "Обжалване",
+                                        "en": "Review"
+                                    },
+                                    "children": [
+                                        {
+                                            "section": {
+                                                "id": "reviewInformation.reviewBody",
+                                                "label": {
+                                                    "bg": "Наименование и адрес на органа, който отговаря за производството по обжалване",
+                                                    "en": "Name and address of the body responsible for review procedures"
+                                                },
+                                                "pointNumber": "3.8.1",
+                                                "children": [
+                                                    {
+                                                        "node": "reviewInformation.reviewBody.name"
+                                                    },
+                                                    {
+                                                        "node": "reviewInformation.reviewBody.country"
+                                                    },
+                                                    {
+                                                        "node": "reviewInformation.reviewBody.postalCode"
+                                                    },
+                                                    {
+                                                        "node": "reviewInformation.reviewBody.settlement"
+                                                    },
+                                                    {
+                                                        "node": "reviewInformation.reviewBody.streetAddress"
+                                                    },
+                                                    {
+                                                        "node": "reviewInformation.reviewBody.website"
+                                                    },
+                                                    {
+                                                        "node": "reviewInformation.reviewBody.email"
+                                                    },
+                                                    {
+                                                        "node": "reviewInformation.reviewBody.phone"
+                                                    },
+                                                    {
+                                                        "node": "reviewInformation.reviewBody.fax"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "node": "reviewInformation.deadlineInformationOffice"
+                                        },
+                                        {
+                                            "node": "reviewInformation.deadlineInformationOffice.otherAddress"
+                                        },
+                                        {
+                                            "node": "reviewInformation.communicationWithGrantor"
+                                        },
+                                        {
+                                            "node": "reviewInformation.appealDeadline"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "3.9",
+                                    "label": {
+                                        "bg": "Номер и дата на решението, с което е одобрено обявлението",
+                                        "en": "Number and date of the decision approving the notice"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "approvalDecision.number"
+                                        },
+                                        {
+                                            "node": "approvalDecision.date"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "3-d",
+                        "label": {
+                            "bg": "Други",
+                            "en": "Other"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "3.10",
+                                    "label": {
+                                        "bg": "Друга информация от значение за концесията",
+                                        "en": "Other information relevant to the concession"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "otherRelevantInformation"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "3.11",
+                                    "label": {
+                                        "bg": "Дата на изпращане към Държавен вестник",
+                                        "en": "Date sent to the State Gazette"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "stateGazetteSubmissionDate"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "change",
+            "hidden": true,
+            "label": {
+                "bg": "Информация за промяната",
+                "en": "Change information"
+            },
+            "children": [
+                {
+                    "node": "change.correctedNoticeVersionIdentifier"
+                }
+            ]
+        }
+    ],
+    "rules": [
+        {
+            "ruleId": "communicationMeansRequired",
+            "anchorNodeId": "communicationMeans.electronic",
+            "message": {
+                "bg": "Изберете най-малко едно средство за комуникация.",
+                "en": "Select at least one means of communication."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "communicationMeans.electronic",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "communicationMeans.postal",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "communicationMeans.handDelivery",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "jointConcessionAuthoritiesRequired",
+            "anchorNodeId": "grantor.jointAuthorities.authority",
+            "message": {
+                "bg": "При съвместна концесия се посочват най-малко два органа по споразумението.",
+                "en": "A joint concession must name at least two authorities under the agreement."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "grantor.type",
+                            "absolute": false
+                        },
+                        "value": "jointConcessionAuthority"
+                    },
+                    {
+                        "op": "compare",
+                        "term": {
+                            "fn": "count",
+                            "field": {
+                                "id": "grantor.jointAuthorities.authority",
+                                "absolute": true
+                            }
+                        },
+                        "cmp": ">=",
+                        "value": 2
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "mainServicesEstimatedPricesRequired",
+            "anchorNodeId": "mainServicesEstimatedPrices.serviceName",
+            "message": {
+                "bg": "Посочете прогнозна цена за най-малко една основна услуга.",
+                "en": "Give an estimated price for at least one main service."
+            },
+            "mustHold": {
+                "op": "compare",
+                "term": {
+                    "fn": "count",
+                    "field": {
+                        "id": "mainServicesEstimatedPrices.serviceName",
+                        "absolute": true
+                    }
+                },
+                "cmp": ">=",
+                "value": 1
+            }
+        },
+        {
+            "ruleId": "performanceGuaranteeItemsRequired",
+            "anchorNodeId": "performanceGuarantees",
+            "message": {
+                "bg": "При предвидени гаранции за изпълнение се посочва най-малко една гаранция.",
+                "en": "When performance guarantees are required, at least one guarantee must be given."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "performanceGuarantees",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "compare",
+                        "term": {
+                            "fn": "count",
+                            "field": {
+                                "id": "performanceGuarantees.items.typeAndSecuredObligation",
+                                "absolute": true
+                            }
+                        },
+                        "cmp": ">=",
+                        "value": 1
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "otherSecurityItemsRequired",
+            "anchorNodeId": "otherSecurities",
+            "message": {
+                "bg": "При предвидени други обезпечения се посочва най-малко едно обезпечение.",
+                "en": "When other securities are required, at least one security must be given."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "otherSecurities",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "compare",
+                        "term": {
+                            "fn": "count",
+                            "field": {
+                                "id": "otherSecurities.items.typeAndSecuredObligation",
+                                "absolute": true
+                            }
+                        },
+                        "cmp": ">=",
+                        "value": 1
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "documentationAccessRequired",
+            "anchorNodeId": "concessionDocumentationAccess.nkrFullAccess",
+            "message": {
+                "bg": "Изберете начин за достъп до документацията за концесията.",
+                "en": "Select how the concession documentation is made available."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionDocumentationAccess.nkrFullAccess",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionDocumentationAccess.redactedDocumentation",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "documentationAccessMutualExclusion",
+            "anchorNodeId": "concessionDocumentationAccess.redactedDocumentation",
+            "message": {
+                "bg": "Заличената документация не може да се комбинира с пълен достъп през НКР или с друг интернет адрес.",
+                "en": "Redacted documentation cannot be combined with full NCR access or with another website address."
+            },
+            "mustHold": {
+                "op": "not",
+                "operand": {
+                    "op": "and",
+                    "operands": [
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "concessionDocumentationAccess.redactedDocumentation",
+                                "absolute": false
+                            },
+                            "value": "true"
+                        },
+                        {
+                            "op": "or",
+                            "operands": [
+                                {
+                                    "op": "eq",
+                                    "field": {
+                                        "id": "concessionDocumentationAccess.nkrFullAccess",
+                                        "absolute": false
+                                    },
+                                    "value": "true"
+                                },
+                                {
+                                    "op": "eq",
+                                    "field": {
+                                        "id": "concessionDocumentationAccess.additionalUrlSelected",
+                                        "absolute": false
+                                    },
+                                    "value": "true"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "ruleId": "documentationAdditionalUrlRequiresNkrFullAccess",
+            "anchorNodeId": "concessionDocumentationAccess.additionalUrlSelected",
+            "message": {
+                "bg": "Друг интернет адрес може да се посочи само заедно с пълен достъп през НКР.",
+                "en": "Another website address may only be given together with full NCR access."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "concessionDocumentationAccess.additionalUrlSelected",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionDocumentationAccess.nkrFullAccess",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "submissionDeadlinePlacesRequired",
+            "anchorNodeId": "submissionDeadline.places.grantorAddress",
+            "message": {
+                "bg": "Изберете най-малко едно място за получаване на заявленията и офертите.",
+                "en": "Select at least one place for receipt of the applications and offers."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "submissionDeadline.places.grantorAddress",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "submissionDeadline.places.additionalInformationOfficeAddress",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "submissionDeadline.places.otherAddressSelected",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "submissionDeadlineMinimum25DaysAfterStateGazetteSubmission",
+            "anchorNodeId": "submissionDeadline.date",
+            "message": {
+                "bg": "Срокът за получаване на заявленията и офертите е най-малко 25 дни след датата на изпращане към Държавен вестник.",
+                "en": "The deadline for receipt of applications and offers must be at least 25 days after the date sent to the State Gazette."
+            },
+            "mustHold": {
+                "op": "compareFields",
+                "valueKind": "date",
+                "left": {
+                    "field": {
+                        "id": "submissionDeadline.date",
+                        "absolute": false
+                    }
+                },
+                "cmp": ">=",
+                "right": {
+                    "field": {
+                        "id": "stateGazetteSubmissionDate",
+                        "absolute": false
+                    },
+                    "offset": 25
+                }
+            }
+        },
+        {
+            "ruleId": "submissionDeadlineInFuture",
+            "anchorNodeId": "submissionDeadline.date",
+            "message": {
+                "bg": "Срокът за получаване на заявленията и офертите трябва да е след датата на публикуване на обявлението.",
+                "en": "The deadline for receipt of applications and offers must be later than the date the notice is published."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "present",
+                        "field": {
+                            "id": "change.correctedNoticeVersionIdentifier",
+                            "absolute": false
+                        }
+                    },
+                    {
+                        "op": "compareFields",
+                        "valueKind": "date",
+                        "left": {
+                            "field": {
+                                "id": "submissionDeadline.date",
+                                "absolute": false
+                            }
+                        },
+                        "cmp": ">",
+                        "right": {
+                            "today": true
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "awardCriteriaRequired",
+            "anchorNodeId": "awardCriteria.criterion",
+            "message": {
+                "bg": "Посочете най-малко един критерий за възлагане в основните данни на процедурата.",
+                "en": "Give at least one award criterion in the procedure basic data."
+            },
+            "mustHold": {
+                "op": "compare",
+                "term": {
+                    "fn": "count",
+                    "field": {
+                        "id": "awardCriteria.criterion",
+                        "absolute": true
+                    }
+                },
+                "cmp": ">=",
+                "value": 1
+            }
+        },
+        {
+            "ruleId": "concessionObjectLocationsRequired",
+            "anchorNodeId": "concessionObject.locations.settlement",
+            "message": {
+                "bg": "Посочете местонахождение на обекта на концесията в основните данни на процедурата.",
+                "en": "Give the location of the concession object in the procedure basic data."
+            },
+            "mustHold": {
+                "op": "compare",
+                "term": {
+                    "fn": "count",
+                    "field": {
+                        "id": "concessionObject.locations.settlement",
+                        "absolute": true
+                    }
+                },
+                "cmp": ">=",
+                "value": 1
+            }
+        }
+    ]
+}
