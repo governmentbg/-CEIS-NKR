@@ -1,0 +1,296 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-sans: var(--font-sans);
+    --font-mono: var(--font-geist-mono);
+    --font-heading: var(--font-sans);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+
+    /* Brand palette scales (from Figma). Generate bg-blue-700, text-orange-900, etc. */
+    --color-orange-50: #fff8e7;
+    --color-orange-100: #ffeec6;
+    --color-orange-200: #ffe199;
+    --color-orange-300: #fed36a;
+    --color-orange-400: #fec63d;
+    --color-orange-500: #feb912;
+    --color-orange-600: #d89d0f;
+    --color-orange-700: #b4830d;
+    --color-orange-800: #91690a;
+    --color-orange-900: #725308;
+
+    --color-blue-50: #e9eef2;
+    --color-blue-100: #cbd6e0;
+    --color-blue-200: #a2b5c7;
+    --color-blue-300: #7693ac;
+    --color-blue-400: #4d7394;
+    --color-blue-500: #26547c;
+    --color-blue-600: #204769;
+    --color-blue-700: #1b3c58;
+    --color-blue-800: #163047;
+    --color-blue-900: #112638;
+
+    --color-success-400: #c7de9f;
+    --color-success-900: #4e7a00;
+
+    --color-blacks-50: #f2f3f4;
+    --color-blacks-200: #ccd1d3;
+    --color-blacks-600: #66747c;
+    --color-blacks-700: #4d5d66;
+
+    --color-light-100: #ffeec6;
+}
+
+:where(button:not(:disabled)) {
+    cursor: pointer;
+}
+
+@keyframes login-image-fade-in {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.login-image-fade-in {
+    animation: login-image-fade-in 800ms ease-in-out forwards;
+}
+
+:root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.148 0.004 228.8);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.148 0.004 228.8);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.148 0.004 228.8);
+    --primary: #feb912;
+    --primary-foreground: #112638;
+    --secondary: oklch(0.967 0.001 286.375);
+    --secondary-foreground: oklch(0.21 0.006 285.885);
+    --muted: oklch(0.963 0.002 197.1);
+    --muted-foreground: oklch(0.56 0.021 213.5);
+    --accent: oklch(0.963 0.002 197.1);
+    --accent-foreground: oklch(0.218 0.008 223.9);
+    --destructive: oklch(0.55 0.24 33.35);
+    --border: oklch(0.925 0.005 214.3);
+    --input: oklch(0.925 0.005 214.3);
+    --ring: oklch(0.723 0.014 214.4);
+    --chart-1: oklch(0.879 0.169 91.605);
+    --chart-2: oklch(0.769 0.188 70.08);
+    --chart-3: oklch(0.666 0.179 58.318);
+    --chart-4: oklch(0.555 0.163 48.998);
+    --chart-5: oklch(0.473 0.137 46.201);
+    --radius: 0.25rem;
+    --sidebar: oklch(0.987 0.002 197.1);
+    --sidebar-foreground: oklch(0.148 0.004 228.8);
+    --sidebar-primary: oklch(0.666 0.179 58.318);
+    --sidebar-primary-foreground: oklch(0.987 0.022 95.277);
+    --sidebar-accent: oklch(0.963 0.002 197.1);
+    --sidebar-accent-foreground: oklch(0.218 0.008 223.9);
+    --sidebar-border: oklch(0.925 0.005 214.3);
+    --sidebar-ring: oklch(0.723 0.014 214.4);
+    --spacing: 0.25rem;
+}
+
+@layer base {
+    html {
+        @apply font-sans text-base;
+    }
+
+    body {
+        @apply bg-background text-blue-900 w-full;
+    }
+
+    * {
+        @apply border-border outline-ring/50;
+    }
+}
+
+/* Rich text editor (Tiptap) content styling. Lives here rather than a
+   component-local CSS file because that file's module is transitively
+   imported by prisma/seed.ts (via the content-library module barrel), which
+   runs under plain Node/tsx with no CSS loader. */
+.nkr-rich-text-editor {
+    min-height: 12rem;
+}
+
+.nkr-rich-text-editor h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-block: 0.75rem 0.5rem;
+}
+
+.nkr-rich-text-editor h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-block: 0.75rem 0.5rem;
+}
+
+.nkr-rich-text-editor p {
+    margin-block: 0.5rem;
+}
+
+.nkr-rich-text-editor ul,
+.nkr-rich-text-editor ol {
+    padding-inline-start: 1.5rem;
+    margin-block: 0.5rem;
+}
+
+.nkr-rich-text-editor ul {
+    list-style: disc;
+}
+
+.nkr-rich-text-editor ol {
+    list-style: decimal;
+}
+
+.nkr-rich-text-editor blockquote {
+    border-inline-start: 3px solid var(--color-blacks-200);
+    padding-inline-start: 0.75rem;
+    color: var(--color-blacks-600);
+    margin-block: 0.5rem;
+}
+
+.nkr-rich-text-editor pre {
+    background-color: var(--color-blue-900);
+    color: var(--color-blacks-50);
+    padding: 0.75rem;
+    border-radius: 0.375rem;
+    overflow-x: auto;
+    margin-block: 0.5rem;
+}
+
+.nkr-rich-text-editor code {
+    font-family: ui-monospace, monospace;
+}
+
+.nkr-rich-text-editor hr {
+    border: none;
+    border-top: 1px solid var(--color-blacks-200);
+    margin-block: 1rem;
+}
+
+.nkr-rich-text-editor img {
+    max-width: 100%;
+    height: auto;
+    cursor: grab;
+}
+
+.nkr-rich-text-editor a {
+    color: var(--color-blue-700);
+    text-decoration: underline;
+}
+
+.nkr-rich-text-editor p.is-editor-empty:first-child::before {
+    content: attr(data-placeholder);
+    float: inline-start;
+    color: var(--color-blacks-600);
+    pointer-events: none;
+    height: 0;
+}
+
+.nkr-rich-text-editor table {
+    border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%;
+    margin-block: 0.5rem;
+}
+
+.nkr-rich-text-editor th,
+.nkr-rich-text-editor td {
+    border: 1px solid var(--color-blacks-200);
+    padding: 0.375rem 0.5rem;
+    vertical-align: top;
+    position: relative;
+}
+
+.nkr-rich-text-editor th {
+    background-color: var(--color-blacks-50);
+    font-weight: 700;
+    text-align: start;
+}
+
+.nkr-rich-text-editor .selectedCell::after {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    content: "";
+    background-color: var(--color-blue-100);
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.nkr-rich-text-editor .tableWrapper {
+    overflow-x: auto;
+}
+
+.nkr-rich-text-editor .column-resize-handle {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: -2px;
+    width: 4px;
+    background-color: var(--color-blue-500);
+    pointer-events: none;
+}
+
+.nkr-rich-text-editor.resize-cursor {
+    cursor: col-resize;
+}
+
+/* MapTiler renders the popup close button straight into the DOM (see
+   public-map-canvas.tsx), outside our React tree, so it can only be
+   restyled through its global class name. Scoped to public-map-canvas so it
+   doesn't affect other maptiler-sdk consumers (e.g. location-map-picker). */
+.public-map-canvas .maplibregl-popup-close-button {
+    top: 6px;
+    right: 6px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    font-size: 18px;
+    line-height: 1;
+}

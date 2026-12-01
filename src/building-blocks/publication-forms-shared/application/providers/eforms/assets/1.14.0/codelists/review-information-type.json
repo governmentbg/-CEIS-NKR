@@ -1,0 +1,12 @@
+[
+  {
+    "value": "dec",
+    "en": "Decision",
+    "bg": "Решение"
+  },
+  {
+    "value": "req",
+    "en": "Request",
+    "bg": "Искане"
+  }
+]

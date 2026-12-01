@@ -1,0 +1,27 @@
+[
+  {
+    "value": "eo-int",
+    "en": "Commercial interests of an economic operator",
+    "bg": "Търговски интереси на икономически оператор"
+  },
+  {
+    "value": "fair-comp",
+    "en": "Fair competition",
+    "bg": "Лоялна конкуренция"
+  },
+  {
+    "value": "law-enf",
+    "en": "Law enforcement",
+    "bg": "Принудителни мерки"
+  },
+  {
+    "value": "oth-int",
+    "en": "Other public interest",
+    "bg": "Друг обществен интерес"
+  },
+  {
+    "value": "rd-ser",
+    "en": "Research and development (R&D) services",
+    "bg": "Услуги за научноизследователска и развойна дейност"
+  }
+]

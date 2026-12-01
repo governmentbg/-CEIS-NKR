@@ -1,0 +1,12 @@
+[
+  {
+    "value": "cont-ent",
+    "en": "The buyer is a contracting entity",
+    "bg": "Купувачът е възложител"
+  },
+  {
+    "value": "not-cont-ent",
+    "en": "The buyer is not a contracting entity",
+    "bg": "Купувачът не е възложител"
+  }
+]

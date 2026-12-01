@@ -1,0 +1,22 @@
+[
+  {
+    "value": "mar-nov",
+    "en": "The procured works, supplies or services are novel or significantly improved compared to other works, supplies, or services already on the market.",
+    "bg": "Строителните дейности, доставките или услугите, които са предмет на поръчката, представляват новост или значително подобрение в сравнение с вече наличните на пазара други строителни дейности, доставки или услуги."
+  },
+  {
+    "value": "proc-innov",
+    "en": "The procured works, supplies, or services entail process innovation",
+    "bg": "Строителните дейности, доставките или услугите, които са предмет на поръчката, са свързани с иновация на процесите."
+  },
+  {
+    "value": "prod-innov",
+    "en": "The procured works, supplies, or services entail product innovation",
+    "bg": "Строителните дейности, доставките или услугите, които са предмет на поръчката, са свързани с продуктови иновации."
+  },
+  {
+    "value": "rd-act",
+    "en": "The procured works, supplies or services involve research and development activities.",
+    "bg": "Строителството, доставките или услугите, които са предмет на поръчката, включват научноизследователски и развойни дейности."
+  }
+]

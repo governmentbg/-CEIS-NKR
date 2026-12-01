@@ -1,0 +1,27 @@
+[
+  {
+    "value": "eco-des",
+    "en": "Ecodesign rules",
+    "bg": "Правила за екопроектиране"
+  },
+  {
+    "value": "eed-spec",
+    "en": "Energy Efficiency Directive-specific works and  services not covered by GPP",
+    "bg": "Специфични за Директивата за енергийната ефективност строителни работи и услуги, които не са обхванати от ЕОП"
+  },
+  {
+    "value": "enrg-lab",
+    "en": "Energy Label",
+    "bg": "Енергиен етикет"
+  },
+  {
+    "value": "gpp-crit",
+    "en": "Green Public Procurement criteria",
+    "bg": "Критерии за екологосъобразни обществени поръчки"
+  },
+  {
+    "value": "nzeb-bui",
+    "en": "Nearly-zero energy buildings",
+    "bg": "Сгради с почти нулево потребление на енергия"
+  }
+]

@@ -1,0 +1,187 @@
+[
+    {
+        "id": "BG",
+        "name": "България",
+        "nameEn": "Bulgaria"
+    },
+    {
+        "id": "BG3",
+        "name": "Северна и Югоизточна България",
+        "nameEn": "Severna i Yugoiztochna Bulgaria"
+    },
+    {
+        "id": "BG31",
+        "name": "Северозападен",
+        "nameEn": "Severozapaden"
+    },
+    {
+        "id": "BG311",
+        "name": "Видин",
+        "nameEn": "Vidin"
+    },
+    {
+        "id": "BG312",
+        "name": "Монтана",
+        "nameEn": "Montana"
+    },
+    {
+        "id": "BG313",
+        "name": "Враца",
+        "nameEn": "Vratsa"
+    },
+    {
+        "id": "BG314",
+        "name": "Плевен",
+        "nameEn": "Pleven"
+    },
+    {
+        "id": "BG315",
+        "name": "Ловеч",
+        "nameEn": "Lovech"
+    },
+    {
+        "id": "BG32",
+        "name": "Северен централен",
+        "nameEn": "Severen tsentralen"
+    },
+    {
+        "id": "BG321",
+        "name": "Велико Търново",
+        "nameEn": "Veliko Tarnovo"
+    },
+    {
+        "id": "BG322",
+        "name": "Габрово",
+        "nameEn": "Gabrovo"
+    },
+    {
+        "id": "BG323",
+        "name": "Русе",
+        "nameEn": "Ruse"
+    },
+    {
+        "id": "BG324",
+        "name": "Разград",
+        "nameEn": "Razgrad"
+    },
+    {
+        "id": "BG325",
+        "name": "Силистра",
+        "nameEn": "Silistra"
+    },
+    {
+        "id": "BG33",
+        "name": "Североизточен",
+        "nameEn": "Severoiztochen"
+    },
+    {
+        "id": "BG331",
+        "name": "Варна",
+        "nameEn": "Varna"
+    },
+    {
+        "id": "BG332",
+        "name": "Добрич",
+        "nameEn": "Dobrich"
+    },
+    {
+        "id": "BG333",
+        "name": "Шумен",
+        "nameEn": "Shumen"
+    },
+    {
+        "id": "BG334",
+        "name": "Търговище",
+        "nameEn": "Targovishte"
+    },
+    {
+        "id": "BG34",
+        "name": "Югоизточен",
+        "nameEn": "Yugoiztochen"
+    },
+    {
+        "id": "BG341",
+        "name": "Бургас",
+        "nameEn": "Burgas"
+    },
+    {
+        "id": "BG342",
+        "name": "Сливен",
+        "nameEn": "Sliven"
+    },
+    {
+        "id": "BG343",
+        "name": "Ямбол",
+        "nameEn": "Yambol"
+    },
+    {
+        "id": "BG344",
+        "name": "Стара Загора",
+        "nameEn": "Stara Zagora"
+    },
+    {
+        "id": "BG4",
+        "name": "Югозападна и Южна централна България",
+        "nameEn": "Yugozapadna i Yuzhna tsentralna Bulgaria"
+    },
+    {
+        "id": "BG41",
+        "name": "Югозападен",
+        "nameEn": "Yugozapaden"
+    },
+    {
+        "id": "BG411",
+        "name": "София (столица)",
+        "nameEn": "Sofia (stolitsa)"
+    },
+    {
+        "id": "BG412",
+        "name": "София",
+        "nameEn": "Sofia"
+    },
+    {
+        "id": "BG413",
+        "name": "Благоевград",
+        "nameEn": "Blagoevgrad"
+    },
+    {
+        "id": "BG414",
+        "name": "Перник",
+        "nameEn": "Pernik"
+    },
+    {
+        "id": "BG415",
+        "name": "Кюстендил",
+        "nameEn": "Kyustendil"
+    },
+    {
+        "id": "BG42",
+        "name": "Южен централен",
+        "nameEn": "Yuzhen tsentralen"
+    },
+    {
+        "id": "BG421",
+        "name": "Пловдив",
+        "nameEn": "Plovdiv"
+    },
+    {
+        "id": "BG422",
+        "name": "Хасково",
+        "nameEn": "Haskovo"
+    },
+    {
+        "id": "BG423",
+        "name": "Пазарджик",
+        "nameEn": "Pazardzhik"
+    },
+    {
+        "id": "BG424",
+        "name": "Смолян",
+        "nameEn": "Smolyan"
+    },
+    {
+        "id": "BG425",
+        "name": "Кърджали",
+        "nameEn": "Kardzhali"
+    }
+]

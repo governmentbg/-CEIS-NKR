@@ -1,0 +1,167 @@
+[
+  {
+    "value": "ab-low",
+    "en": "Unjustified rejection of abnormally low tenders",
+    "bg": "Необосновано отхвърляне на необичайно ниските оферти"
+  },
+  {
+    "value": "ar-split",
+    "en": "Artificial splitting of contracts",
+    "bg": "Изкуствено разделяне на поръчките"
+  },
+  {
+    "value": "bid-rigging",
+    "en": "Bid-rigging (established by a competition / anti-cartel office, a court or other competent body)",
+    "bg": "Съглашателство при офериране (установено от служба за защита на конкуренцията / противодействие на картелите, съд или друг компетентен орган)"
+  },
+  {
+    "value": "change-eval",
+    "en": "Negotiation during the award procedure, including modification of the winning tender during evaluation",
+    "bg": "Договаряне по време на процедурата за възлагане, включващо изменение на спечелилата оферта по време на оценяването"
+  },
+  {
+    "value": "conf-int",
+    "en": "Conflict of interest with impact on the outcome of the procurement procedure",
+    "bg": "Конфликт на интереси, който влияе върху резултата от процедурата за възлагане"
+  },
+  {
+    "value": "cp-mod-cond",
+    "en": "Competitive procedure with negotiation, with substantial modification of the conditions set out in the contract notice or tender specifications",
+    "bg": "Състезателна процедура с договаряне, със съществено изменение на условията, представени в обявлението за поръчката или тръжните спецификации"
+  },
+  {
+    "value": "elem-mod",
+    "en": "Modifications of the contract elements set out in the contract notice or tender specifications, not in compliance with the relevant rules",
+    "bg": "Изменения на елементите от поръчката, представени в обявлението за поръчката или тръжните спецификации, които изменения не са в съответствие с относимите разпоредби"
+  },
+  {
+    "value": "eva-add-crit",
+    "en": "Evaluation using additional award criteria that were not published",
+    "bg": "Оценяване с използване на допълнителни критерии за възлагане, които не са били публикувани"
+  },
+  {
+    "value": "eva-diff-crit",
+    "en": "Evaluation of tenders using award criteria that are different from the ones stated in the contract notice or tender specifications",
+    "bg": "Оценяване на офертите по критерии за възлагане, които са различни от посочените в обявлението за поръчката или в тръжните спецификации"
+  },
+  {
+    "value": "formal",
+    "en": "Formal",
+    "bg": "Формална"
+  },
+  {
+    "value": "ins-audit",
+    "en": "Insufficient audit trail for the award of the contract",
+    "bg": "Недостатъчна одитна следа за възлагането на поръчката"
+  },
+  {
+    "value": "insuf-timl",
+    "en": "Insufficient time for potential tenderers/candidates to obtain the procurement documents",
+    "bg": "Недостатъчно време, предоставено на потенциалните оференти/кандидати за получаване на документацията за поръчката"
+  },
+  {
+    "value": "irr-involv",
+    "en": "Irregular prior involvement of candidates or tenderers with the buyer",
+    "bg": "Нередно предварително участие на кандидати или оференти в отношения с купувача"
+  },
+  {
+    "value": "mod-inco",
+    "en": "Selection criteria or technical specifications were modified after opening of tenders or were incorrectly applied",
+    "bg": "Критериите за подбор или техническите спецификации са били изменени след отварянето на офертите или са били неправилно приложени"
+  },
+  {
+    "value": "nc-proc-eap",
+    "en": "Non-compliance with the procedure for electronic and aggregated procurement",
+    "bg": "Неспазване на процедурата за възлагане на електронни и комбинирани обществени поръчки"
+  },
+  {
+    "value": "nc-timl",
+    "en": "Non-compliance with time limits for receipt of tenders or time limits for receipt of requests to participate",
+    "bg": "Неспазване на сроковете за получаване на офертите или заявленията за участие"
+  },
+  {
+    "value": "ncompl-awcrit",
+    "en": "Failure to describe in sufficient detail the award criteria and their weighting",
+    "bg": "Липса на достатъчно подробно описание на критериите за възлагане и техните тегла"
+  },
+  {
+    "value": "ncompl-cn",
+    "en": "Failure to publish in the contract notice the technical specifications, selection criteria, award criteria (and their weighing), or contract performance conditions",
+    "bg": "Непубликуване в обявлението за поръчка на техническите спецификации, критериите за подбор, критериите за възлагане (и техните тегла) или условията за изпълнение на поръчката"
+  },
+  {
+    "value": "ncompl-com",
+    "en": "Failure to communicate and/or publish clarifications and/or additional information",
+    "bg": "Несъобщаване и/или непубликуване на разяснения и/или допълнителна информация"
+  },
+  {
+    "value": "ncompl-sub",
+    "en": "Insufficient or imprecise definition of the subject matter of the contract",
+    "bg": "Недостатъчно или неточно определение на предмета на поръчката"
+  },
+  {
+    "value": "no-notice",
+    "en": "Lack of publication of contract notice or unjustified direct award",
+    "bg": "Непубликуване на обявление за поръчка или необосновано пряко възлагане"
+  },
+  {
+    "value": "noex-addinfo",
+    "en": "Failure to extend time limits for receipt of tenders or requests to participate where additional information, although requested by the economic operator in good time, is not supplied at the latest six days before the time limit",
+    "bg": "Неудължаване на сроковете за получаване на офертите или исканията за участие, когато допълнителната информация – макар че е поискана своевременно от икономическия оператор – не е предоставена най-късно шест дни преди крайния срок"
+  },
+  {
+    "value": "noex-timl",
+    "en": "Failure to extend time limits for receipt of tenders or requests to participate where significant changes are made to the procurement documents",
+    "bg": "Неудължаване на сроковете за получаване на офертите или заявленията за участие, когато в документацията за поръчката са направени значителни промени"
+  },
+  {
+    "value": "nojust-nolots",
+    "en": "Lack of justification for not subdividing contract into lots",
+    "bg": "Липса на обосновка за неразделяне на поръчката на обособени позиции"
+  },
+  {
+    "value": "npub-limit",
+    "en": "Lack of publication of extended time limits for receipt of tenders or requests to participate",
+    "bg": "Непубликуване на сведения за удължените срокове за получаване на офертите или заявленията за участие"
+  },
+  {
+    "value": "other",
+    "en": "Other",
+    "bg": "Друго"
+  },
+  {
+    "value": "restr-not-tlim",
+    "en": "Restrictions to obtaining the procurement documents, other than insufficient time",
+    "bg": "Ограничения за получаването на документацията за поръчката, различни от недостатъчното време"
+  },
+  {
+    "value": "unj-comp-pro",
+    "en": "Unjustified use of competitive procedure with negotiation, competitive dialogue or innovative partnership",
+    "bg": "Необосновано използване на състезателната процедура с договаряне, състезателния диалог или партньорството за иновации"
+  },
+  {
+    "value": "unj-excl",
+    "en": "Unjustified exclusion of tenderers or candidates",
+    "bg": "Необосновано изключване на оференти или кандидати"
+  },
+  {
+    "value": "unj-lim-subc",
+    "en": "Unjustified limitation of subcontracting",
+    "bg": "Необосновано ограничение на използването на подизпълнители"
+  },
+  {
+    "value": "unj-na-ppr",
+    "en": "Unjustified non-application of public procurement rules",
+    "bg": "Необосновано неприлагане на разпоредбите за обществените поръчки"
+  },
+  {
+    "value": "unj-nrl",
+    "en": "Use of technical specification, selection criterion, award criterion, exclusion criterion, or contract performance condition that are discriminatory because of unjustified national, regional or local preferences",
+    "bg": "Използване на техническа спецификация, критерий за подбор, критерий за възлагане, критерий за изключване или условие за изпълнение на поръчката, които са дискриминационни поради необосновани национални, регионални или местни предпочитания"
+  },
+  {
+    "value": "unj-nrl-other",
+    "en": "Use of technical specifications, selection criteria, award criteria, exclusion criteria, or contract performance conditions that are discriminatory (i.e. restrict access for economic operators) for other reasons than unjustified national, regional or local preferences",
+    "bg": "Използване на технически спецификации, критерии за подбор, критерии за възлагане, критерии за изключване или условия за изпълнение на поръчката, които са дискриминационни (т.е. ограничават достъпа на икономически оператори) по причини, различни от необосновани национални, регионални или местни предпочитания"
+  }
+]

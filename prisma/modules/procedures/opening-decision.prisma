@@ -1,0 +1,79 @@
+enum OpeningDecisionAnnouncementType {
+  CN_CAR
+  PRIOR_INFO
+  NATIONAL
+}
+
+enum OpeningDecisionStatus {
+  DRAFT
+  READY_FOR_APPROVAL
+  SENT_FOR_APPROVAL
+  APPROVED
+  READY_FOR_SIGN
+  SIGNED
+}
+
+enum OpeningDecisionDocumentType {
+  PRELIMINARY_CONTROL
+  COUNCIL_APPROVAL
+  CONCEDENT_SIGNATURE
+}
+
+enum OpeningDecisionDocumentStatus {
+  ACTIVE
+  ARCHIVED
+}
+
+model OpeningDecision {
+  id                                   String                            @id @db.Uuid
+  procedureId                          String                            @unique @db.Uuid
+  procedure                            Procedure                         @relation(fields: [procedureId], references: [id], onDelete: Restrict)
+  isForProcedureAboveEuropeanThreshold Boolean
+  status                               OpeningDecisionStatus             @default(DRAFT)
+
+  announcementType                     OpeningDecisionAnnouncementType?
+  additionalLegalBasis                 String?
+  hasEntryConditions                   Boolean?
+  entryConditions                      Json?
+  additionalOperativeClauses           String[]
+
+  approvalActAuthority                 String?
+  approvalActNumber                    String?
+  approvalActDate                      DateTime?                         @db.Timestamptz(3)
+  signatoryName                        String?
+
+  signedOpeningDecisionDocumentId      String?                           @db.Uuid
+  decisionNumber                       String?
+  decisionDate                         DateTime?                         @db.Timestamptz(3)
+
+  createdAt                            DateTime                          @default(now()) @db.Timestamptz(3)
+  createdByUserId                      String                            @db.Uuid
+  updatedAt                            DateTime                          @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId                      String                            @db.Uuid
+
+  documents                            OpeningDecisionDocument[]
+
+  @@map("opening_decision")
+}
+
+model OpeningDecisionDocument {
+  id                String                        @id @db.Uuid
+  openingDecisionId String                        @db.Uuid
+  openingDecision   OpeningDecision               @relation(fields: [openingDecisionId], references: [id], onDelete: Restrict)
+  type              OpeningDecisionDocumentType
+  status            OpeningDecisionDocumentStatus @default(ACTIVE)
+  documentId        String                        @db.Uuid
+  document          Document                      @relation(fields: [documentId], references: [id], onDelete: Restrict)
+  // The publication as it stood when this version was generated. Null when the
+  // procedure had no publication yet.
+  publicationDocumentId String?                   @db.Uuid
+  publicationDocument   Document?                 @relation("OpeningDecisionDocumentPublication", fields: [publicationDocumentId], references: [id], onDelete: Restrict)
+
+  createdAt         DateTime                      @default(now()) @db.Timestamptz(3)
+  createdByUserId   String                        @db.Uuid
+  updatedAt         DateTime                      @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId   String                        @db.Uuid
+
+  @@index([openingDecisionId])
+  @@map("opening_decision_document")
+}

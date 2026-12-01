@@ -1,0 +1,52 @@
+[
+  {
+    "value": "ENERA",
+    "en": "A",
+    "bg": "A"
+  },
+  {
+    "value": "ENERA1",
+    "en": "A+",
+    "bg": "A+"
+  },
+  {
+    "value": "ENERA2",
+    "en": "A++",
+    "bg": "A++"
+  },
+  {
+    "value": "ENERA3",
+    "en": "A+++",
+    "bg": "A+++"
+  },
+  {
+    "value": "ENERB",
+    "en": "B",
+    "bg": "B"
+  },
+  {
+    "value": "ENERC",
+    "en": "C",
+    "bg": "C"
+  },
+  {
+    "value": "ENERD",
+    "en": "D",
+    "bg": "D"
+  },
+  {
+    "value": "ENERE",
+    "en": "E",
+    "bg": "E"
+  },
+  {
+    "value": "ENERF",
+    "en": "F",
+    "bg": "F"
+  },
+  {
+    "value": "ENERG",
+    "en": "G",
+    "bg": "G"
+  }
+]

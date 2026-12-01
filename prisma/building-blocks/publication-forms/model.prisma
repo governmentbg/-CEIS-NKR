@@ -1,0 +1,105 @@
+enum PublicationFormKind {
+  eforms_ted
+  bg_national
+}
+
+enum PublicationFormStatus {
+  draft
+  ready_to_submit
+  submitting
+  submitted
+  published
+  publication_failed
+}
+
+enum PublicationFormSubmissionStatus {
+  validating
+  validation_failed
+  submitting
+  submitted
+  publishing
+  published
+  publication_failed
+  rejected
+  failed
+  // The officer took back a notice that was awaiting their own confirmation.
+  // Kept distinct from failed and rejected because the submission row is an
+  // audit record: a deliberate withdrawal must stay tellable apart from a
+  // publication that actually went wrong.
+  withdrawn
+}
+
+enum LegacyNoticeCurrency {
+  BGN
+  EUR
+}
+
+model PublicationForm {
+  id              String                @id @db.Uuid
+  formKey         String
+  kind            PublicationFormKind
+  providerVersion String
+  status          PublicationFormStatus @default(draft)
+  answers         Json
+
+  // Imported from the previous registry rather than authored here. Set only by
+  // the migration; a corrigendum or amendment seeded from an imported form does
+  // not inherit it (docs/adr/migration/migration-0001-legacy-data-migration-core.md).
+  isMigrated Boolean @default(false)
+
+  // The notice XML of a migrated published form as the previous registry
+  // published it, and the currency its amounts are in. Written only by the
+  // migration and never changed; a CHECK in the migration sets the two
+  // together. Only the PDF service reads the currency
+  // (docs/adr/migration/migration-0001-legacy-data-migration-core.md,
+  // docs/adr/migration/migration-0012-legacy-amounts-bgn-eur.md).
+  legacyNoticeXml      String?               @db.Text
+  legacyNoticeCurrency LegacyNoticeCurrency?
+
+  // The PDF of this form once published. Written once and never replaced, so the
+  // register always answers with the document it answered with before.
+  exportedDocumentId String? @db.Uuid
+
+  // The version identifier of the notice this form corrects, written once when the
+  // form is created as a corrigendum (null on an original notice). Re-applied onto
+  // the answers on every save, so the reference cannot be rewritten by a crafted
+  // save. See docs/adr/0011-bulgarian-procedure-corrigendum.md.
+  correctedNoticeVersionIdentifier String?
+
+  submissions PublicationFormSubmission[]
+
+  createdAt       DateTime @default(now()) @db.Timestamptz(3)
+  createdByUserId String   @db.Uuid
+  updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String   @db.Uuid
+
+  @@index([formKey])
+  @@map("publication_form")
+}
+
+model PublicationFormSubmission {
+  id                String                          @id @db.Uuid
+  publicationFormId String                          @db.Uuid
+  publicationForm   PublicationForm                 @relation(fields: [publicationFormId], references: [id], onDelete: Restrict)
+  attempt           Int
+  status            PublicationFormSubmissionStatus @default(validating)
+  providerVersion   String
+  noticeAuthorEmail String?
+  submittedAnswers  Json
+  validationReport  Json?
+
+  serializedOutput          String?  @db.Text
+  externalId                String?
+  providerResponse          Json?
+  externalPublicationNumber String?
+  publishedAt               DateTime? @db.Timestamptz(3)
+
+  createdAt       DateTime @default(now()) @db.Timestamptz(3)
+  createdByUserId String   @db.Uuid
+  updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String   @db.Uuid
+
+  @@unique([publicationFormId, attempt])
+  @@index([publicationFormId])
+  @@map("publication_form_submission")
+}

@@ -1,0 +1,12 @@
+// Named monotonic counters backing the official Lot ID sequence numbers — one
+// row per lot type (e.g. "procedure"), shared registry-wide by every lot of that
+// type. Written only through raw SQL (INSERT ... ON CONFLICT DO UPDATE ...
+// RETURNING) so allocation is atomic and gapless. It is intentionally not an
+// audited entity: never mutate it through Prisma model operations, which would
+// trip the audit extension.
+model PublicationNumberSequence {
+  name  String @id
+  value Int
+
+  @@map("publication_number_sequence")
+}

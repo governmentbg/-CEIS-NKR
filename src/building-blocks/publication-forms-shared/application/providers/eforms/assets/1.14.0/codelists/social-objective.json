@@ -1,0 +1,37 @@
+[
+  {
+    "value": "acc-all",
+    "en": "Accessibility for all",
+    "bg": "Достъпност за всички"
+  },
+  {
+    "value": "et-eq",
+    "en": "Ethnic equality",
+    "bg": "Равенство между народностите"
+  },
+  {
+    "value": "gen-eq",
+    "en": "Gender equality",
+    "bg": "Равенство между половете"
+  },
+  {
+    "value": "hum-right",
+    "en": "Human rights due diligence in global supply chains",
+    "bg": "Надлежна проверка по отношение на правата на човека в световните вериги на доставките"
+  },
+  {
+    "value": "opp",
+    "en": "Employment opportunities for the long-term unemployed, disadvantaged and/or for persons with disabilities",
+    "bg": "Възможности за заетост за дългосрочно безработните, лицата в неравностойно положение и/или лицата с увреждания"
+  },
+  {
+    "value": "other",
+    "en": "Other",
+    "bg": "Друго"
+  },
+  {
+    "value": "work-cond",
+    "en": "Fair working conditions",
+    "bg": "Справедливи условия на труд"
+  }
+]

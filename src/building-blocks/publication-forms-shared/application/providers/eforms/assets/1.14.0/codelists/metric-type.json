@@ -1,0 +1,12 @@
+[
+  {
+    "value": "nrg-con-yr",
+    "en": "Energy Consumption in kWh/year",
+    "bg": "Консумация на енергия в kWh/година"
+  },
+  {
+    "value": "nrg-sav-yr",
+    "en": "Energy Savings in kWh/year",
+    "bg": "Икономии на енергия в kWh/година"
+  }
+]

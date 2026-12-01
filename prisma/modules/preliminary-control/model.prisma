@@ -1,0 +1,51 @@
+enum ProcedureBatchPreliminaryControlDocumentType {
+  OPINION // Становище за осъществен предварителен контрол
+  RECOMMENDATIONS_REPORT // Справка за отразяване на препоръките
+}
+
+enum ProcedureBatchPreliminaryControlDocumentStatus {
+  ACTIVE
+  ARCHIVED
+}
+
+model ProcedureBatchPreliminaryControl {
+  id   String @id @db.Uuid
+  name String
+
+  documents ProcedureBatchPreliminaryControlDocument[]
+
+  createdAt       DateTime @default(now()) @db.Timestamptz(3)
+  createdByUserId String   @db.Uuid
+  updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String   @db.Uuid
+
+  @@index([createdAt])
+  @@map("procedure_batch_preliminary_control")
+}
+
+model ProcedureBatchPreliminaryControlDocument {
+  id            String                                         @id @db.Uuid
+  controlId     String                                         @db.Uuid
+  type          ProcedureBatchPreliminaryControlDocumentType
+  status        ProcedureBatchPreliminaryControlDocumentStatus @default(ACTIVE)
+  versionNumber Int
+  htmlContent   String                                         @db.Text
+
+  documentId  String?   @unique @db.Uuid
+  generatedAt DateTime? @db.Timestamptz(3)
+
+  control  ProcedureBatchPreliminaryControl @relation(fields: [controlId], references: [id], onDelete: Restrict)
+  document Document?                        @relation(fields: [documentId], references: [id], onDelete: Restrict)
+
+  createdAt       DateTime @default(now()) @db.Timestamptz(3)
+  createdByUserId String   @db.Uuid
+  updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String   @db.Uuid
+
+  // At most one ACTIVE version per (control, type), and the PDF/generatedAt and
+  // archived-has-PDF rules, are enforced by a partial unique index and CHECK
+  // constraints created in the migration — Prisma cannot express either.
+  @@unique([controlId, type, versionNumber])
+  @@index([controlId])
+  @@map("procedure_batch_preliminary_control_document")
+}

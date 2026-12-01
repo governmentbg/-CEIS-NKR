@@ -1,0 +1,22 @@
+[
+  {
+    "value": "env-imp",
+    "en": "Reduction of environmental impacts",
+    "bg": "Намаление на екологичното въздействие"
+  },
+  {
+    "value": "inn-pur",
+    "en": "Innovative purchase",
+    "bg": "Покупка на новаторски решения"
+  },
+  {
+    "value": "none",
+    "en": "No strategic procurement",
+    "bg": "Няма стратегическа обществена поръчка"
+  },
+  {
+    "value": "soc-obj",
+    "en": "Fulfilment of social objectives",
+    "bg": "Постигане на социални цели"
+  }
+]

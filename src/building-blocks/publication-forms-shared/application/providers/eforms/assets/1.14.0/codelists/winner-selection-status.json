@@ -1,0 +1,17 @@
+[
+  {
+    "value": "clos-nw",
+    "en": "No winner was chosen and the competition is closed.",
+    "bg": "Победител не е избран, а състезателната процедура е приключена."
+  },
+  {
+    "value": "open-nw",
+    "en": "The winner was not yet chosen, but the competition is still ongoing.",
+    "bg": "Победителят още не е избран, но състезателната процедура продължава."
+  },
+  {
+    "value": "selec-w",
+    "en": "At least one winner was chosen.",
+    "bg": "Избран е най-малко един победител."
+  }
+]

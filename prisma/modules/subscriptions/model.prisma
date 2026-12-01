@@ -1,0 +1,93 @@
+enum SubscriptionFilterType {
+    NEW_PROCEDURES
+    PROCEDURE_CHANGES
+    NEW_CONCESSIONS
+    CONCESSION_CHANGES
+}
+
+model EmailSubscription {
+    id     String      @id @db.Uuid
+    email  String      @unique
+    locale CultureType
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    filters SubscriptionFilter[]
+
+    @@map("email_subscription")
+}
+
+model SubscriptionFilter {
+    id                  String                 @id @db.Uuid
+    emailSubscriptionId String                 @db.Uuid
+    emailSubscription   EmailSubscription      @relation(fields: [emailSubscriptionId], references: [id], onDelete: Restrict)
+    type                SubscriptionFilterType
+    filter              Json
+    canonicalFilterKey  String
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    @@unique([emailSubscriptionId, type, canonicalFilterKey])
+    @@index([type])
+    @@map("subscription_filter")
+}
+
+// One row per email awaiting confirmation: holds the single filter staged by
+// the subscribe request and the hashed code the applicant must enter to have
+// it promoted into EmailSubscription/SubscriptionFilter. Re-requesting for
+// the same email replaces this row's code and staged filter in place rather
+// than adding a second row, so at most one confirmation can be outstanding
+// per email at a time.
+model SubscriptionConfirmation {
+    id                 String                 @id @db.Uuid
+    email              String                 @unique
+    locale             CultureType
+    type               SubscriptionFilterType
+    filter             Json
+    canonicalFilterKey String
+    codeHash           String
+    attemptCount       Int                    @default(0)
+
+    // Set when the last attempt to email this code threw, so a later request
+    // within the resend cooldown still tries to deliver it instead of silently
+    // treating the (never-received) code as already sent.
+    lastSendFailed Boolean @default(false)
+
+    // Captured per request, to throttle how many codes one source can trigger.
+    ipAddress String?  @db.VarChar(64)
+    sentAt    DateTime @db.Timestamptz(3)
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    @@index([ipAddress, sentAt])
+    @@map("subscription_confirmation")
+}
+
+// Append-only watermark log: one row per completed digest tick, read by the
+// next tick to resolve "since last successful run" without a calendar-day
+// boundary. Never updated after being written; updatedAt/updatedByUserId are
+// still present because the audit-user-extension only auto-fills
+// createdByUserId when a model carries both tracking fields together.
+model SubscriptionDigestRun {
+    id                String   @id @db.Uuid
+    startedAt         DateTime @db.Timestamptz(3)
+    completedAt       DateTime @db.Timestamptz(3)
+    matchedEmailCount Int
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    @@index([completedAt])
+    @@map("subscription_digest_run")
+}

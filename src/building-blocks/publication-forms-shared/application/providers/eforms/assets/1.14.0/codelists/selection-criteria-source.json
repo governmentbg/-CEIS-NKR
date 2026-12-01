@@ -1,0 +1,17 @@
+[
+  {
+    "value": "epo-acc-espd-request",
+    "en": "European Single Procurement Document Request",
+    "bg": "Искане във връзка с единен европейски документ за обществени поръчки"
+  },
+  {
+    "value": "epo-notice",
+    "en": "Notice",
+    "bg": "Уведомление"
+  },
+  {
+    "value": "epo-procurement-document",
+    "en": "Procurement Document",
+    "bg": "Документ за обществени поръчки"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "value": "anyw",
+    "en": "Anywhere",
+    "bg": "На всяко място"
+  },
+  {
+    "value": "anyw-cou",
+    "en": "Anywhere in the given country",
+    "bg": "На всяко място в дадена държава"
+  },
+  {
+    "value": "anyw-eea",
+    "en": "Anywhere in the European Economic Area",
+    "bg": "На всяко място в Европейското икономическо пространство"
+  }
+]

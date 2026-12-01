@@ -1,0 +1,52 @@
+[
+  {
+    "value": "all-rej",
+    "en": "All tenders, requests to participate or projects were withdrawn or found inadmissible",
+    "bg": "Всички оферти, заявления за участие или проекти са били оттеглени или определени като недопустими."
+  },
+  {
+    "value": "chan-need",
+    "en": "Decision of the buyer, because of a change in needs",
+    "bg": "Решение на купувача поради промяна на потребностите"
+  },
+  {
+    "value": "ins-fund",
+    "en": "Decision of the buyer, because of insufficient funds",
+    "bg": "Решение на купувача поради недостатъчни средства"
+  },
+  {
+    "value": "no-rece",
+    "en": "No tenders, requests to participate or projects were received",
+    "bg": "Не са получени оферти, заявления за участие или проекти"
+  },
+  {
+    "value": "no-signed",
+    "en": "The highest ranked tenderer(s) refused to sign the contract",
+    "bg": "Класираният най-напред оферент (оференти) е отказал да подпише договора"
+  },
+  {
+    "value": "one-admis",
+    "en": "Only one admissible tender, request to participate or project was received",
+    "bg": "Получена е само една допустима оферта, искане за участие или проект"
+  },
+  {
+    "value": "other",
+    "en": "Other",
+    "bg": "Друго"
+  },
+  {
+    "value": "rev-body",
+    "en": "Decision of a review body or another judicial body",
+    "bg": "Решение на орган за преразглеждане (обжалване) или друг съдебен орган"
+  },
+  {
+    "value": "rev-buyer",
+    "en": "Decision of the buyer following a tenderer's request to review the award",
+    "bg": "Решение на купувача вследствие на искане на оферента за преразглеждане на възлагането"
+  },
+  {
+    "value": "tch-pr-error",
+    "en": "Decision of the buyer, not following a tenderer's request to review the award, because of technical or procedural errors",
+    "bg": "Решение на купувача, което не е вследствие на искане на оферента за преразглеждане на възлагането, поради технически или процедурни грешки"
+  }
+]

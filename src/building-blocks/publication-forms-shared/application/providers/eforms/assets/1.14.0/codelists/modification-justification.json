@@ -1,0 +1,32 @@
+[
+  {
+    "value": "add-wss",
+    "en": "Need for additional works, services or supplies by the original contractor.",
+    "bg": "Потребност от допълнително строителство, услуги или доставки от първоначалния изпълнител."
+  },
+  {
+    "value": "mod-cir",
+    "en": "Need for modifications because of circumstances which a diligent buyer could not predict.",
+    "bg": "Потребност от изменения поради обстоятелства, които добросъвестен купувач не би могъл да предвиди."
+  },
+  {
+    "value": "mod-minv",
+    "en": "Modifications under a minimal value (\"de minimis\").",
+    "bg": "Изменения с минимална стойност („de minimis“)."
+  },
+  {
+    "value": "mod-nons",
+    "en": "Modifications that are not substantial.",
+    "bg": "Изменения, които не са съществени."
+  },
+  {
+    "value": "mod-repl",
+    "en": "Modifications where a new contractor replaces an old contractor because of succession or when the buyer assumes the contractor’s obligations towards its subcontractors.",
+    "bg": "Изменения в случаите, когато нов изпълнител заменя стар изпълнител поради правоприемство или когато купувачът поема задълженията на изпълнителя към подизпълнителите му."
+  },
+  {
+    "value": "mod-rev",
+    "en": "Modifications based on review clauses or options.",
+    "bg": "Изменения въз основа на клаузи за преразглеждане (обжалване) или опции."
+  }
+]

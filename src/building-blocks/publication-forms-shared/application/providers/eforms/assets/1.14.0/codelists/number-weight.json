@@ -1,0 +1,37 @@
+[
+  {
+    "value": "dec-exa",
+    "en": "Weight (decimal, exact)",
+    "bg": "Тегло (десетична дроб, точна величина)"
+  },
+  {
+    "value": "dec-mid",
+    "en": "Weight (decimal, middle of a range)",
+    "bg": "Тегло (десетична дроб, средна величина за диапазон)"
+  },
+  {
+    "value": "ord-imp",
+    "en": "Order of importance",
+    "bg": "Ред на значимост"
+  },
+  {
+    "value": "per-exa",
+    "en": "Weight (percentage, exact)",
+    "bg": "Тегло (процентен дял, точна величина)"
+  },
+  {
+    "value": "per-mid",
+    "en": "Weight (percentage, middle of a range)",
+    "bg": "Тегло (процентен дял, средна величина за диапазон)"
+  },
+  {
+    "value": "poi-exa",
+    "en": "Weight (points, exact)",
+    "bg": "Тегло (точки, точна величина)"
+  },
+  {
+    "value": "poi-mid",
+    "en": "Weight (points, middle of a range)",
+    "bg": "Тегло (точки, средна величина за диапазон)"
+  }
+]

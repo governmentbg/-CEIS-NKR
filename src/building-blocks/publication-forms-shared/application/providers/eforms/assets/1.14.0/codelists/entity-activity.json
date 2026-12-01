@@ -1,0 +1,52 @@
+[
+  {
+    "value": "airport",
+    "en": "Airport-related activities",
+    "bg": "Летищни дейности"
+  },
+  {
+    "value": "electricity",
+    "en": "Electricity-related activities",
+    "bg": "Дейности, свързани с електроенергия"
+  },
+  {
+    "value": "gas-heat",
+    "en": "Production, transport or distribution of gas or heat",
+    "bg": "Производство, пренос или разпределение на газ или топлинна енергия"
+  },
+  {
+    "value": "gas-oil",
+    "en": "Extraction of gas or oil",
+    "bg": "Добив на нефт или газ"
+  },
+  {
+    "value": "port",
+    "en": "Port-related activities",
+    "bg": "Пристанищни дейности"
+  },
+  {
+    "value": "post",
+    "en": "Postal services",
+    "bg": "Пощенски услуги"
+  },
+  {
+    "value": "rail",
+    "en": "Railway services",
+    "bg": "Железопътни услуги"
+  },
+  {
+    "value": "solid-fuel",
+    "en": "Exploration or extraction of coal or other solid fuels",
+    "bg": "Проучване или добив на въглища или други твърди горива"
+  },
+  {
+    "value": "urttb",
+    "en": "Urban railway, tramway, trolleybus or bus services",
+    "bg": "Градски железопътни, трамвайни, тролейбусни или автобусни услуги"
+  },
+  {
+    "value": "water",
+    "en": "Water-related activities",
+    "bg": "Дейности, свързани с вода"
+  }
+]

@@ -1,0 +1,21 @@
+enum ConcedentType {
+  state
+  municipal
+}
+
+model Concedent {
+  id              String        @id @db.Uuid
+  organizationId  String        @unique @db.Uuid
+  concedentType    ConcedentType
+  organizationName String
+  concedentName    String
+  nameHistory     String?
+  createdAt       DateTime      @default(now()) @db.Timestamptz(3)
+  createdByUserId String        @db.Uuid
+  updatedAt       DateTime      @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String        @db.Uuid
+  organization    Organization  @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+  contactDetails  ConcedentContactDetails[]
+
+  @@map("concedent")
+}

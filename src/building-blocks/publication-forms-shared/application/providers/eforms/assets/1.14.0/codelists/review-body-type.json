@@ -1,0 +1,37 @@
+[
+  {
+    "value": "1-inst",
+    "en": "First instance",
+    "bg": "Първа инстанция"
+  },
+  {
+    "value": "2-inst",
+    "en": "Second instance",
+    "bg": "Втора инстанция"
+  },
+  {
+    "value": "3-inst",
+    "en": "Third instance",
+    "bg": "Трета инстанция"
+  },
+  {
+    "value": "4-inst",
+    "en": "Fourth instance",
+    "bg": "Четвърта инстанция"
+  },
+  {
+    "value": "5-inst",
+    "en": "Fifth instance",
+    "bg": "Пета инстанция"
+  },
+  {
+    "value": "buyer",
+    "en": "Buyer",
+    "bg": "Купувач"
+  },
+  {
+    "value": "other",
+    "en": "Other",
+    "bg": "Друг"
+  }
+]

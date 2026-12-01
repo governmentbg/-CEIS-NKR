@@ -1,0 +1,3092 @@
+{
+  "OPT-300-Procedure-Buyer": {
+    "type": "id-ref",
+    "required": true,
+    "idSchemes": [
+      "ORG"
+    ],
+    "pattern": "^ORG-\\d{4}$"
+  },
+  "BT-11-Procedure-Buyer": {
+    "type": "code",
+    "codeListId": "buyer-legal-type",
+    "required": true
+  },
+  "BT-740-Procedure-Buyer": {
+    "type": "code",
+    "codeListId": "buyer-contracting-type",
+    "required": true
+  },
+  "BT-10-Procedure-Buyer": {
+    "type": "code",
+    "codeListId": "authority-activity",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "notIn",
+        "field": {
+          "id": "BT-11-Procedure-Buyer",
+          "absolute": false
+        },
+        "values": [
+          "body-pl",
+          "body-pl-cga",
+          "body-pl-la",
+          "body-pl-ra",
+          "cga",
+          "def-cont",
+          "eu-ins-bod-ag",
+          "int-org",
+          "la",
+          "org-sub",
+          "org-sub-cga",
+          "org-sub-la",
+          "org-sub-ra",
+          "ra"
+        ]
+      }
+    }
+  },
+  "BT-610-Procedure-Buyer": {
+    "type": "code",
+    "codeListId": "entity-activity",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "notIn",
+        "field": {
+          "id": "BT-11-Procedure-Buyer",
+          "absolute": false
+        },
+        "values": [
+          "pub-undert",
+          "pub-undert-cga",
+          "pub-undert-la",
+          "pub-undert-ra",
+          "spec-rights-entity"
+        ]
+      }
+    }
+  },
+  "BT-508-Procedure-Buyer": {
+    "type": "url",
+    "maxLength": 400,
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "OPT-300-Procedure-SProvider": {
+    "type": "id-ref",
+    "idSchemes": [
+      "ORG"
+    ],
+    "pattern": "^ORG-\\d{4}$"
+  },
+  "OPT-030-Procedure-SProvider": {
+    "type": "code",
+    "codeListId": "organisation-role-service",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "OPT-300-Procedure-SProvider",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "OPP-090-Procedure": {
+    "type": "id",
+    "pattern": "^([a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}-(0[1-9]|[1-9]\\d)|(\\d{1,8})-(19|20)\\d\\d)$"
+  },
+  "BT-01-notice": {
+    "type": "code",
+    "codeListId": "legal-basis-14",
+    "required": true
+  },
+  "BT-01(c)-Procedure": {
+    "type": "id"
+  },
+  "BT-01(d)-Procedure": {
+    "type": "text-multilingual",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-01(c)-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-01(e)-Procedure": {
+    "type": "id"
+  },
+  "BT-01(f)-Procedure": {
+    "type": "text-multilingual",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-01(e)-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-22-Procedure": {
+    "type": "id"
+  },
+  "BT-21-Procedure": {
+    "type": "text-multilingual",
+    "maxLength": 400,
+    "required": true
+  },
+  "BT-24-Procedure": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "required": true
+  },
+  "BT-23-Procedure": {
+    "type": "code",
+    "codeListId": "contract-nature",
+    "required": true
+  },
+  "BT-531-Procedure": {
+    "type": "code",
+    "codeListId": "contract-nature",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-23-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-27-Procedure": {
+    "type": "amount"
+  },
+  "BT-26(m)-Procedure": {
+    "type": "code",
+    "codeListId": "classification-type",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-262-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-262-Procedure": {
+    "type": "code",
+    "codeListId": "cpv",
+    "required": true
+  },
+  "BT-26(a)-Procedure": {
+    "type": "code",
+    "codeListId": "classification-type",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-263-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-263-Procedure": {
+    "type": "code",
+    "codeListId": "cpv"
+  },
+  "BT-5101(a)-Procedure": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-5131-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-5101(b)-Procedure": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-5101(a)-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-5101(c)-Procedure": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-5101(b)-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-5131-Procedure": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-727-Procedure",
+              "absolute": false
+            }
+          },
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-5141-Procedure",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "BT-5121-Procedure": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-5131-Procedure",
+          "absolute": false
+        }
+      }
+    },
+    "requiredWhen": {
+      "op": "and",
+      "operands": [
+        {
+          "op": "in",
+          "field": {
+            "id": "BT-5141-Procedure",
+            "absolute": false
+          },
+          "values": [
+            "postcode-country"
+          ]
+        },
+        {
+          "op": "present",
+          "field": {
+            "id": "BT-5101(a)-Procedure",
+            "absolute": false
+          }
+        }
+      ]
+    }
+  },
+  "BT-5071-Procedure": {
+    "type": "code",
+    "codeListId": "nuts-lvl3",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-727-Procedure",
+              "absolute": false
+            }
+          },
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-5141-Procedure",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    },
+    "requiredWhen": {
+      "op": "and",
+      "operands": [
+        {
+          "op": "absent",
+          "field": {
+            "id": "BT-727-Procedure",
+            "absolute": false
+          }
+        },
+        {
+          "op": "in",
+          "field": {
+            "id": "BT-5141-Procedure",
+            "absolute": false
+          },
+          "values": [
+            "nuts-country"
+          ]
+        }
+      ]
+    }
+  },
+  "BT-5141-Procedure": {
+    "type": "code",
+    "codeListId": "country",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "in",
+        "field": {
+          "id": "BT-727-Procedure",
+          "absolute": false
+        },
+        "values": [
+          "anyw",
+          "anyw-eea"
+        ]
+      }
+    }
+  },
+  "BT-727-Procedure": {
+    "type": "code",
+    "codeListId": "other-place-service",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "present",
+        "field": {
+          "id": "BT-5071-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-728-Procedure": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "and",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-727-Procedure",
+              "absolute": false
+            }
+          },
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-5141-Procedure",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    },
+    "requiredWhen": {
+      "op": "and",
+      "operands": [
+        {
+          "op": "absent",
+          "field": {
+            "id": "BT-727-Procedure",
+            "absolute": false
+          }
+        },
+        {
+          "op": "absent",
+          "field": {
+            "id": "BT-5071-Procedure",
+            "absolute": false
+          }
+        },
+        {
+          "op": "absent",
+          "field": {
+            "id": "BT-5131-Procedure",
+            "absolute": false
+          }
+        }
+      ]
+    }
+  },
+  "BT-806-Procedure": {
+    "type": "code",
+    "codeListId": "exclusion-grounds-source",
+    "required": true
+  },
+  "BT-67(a)-Procedure": {
+    "type": "code",
+    "codeListId": "exclusion-ground",
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-806-Procedure",
+        "absolute": false
+      },
+      "value": "epo-notice"
+    }
+  },
+  "BT-67(b)-Procedure": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-67(a)-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-09(a)-Procedure": {
+    "type": "id",
+    "pattern": "^CrossBorderLaw$"
+  },
+  "BT-09(b)-Procedure": {
+    "type": "text-multilingual",
+    "maxLength": 1000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-09(a)-Procedure",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-105-Procedure": {
+    "type": "code",
+    "codeListId": "procurement-procedure-type"
+  },
+  "BT-763-Procedure": {
+    "type": "code",
+    "codeListId": "tenderlot-presentation",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "compare",
+        "term": {
+          "fn": "count",
+          "field": {
+            "id": "BT-137-Lot",
+            "absolute": true
+          }
+        },
+        "cmp": "<",
+        "value": 2
+      }
+    }
+  },
+  "BT-300-Procedure": {
+    "type": "text-multilingual",
+    "maxLength": 10000
+  },
+  "BT-330-Procedure": {
+    "type": "id-ref",
+    "idSchemes": [
+      "GLO"
+    ],
+    "pattern": "^GLO-\\d{4}$"
+  },
+  "BT-1375-Procedure": {
+    "type": "id-ref",
+    "idSchemes": [
+      "LOT"
+    ],
+    "pattern": "^LOT-\\d{4}$"
+  },
+  "BT-31-Procedure": {
+    "type": "integer",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "compare",
+        "term": {
+          "fn": "count",
+          "field": {
+            "id": "BT-137-Lot",
+            "absolute": true
+          }
+        },
+        "cmp": "<",
+        "value": 2
+      }
+    },
+    "pattern": "^(\\d+)$",
+    "min": 0,
+    "max": 9999
+  },
+  "BT-33-Procedure": {
+    "type": "integer",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "compare",
+        "term": {
+          "fn": "count",
+          "field": {
+            "id": "BT-137-Lot",
+            "absolute": true
+          }
+        },
+        "cmp": "<",
+        "value": 2
+      }
+    },
+    "pattern": "^(\\d+)$",
+    "min": 0,
+    "max": 9999
+  },
+  "BT-137-Lot": {
+    "type": "id",
+    "required": true,
+    "idScheme": "LOT",
+    "pattern": "^LOT-\\d{4}$"
+  },
+  "BT-125(i)-Lot": {
+    "type": "id",
+    "pattern": "^([a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}-(0[1-9]|[1-9]\\d)|(\\d{1,8})-(19|20)\\d\\d)$"
+  },
+  "BT-1251-Lot": {
+    "type": "text",
+    "maxLength": 30,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-125(i)-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-22-Lot": {
+    "type": "id"
+  },
+  "BT-21-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 400,
+    "required": true
+  },
+  "BT-24-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "required": true
+  },
+  "BT-23-Lot": {
+    "type": "code",
+    "codeListId": "contract-nature",
+    "required": true
+  },
+  "BT-531-Lot": {
+    "type": "code",
+    "codeListId": "contract-nature",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-23-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-25-Lot": {
+    "type": "number"
+  },
+  "BT-625-Lot": {
+    "type": "code",
+    "codeListId": "measurement-unit",
+    "unitOf": "BT-25-Lot"
+  },
+  "BT-726-Lot": {
+    "type": "indicator",
+    "codeListId": "indicator"
+  },
+  "BT-27-Lot": {
+    "type": "amount"
+  },
+  "BT-26(m)-Lot": {
+    "type": "code",
+    "codeListId": "classification-type",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-262-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-262-Lot": {
+    "type": "code",
+    "codeListId": "cpv",
+    "required": true
+  },
+  "BT-26(a)-Lot": {
+    "type": "code",
+    "codeListId": "classification-type",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-263-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-263-Lot": {
+    "type": "code",
+    "codeListId": "cpv"
+  },
+  "BT-06-Lot": {
+    "type": "code",
+    "codeListId": "strategic-procurement"
+  },
+  "BT-777-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-06-Lot",
+              "absolute": false
+            }
+          },
+          {
+            "op": "eq",
+            "field": {
+              "id": "BT-06-Lot",
+              "absolute": false
+            },
+            "value": "none"
+          }
+        ]
+      }
+    }
+  },
+  "BT-774-Lot": {
+    "type": "code",
+    "codeListId": "environmental-impact"
+  },
+  "BT-805-Lot": {
+    "type": "code",
+    "codeListId": "gpp-criteria"
+  },
+  "BT-775-Lot": {
+    "type": "code",
+    "codeListId": "social-objective"
+  },
+  "BT-776-Lot": {
+    "type": "code",
+    "codeListId": "innovative-acquisition"
+  },
+  "BT-754-Lot": {
+    "type": "code",
+    "codeListId": "accessibility"
+  },
+  "BT-755-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-754-Lot",
+        "absolute": false
+      },
+      "value": "n-inc-just"
+    }
+  },
+  "BT-5101(a)-Lot": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-5131-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-5101(b)-Lot": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-5101(a)-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-5101(c)-Lot": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-5101(b)-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-5131-Lot": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-727-Lot",
+              "absolute": false
+            }
+          },
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-5141-Lot",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "BT-5121-Lot": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-5131-Lot",
+          "absolute": false
+        }
+      }
+    },
+    "requiredWhen": {
+      "op": "and",
+      "operands": [
+        {
+          "op": "in",
+          "field": {
+            "id": "BT-5141-Lot",
+            "absolute": false
+          },
+          "values": [
+            "postcode-country"
+          ]
+        },
+        {
+          "op": "present",
+          "field": {
+            "id": "BT-5101(a)-Lot",
+            "absolute": false
+          }
+        }
+      ]
+    }
+  },
+  "BT-5071-Lot": {
+    "type": "code",
+    "codeListId": "nuts-lvl3",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-727-Lot",
+              "absolute": false
+            }
+          },
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-5141-Lot",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    },
+    "requiredWhen": {
+      "op": "and",
+      "operands": [
+        {
+          "op": "absent",
+          "field": {
+            "id": "BT-727-Lot",
+            "absolute": false
+          }
+        },
+        {
+          "op": "in",
+          "field": {
+            "id": "BT-5141-Lot",
+            "absolute": false
+          },
+          "values": [
+            "nuts-country"
+          ]
+        }
+      ]
+    }
+  },
+  "BT-5141-Lot": {
+    "type": "code",
+    "codeListId": "country",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "in",
+        "field": {
+          "id": "BT-727-Lot",
+          "absolute": false
+        },
+        "values": [
+          "anyw",
+          "anyw-eea"
+        ]
+      }
+    }
+  },
+  "BT-727-Lot": {
+    "type": "code",
+    "codeListId": "other-place-service",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "present",
+        "field": {
+          "id": "BT-5071-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-728-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "and",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-727-Lot",
+              "absolute": false
+            }
+          },
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-5141-Lot",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    },
+    "requiredWhen": {
+      "op": "and",
+      "operands": [
+        {
+          "op": "absent",
+          "field": {
+            "id": "BT-727-Lot",
+            "absolute": false
+          }
+        },
+        {
+          "op": "absent",
+          "field": {
+            "id": "BT-5071-Lot",
+            "absolute": false
+          }
+        },
+        {
+          "op": "absent",
+          "field": {
+            "id": "BT-5131-Lot",
+            "absolute": false
+          }
+        }
+      ]
+    }
+  },
+  "BT-538-Lot": {
+    "type": "code",
+    "codeListId": "duration",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-36-Lot",
+              "absolute": false
+            }
+          },
+          {
+            "op": "and",
+            "operands": [
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-537-Lot",
+                  "absolute": false
+                }
+              },
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-536-Lot",
+                  "absolute": false
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "BT-536-Lot": {
+    "type": "date",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "and",
+            "operands": [
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-36-Lot",
+                  "absolute": false
+                }
+              },
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-537-Lot",
+                  "absolute": false
+                }
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "operands": [
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-538-Lot",
+                  "absolute": false
+                }
+              },
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-537-Lot",
+                  "absolute": false
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pattern": "^((((1[6-9]|[2-9]\\d)\\d{2})-(((0[13578]|1[02]))-31|((0[13-9]|1[0-2])-(29|30))))|(((((1[6-9]|[2-9]\\d)(0[48]|[2468][048]|[13579][26])|((16|[2468][048]|[3579][26])00)))-02-29))|(((1[6-9]|[2-9]\\d)\\d{2})-((0[1-9])|(1[0-2]))-(0[1-9]|1\\d|2[0-8])))(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$"
+  },
+  "BT-537-Lot": {
+    "type": "date",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "and",
+            "operands": [
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-536-Lot",
+                  "absolute": false
+                }
+              },
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-538-Lot",
+                  "absolute": false
+                }
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "operands": [
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-536-Lot",
+                  "absolute": false
+                }
+              },
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-36-Lot",
+                  "absolute": false
+                }
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "operands": [
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-538-Lot",
+                  "absolute": false
+                }
+              },
+              {
+                "op": "eq",
+                "field": {
+                  "id": "BT-538-Lot",
+                  "absolute": false
+                },
+                "value": "UNLIMITED"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pattern": "^((((1[6-9]|[2-9]\\d)\\d{2})-(((0[13578]|1[02]))-31|((0[13-9]|1[0-2])-(29|30))))|(((((1[6-9]|[2-9]\\d)(0[48]|[2468][048]|[13579][26])|((16|[2468][048]|[3579][26])00)))-02-29))|(((1[6-9]|[2-9]\\d)\\d{2})-((0[1-9])|(1[0-2]))-(0[1-9]|1\\d|2[0-8])))(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$"
+  },
+  "BT-36-Lot": {
+    "type": "measure",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "and",
+            "operands": [
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-537-Lot",
+                  "absolute": false
+                }
+              },
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-536-Lot",
+                  "absolute": false
+                }
+              }
+            ]
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-538-Lot",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    },
+    "pattern": "^(\\d+)$",
+    "min": 0,
+    "max": 9999,
+    "unitFieldId": "BT-36-Lot-Unit"
+  },
+  "BT-54-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000
+  },
+  "BT-767-Lot": {
+    "type": "indicator",
+    "codeListId": "indicator"
+  },
+  "BT-122-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-767-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    }
+  },
+  "BT-123-Lot": {
+    "type": "url",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-767-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    },
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "BT-60-Lot": {
+    "type": "code",
+    "codeListId": "eu-funded"
+  },
+  "BT-7220-Lot": {
+    "type": "code",
+    "codeListId": "eu-programme"
+  },
+  "BT-5010-Lot": {
+    "type": "id"
+  },
+  "BT-6140-Lot": {
+    "type": "text-multilingual",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "and",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-7220-Lot",
+              "absolute": false
+            }
+          },
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-5010-Lot",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "OPT-301-Lot-FiscalLegis": {
+    "type": "id-ref",
+    "idSchemes": [
+      "ORG",
+      "TPO"
+    ],
+    "pattern": "^(ORG|TPO)-\\d{4}$"
+  },
+  "OPT-110-Lot-FiscalLegis": {
+    "type": "url",
+    "maxLength": 400,
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "OPT-111-Lot-FiscalLegis": {
+    "type": "id"
+  },
+  "OPT-301-Lot-EnvironLegis": {
+    "type": "id-ref",
+    "idSchemes": [
+      "ORG",
+      "TPO"
+    ],
+    "pattern": "^(ORG|TPO)-\\d{4}$"
+  },
+  "OPT-120-Lot-EnvironLegis": {
+    "type": "url",
+    "maxLength": 400,
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "OPT-112-Lot-EnvironLegis": {
+    "type": "id"
+  },
+  "OPT-301-Lot-EmployLegis": {
+    "type": "id-ref",
+    "idSchemes": [
+      "ORG",
+      "TPO"
+    ],
+    "pattern": "^(ORG|TPO)-\\d{4}$"
+  },
+  "OPT-130-Lot-EmployLegis": {
+    "type": "url",
+    "maxLength": 400,
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "OPT-113-Lot-EmployLegis": {
+    "type": "id"
+  },
+  "BT-300-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 10000
+  },
+  "BT-821-Lot": {
+    "type": "code",
+    "codeListId": "selection-criteria-source",
+    "required": true
+  },
+  "BT-809-Lot": {
+    "type": "code",
+    "codeListId": "selection-criterion",
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-821-Lot",
+        "absolute": false
+      },
+      "value": "epo-notice"
+    }
+  },
+  "BT-750-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-809-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-40-Lot": {
+    "type": "indicator",
+    "codeListId": "indicator",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-809-Lot",
+              "absolute": false
+            }
+          },
+          {
+            "op": "not",
+            "operand": {
+              "op": "eq",
+              "field": {
+                "id": "BT-52-Lot",
+                "absolute": false
+              },
+              "value": "true"
+            }
+          },
+          {
+            "op": "notIn",
+            "field": {
+              "id": "BT-105-Procedure",
+              "absolute": false
+            },
+            "values": [
+              "comp-dial",
+              "innovation",
+              "neg-w-call",
+              "oth-mult",
+              "restricted"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "BT-7531-Lot": {
+    "type": "code",
+    "codeListId": "number-weight",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-752-Lot-WeightNumber",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-752-Lot-WeightNumber": {
+    "type": "number",
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-40-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    }
+  },
+  "BT-7532-Lot": {
+    "type": "code",
+    "codeListId": "number-threshold",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-752-Lot-ThresholdNumber",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-752-Lot-ThresholdNumber": {
+    "type": "number",
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-40-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    }
+  },
+  "BT-52-Lot": {
+    "type": "indicator",
+    "codeListId": "indicator",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "eq",
+            "field": {
+              "id": "BT-105-Procedure",
+              "absolute": false
+            },
+            "value": "open"
+          },
+          {
+            "op": "eq",
+            "field": {
+              "id": "BT-105-Procedure",
+              "absolute": false
+            },
+            "value": "oth-single"
+          },
+          {
+            "op": "eq",
+            "field": {
+              "id": "BT-105-Procedure",
+              "absolute": false
+            },
+            "value": "neg-wo-call"
+          }
+        ]
+      }
+    }
+  },
+  "BT-661-Lot": {
+    "type": "indicator",
+    "codeListId": "indicator",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "eq",
+            "field": {
+              "id": "BT-105-Procedure",
+              "absolute": false
+            },
+            "value": "open"
+          },
+          {
+            "op": "eq",
+            "field": {
+              "id": "BT-105-Procedure",
+              "absolute": false
+            },
+            "value": "oth-single"
+          },
+          {
+            "op": "eq",
+            "field": {
+              "id": "BT-105-Procedure",
+              "absolute": false
+            },
+            "value": "neg-wo-call"
+          }
+        ]
+      }
+    }
+  },
+  "BT-51-Lot": {
+    "type": "integer",
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-661-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    },
+    "pattern": "^(\\d+)$",
+    "min": 0,
+    "max": 9999
+  },
+  "BT-50-Lot": {
+    "type": "integer",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "eq",
+            "field": {
+              "id": "BT-105-Procedure",
+              "absolute": false
+            },
+            "value": "open"
+          },
+          {
+            "op": "eq",
+            "field": {
+              "id": "BT-105-Procedure",
+              "absolute": false
+            },
+            "value": "oth-single"
+          },
+          {
+            "op": "eq",
+            "field": {
+              "id": "BT-105-Procedure",
+              "absolute": false
+            },
+            "value": "neg-wo-call"
+          }
+        ]
+      }
+    },
+    "pattern": "^(\\d+)$",
+    "min": 0,
+    "max": 9999
+  },
+  "BT-539-Lot": {
+    "type": "code",
+    "codeListId": "award-criterion-type"
+  },
+  "BT-540-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-539-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-541-Lot-WeightNumber": {
+    "type": "number",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-540-Lot",
+              "absolute": false
+            }
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-543-Lot",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "BT-5421-Lot": {
+    "type": "code",
+    "codeListId": "number-weight",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-541-Lot-WeightNumber",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-541-Lot-FixedNumber": {
+    "type": "number",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-540-Lot",
+              "absolute": false
+            }
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-543-Lot",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "BT-5422-Lot": {
+    "type": "code",
+    "codeListId": "number-fixed",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-541-Lot-FixedNumber",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-541-Lot-ThresholdNumber": {
+    "type": "number",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-540-Lot",
+              "absolute": false
+            }
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-543-Lot",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "BT-5423-Lot": {
+    "type": "code",
+    "codeListId": "number-threshold",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-541-Lot-ThresholdNumber",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-734-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-540-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-543-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 1000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-541-Lot-WeightNumber",
+              "absolute": false
+            }
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-541-Lot-FixedNumber",
+              "absolute": false
+            }
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-541-Lot-ThresholdNumber",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "BT-733-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-5421-Lot",
+        "absolute": false
+      },
+      "value": "ord-imp"
+    }
+  },
+  "BT-44-Lot": {
+    "type": "integer",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-644-Lot",
+          "absolute": false
+        }
+      }
+    },
+    "pattern": "^(\\d+)$",
+    "min": 0,
+    "max": 9999
+  },
+  "BT-644-Lot": {
+    "type": "amount",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "notIn",
+        "field": {
+          "id": "BT-105-Procedure",
+          "absolute": false
+        },
+        "values": [
+          "comp-dial",
+          "innovation"
+        ]
+      }
+    }
+  },
+  "BT-45-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "notIn",
+        "field": {
+          "id": "BT-105-Procedure",
+          "absolute": false
+        },
+        "values": [
+          "comp-dial",
+          "innovation"
+        ]
+      }
+    }
+  },
+  "BT-761-Lot": {
+    "type": "code",
+    "codeListId": "required"
+  },
+  "BT-76-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-761-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    }
+  },
+  "BT-771-Lot": {
+    "type": "code",
+    "codeListId": "missing-info-submission"
+  },
+  "BT-772-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "notIn",
+            "field": {
+              "id": "BT-771-Lot",
+              "absolute": false
+            },
+            "values": [
+              "late-all",
+              "late-some"
+            ]
+          },
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-771-Lot",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    },
+    "requiredWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-771-Lot",
+        "absolute": false
+      },
+      "value": "late-some"
+    }
+  },
+  "BT-71-Lot": {
+    "type": "code",
+    "codeListId": "reserved-procurement",
+    "required": true
+  },
+  "BT-63-Lot": {
+    "type": "code",
+    "codeListId": "permission"
+  },
+  "BT-769-Lot": {
+    "type": "code",
+    "codeListId": "permission"
+  },
+  "BT-736-Lot": {
+    "type": "code",
+    "codeListId": "reserved-execution",
+    "required": true
+  },
+  "OPT-060-Lot": {
+    "type": "code",
+    "codeListId": "conditions"
+  },
+  "BT-70-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 1000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "OPT-060-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-743-Lot": {
+    "type": "code",
+    "codeListId": "einvoicing"
+  },
+  "BT-79-Lot": {
+    "type": "code",
+    "codeListId": "requirement-stage"
+  },
+  "BT-78-Lot": {
+    "type": "date",
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-578-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    },
+    "pattern": "^((((1[6-9]|[2-9]\\d)\\d{2})-(((0[13578]|1[02]))-31|((0[13-9]|1[0-2])-(29|30))))|(((((1[6-9]|[2-9]\\d)(0[48]|[2468][048]|[13579][26])|((16|[2468][048]|[3579][26])00)))-02-29))|(((1[6-9]|[2-9]\\d)\\d{2})-((0[1-9])|(1[0-2]))-(0[1-9]|1\\d|2[0-8])))(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$"
+  },
+  "BT-578-Lot": {
+    "type": "code",
+    "codeListId": "required"
+  },
+  "BT-732-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-578-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    }
+  },
+  "BT-717-Lot": {
+    "type": "code",
+    "codeListId": "cvd-scope"
+  },
+  "BT-735-Lot": {
+    "type": "code",
+    "codeListId": "cvd-contract-type",
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-717-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    }
+  },
+  "BT-801-Lot": {
+    "type": "code",
+    "codeListId": "nda"
+  },
+  "BT-802-Lot": {
+    "type": "text-multilingual",
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-801-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    }
+  },
+  "BT-681-Lot": {
+    "type": "code",
+    "codeListId": "fsr"
+  },
+  "BT-810-Lot": {
+    "type": "code",
+    "codeListId": "eed-scope"
+  },
+  "BT-811(a)-Lot": {
+    "type": "code",
+    "codeListId": "energy-efficiency-basis",
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-810-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    }
+  },
+  "BT-811(b)-Lot": {
+    "type": "code",
+    "codeListId": "energy-efficiency-item",
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-810-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    }
+  },
+  "BT-744-Lot": {
+    "type": "code",
+    "codeListId": "esignature-submission"
+  },
+  "BT-92-Lot": {
+    "type": "indicator",
+    "codeListId": "indicator"
+  },
+  "BT-93-Lot": {
+    "type": "indicator",
+    "codeListId": "indicator"
+  },
+  "BT-77-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 1000
+  },
+  "OPT-301-Lot-TenderReceipt": {
+    "type": "id-ref",
+    "idSchemes": [
+      "ORG",
+      "TPO"
+    ],
+    "pattern": "^(ORG|TPO)-\\d{4}$"
+  },
+  "OPT-301-Lot-TenderEval": {
+    "type": "id-ref",
+    "idSchemes": [
+      "ORG",
+      "TPO"
+    ],
+    "pattern": "^(ORG|TPO)-\\d{4}$"
+  },
+  "BT-130-Lot": {
+    "type": "date",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "in",
+        "field": {
+          "id": "BT-105-Procedure",
+          "absolute": false
+        },
+        "values": [
+          "open",
+          "oth-single",
+          "neg-wo-call"
+        ]
+      }
+    },
+    "pattern": "^((((1[6-9]|[2-9]\\d)\\d{2})-(((0[13578]|1[02]))-31|((0[13-9]|1[0-2])-(29|30))))|(((((1[6-9]|[2-9]\\d)(0[48]|[2468][048]|[13579][26])|((16|[2468][048]|[3579][26])00)))-02-29))|(((1[6-9]|[2-9]\\d)\\d{2})-((0[1-9])|(1[0-2]))-(0[1-9]|1\\d|2[0-8])))(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$"
+  },
+  "BT-631-Lot": {
+    "type": "date",
+    "pattern": "^((((1[6-9]|[2-9]\\d)\\d{2})-(((0[13578]|1[02]))-31|((0[13-9]|1[0-2])-(29|30))))|(((((1[6-9]|[2-9]\\d)(0[48]|[2468][048]|[13579][26])|((16|[2468][048]|[3579][26])00)))-02-29))|(((1[6-9]|[2-9]\\d)\\d{2})-((0[1-9])|(1[0-2]))-(0[1-9]|1\\d|2[0-8])))(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$"
+  },
+  "BT-13(d)-Lot": {
+    "type": "date",
+    "pattern": "^((((1[6-9]|[2-9]\\d)\\d{2})-(((0[13578]|1[02]))-31|((0[13-9]|1[0-2])-(29|30))))|(((((1[6-9]|[2-9]\\d)(0[48]|[2468][048]|[13579][26])|((16|[2468][048]|[3579][26])00)))-02-29))|(((1[6-9]|[2-9]\\d)\\d{2})-((0[1-9])|(1[0-2]))-(0[1-9]|1\\d|2[0-8])))(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$"
+  },
+  "BT-13(t)-Lot": {
+    "type": "time",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-13(d)-Lot",
+          "absolute": false
+        }
+      }
+    },
+    "pattern": "^(([01]\\d|2[0-3])((:[0-5]\\d){1,2}(\\.\\d+)?)?)(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$"
+  },
+  "BT-630(d)-Lot": {
+    "type": "date",
+    "required": true,
+    "pattern": "^((((1[6-9]|[2-9]\\d)\\d{2})-(((0[13578]|1[02]))-31|((0[13-9]|1[0-2])-(29|30))))|(((((1[6-9]|[2-9]\\d)(0[48]|[2468][048]|[13579][26])|((16|[2468][048]|[3579][26])00)))-02-29))|(((1[6-9]|[2-9]\\d)\\d{2})-((0[1-9])|(1[0-2]))-(0[1-9]|1\\d|2[0-8])))(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$"
+  },
+  "BT-630(t)-Lot": {
+    "type": "time",
+    "required": true,
+    "pattern": "^(([01]\\d|2[0-3])((:[0-5]\\d){1,2}(\\.\\d+)?)?)(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$"
+  },
+  "BT-97-Lot": {
+    "type": "code",
+    "codeListId": "language",
+    "required": true
+  },
+  "BT-751-Lot": {
+    "type": "code",
+    "codeListId": "tender-guarantee-required"
+  },
+  "BT-75-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-751-Lot",
+        "absolute": false
+      },
+      "value": "true"
+    }
+  },
+  "BT-17-Lot": {
+    "type": "code",
+    "codeListId": "esubmission"
+  },
+  "BT-18-Lot": {
+    "type": "url",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "eq",
+        "field": {
+          "id": "BT-17-Lot",
+          "absolute": false
+        },
+        "value": "not-allowed"
+      }
+    },
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "BT-19-Lot": {
+    "type": "code",
+    "codeListId": "no-esubmission-justification",
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-17-Lot",
+        "absolute": false
+      },
+      "value": "not-allowed"
+    }
+  },
+  "BT-745-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "eq",
+        "field": {
+          "id": "BT-17-Lot",
+          "absolute": false
+        },
+        "value": "required"
+      }
+    },
+    "requiredWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-17-Lot",
+        "absolute": false
+      },
+      "value": "not-allowed"
+    }
+  },
+  "BT-708-Lot": {
+    "type": "code",
+    "codeListId": "language",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-14-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-737-Lot": {
+    "type": "code",
+    "codeListId": "language",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-14-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-14-Lot": {
+    "type": "code",
+    "codeListId": "document-distribution"
+  },
+  "BT-707-Lot": {
+    "type": "code",
+    "codeListId": "communication-justification",
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-14-Lot",
+        "absolute": false
+      },
+      "value": "restricted-document"
+    }
+  },
+  "BT-15-Lot": {
+    "type": "url",
+    "maxLength": 400,
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-14-Lot",
+        "absolute": false
+      },
+      "value": "non-restricted-document"
+    },
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "BT-615-Lot": {
+    "type": "url",
+    "maxLength": 400,
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-14-Lot",
+        "absolute": false
+      },
+      "value": "restricted-document"
+    },
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "OPT-140-Lot": {
+    "type": "id",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-14-Lot",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-632-Lot": {
+    "type": "text",
+    "maxLength": 400
+  },
+  "BT-124-Lot": {
+    "type": "url",
+    "maxLength": 400,
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "OPT-301-Lot-AddInfo": {
+    "type": "id-ref",
+    "required": true,
+    "idSchemes": [
+      "ORG",
+      "TPO"
+    ],
+    "pattern": "^(ORG|TPO)-\\d{4}$"
+  },
+  "OPT-301-Lot-DocProvider": {
+    "type": "id-ref",
+    "idSchemes": [
+      "ORG",
+      "TPO"
+    ],
+    "pattern": "^(ORG|TPO)-\\d{4}$"
+  },
+  "BT-99-Lot": {
+    "type": "text-multilingual",
+    "maxLength": 6000
+  },
+  "OPT-301-Lot-ReviewOrg": {
+    "type": "id-ref",
+    "required": true,
+    "idSchemes": [
+      "ORG",
+      "TPO"
+    ],
+    "pattern": "^(ORG|TPO)-\\d{4}$"
+  },
+  "OPT-301-Lot-ReviewInfo": {
+    "type": "id-ref",
+    "idSchemes": [
+      "ORG",
+      "TPO"
+    ],
+    "requiredWhen": {
+      "op": "absent",
+      "field": {
+        "id": "BT-99-Lot",
+        "absolute": false
+      }
+    },
+    "pattern": "^(ORG|TPO)-\\d{4}$"
+  },
+  "OPT-301-Lot-Mediator": {
+    "type": "id-ref",
+    "idSchemes": [
+      "ORG",
+      "TPO"
+    ],
+    "pattern": "^(ORG|TPO)-\\d{4}$"
+  },
+  "BT-137-LotsGroup": {
+    "type": "id",
+    "idScheme": "GLO",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "compare",
+        "term": {
+          "fn": "count",
+          "field": {
+            "id": "BT-137-Lot",
+            "absolute": true
+          }
+        },
+        "cmp": "<",
+        "value": 2
+      }
+    },
+    "pattern": "^GLO-\\d{4}$"
+  },
+  "BT-22-LotsGroup": {
+    "type": "id",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-137-LotsGroup",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-21-LotsGroup": {
+    "type": "text-multilingual",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-137-LotsGroup",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-24-LotsGroup": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-137-LotsGroup",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-726-LotsGroup": {
+    "type": "indicator",
+    "codeListId": "indicator"
+  },
+  "BT-27-LotsGroup": {
+    "type": "amount"
+  },
+  "BT-300-LotsGroup": {
+    "type": "text-multilingual",
+    "maxLength": 10000
+  },
+  "BT-539-LotsGroup": {
+    "type": "code",
+    "codeListId": "award-criterion-type",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-137-LotsGroup",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-540-LotsGroup": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-539-LotsGroup",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-541-LotsGroup-WeightNumber": {
+    "type": "number",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-540-LotsGroup",
+              "absolute": false
+            }
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-543-LotsGroup",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "BT-5421-LotsGroup": {
+    "type": "code",
+    "codeListId": "number-weight",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-541-LotsGroup-WeightNumber",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-541-LotsGroup-FixedNumber": {
+    "type": "number",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-540-LotsGroup",
+              "absolute": false
+            }
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-543-LotsGroup",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "BT-5422-LotsGroup": {
+    "type": "code",
+    "codeListId": "number-fixed",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-541-LotsGroup-FixedNumber",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-541-LotsGroup-ThresholdNumber": {
+    "type": "number",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "absent",
+            "field": {
+              "id": "BT-540-LotsGroup",
+              "absolute": false
+            }
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-543-LotsGroup",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "BT-5423-LotsGroup": {
+    "type": "code",
+    "codeListId": "number-threshold",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-541-LotsGroup-ThresholdNumber",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-734-LotsGroup": {
+    "type": "text-multilingual",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-540-LotsGroup",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-543-LotsGroup": {
+    "type": "text-multilingual",
+    "maxLength": 1000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-541-LotsGroup-WeightNumber",
+              "absolute": false
+            }
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-541-LotsGroup-FixedNumber",
+              "absolute": false
+            }
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-541-LotsGroup-ThresholdNumber",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "BT-733-LotsGroup": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-5421-LotsGroup",
+        "absolute": false
+      },
+      "value": "ord-imp"
+    }
+  },
+  "BT-140-notice": {
+    "type": "code",
+    "codeListId": "change-corrig-justification",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-758-notice",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-762-notice": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-140-notice",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-758-notice": {
+    "type": "id",
+    "pattern": "^([a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}-(0[1-9]|[1-9]\\d)|(\\d{1,8})-(19|20)\\d\\d)$"
+  },
+  "BT-13716-notice": {
+    "type": "id-ref",
+    "idSchemes": [
+      "CON",
+      "GLO",
+      "LOT",
+      "ORG",
+      "PAR",
+      "RES",
+      "TEN",
+      "TPA",
+      "TPO",
+      "UBO"
+    ],
+    "visibleWhen": {
+      "op": "present",
+      "field": {
+        "id": "BT-758-notice",
+        "absolute": false
+      }
+    },
+    "pattern": "^(PROCEDURE|BUYER|RESULT|((PAR|LOT|GLO|RES|ORG|TPA|TPO|TEN|CON|UBO)-\\d{4}))$"
+  },
+  "BT-141(a)-notice": {
+    "type": "text-multilingual",
+    "maxLength": 6000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-13716-notice",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-718-notice": {
+    "type": "indicator",
+    "codeListId": "indicator",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-13716-notice",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-719-notice": {
+    "type": "date",
+    "required": true,
+    "visibleWhen": {
+      "op": "eq",
+      "field": {
+        "id": "BT-718-notice",
+        "absolute": false
+      },
+      "value": "true"
+    },
+    "pattern": "^((((1[6-9]|[2-9]\\d)\\d{2})-(((0[13578]|1[02]))-31|((0[13-9]|1[0-2])-(29|30))))|(((((1[6-9]|[2-9]\\d)(0[48]|[2468][048]|[13579][26])|((16|[2468][048]|[3579][26])00)))-02-29))|(((1[6-9]|[2-9]\\d)\\d{2})-((0[1-9])|(1[0-2]))-(0[1-9]|1\\d|2[0-8])))(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$"
+  },
+  "OPT-200-Organization-Company": {
+    "type": "id",
+    "required": true,
+    "idScheme": "ORG",
+    "pattern": "^ORG-\\d{4}$"
+  },
+  "BT-500-Organization-Company": {
+    "type": "text-multilingual",
+    "maxLength": 400,
+    "required": true
+  },
+  "BT-501-Organization-Company": {
+    "type": "id",
+    "required": true
+  },
+  "BT-16-Organization-Company": {
+    "type": "text",
+    "maxLength": 1000
+  },
+  "BT-505-Organization-Company": {
+    "type": "url",
+    "maxLength": 400,
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "BT-509-Organization-Company": {
+    "type": "url",
+    "maxLength": 400,
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "BT-510(a)-Organization-Company": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-513-Organization-Company",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-510(b)-Organization-Company": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-510(a)-Organization-Company",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-510(c)-Organization-Company": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-510(b)-Organization-Company",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-513-Organization-Company": {
+    "type": "text",
+    "maxLength": 400,
+    "required": true
+  },
+  "BT-512-Organization-Company": {
+    "type": "text",
+    "maxLength": 400,
+    "requiredWhen": {
+      "op": "in",
+      "field": {
+        "id": "BT-514-Organization-Company",
+        "absolute": false
+      },
+      "values": [
+        "postcode-country"
+      ]
+    }
+  },
+  "BT-507-Organization-Company": {
+    "type": "code",
+    "codeListId": "nuts-lvl3",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "notIn",
+        "field": {
+          "id": "BT-514-Organization-Company",
+          "absolute": false
+        },
+        "values": [
+          "nuts-country"
+        ]
+      }
+    }
+  },
+  "BT-514-Organization-Company": {
+    "type": "code",
+    "codeListId": "country",
+    "required": true
+  },
+  "BT-502-Organization-Company": {
+    "type": "text",
+    "maxLength": 400
+  },
+  "BT-506-Organization-Company": {
+    "type": "email",
+    "maxLength": 400,
+    "requiredWhen": {
+      "op": "inField",
+      "field": {
+        "id": "OPT-200-Organization-Company",
+        "absolute": false
+      },
+      "other": {
+        "id": "OPT-300-Procedure-Buyer",
+        "absolute": false
+      }
+    },
+    "pattern": "^[\\w!#$%&''*+/=?_-]+(\\.[\\w!#$%&''*+/=?_-]+)*@([\\w]([\\w_-]*[\\w])?\\.)+([\\w]{2,})$"
+  },
+  "BT-503-Organization-Company": {
+    "type": "phone",
+    "maxLength": 30,
+    "requiredWhen": {
+      "op": "inField",
+      "field": {
+        "id": "OPT-200-Organization-Company",
+        "absolute": false
+      },
+      "other": {
+        "id": "OPT-300-Procedure-Buyer",
+        "absolute": false
+      }
+    },
+    "pattern": "^((\\(\\+?[0-9]+\\))|\\+?[0-9]+)( - |-| )?(((\\(\\d+\\))|\\d+)( - |-| )?)*(\\d+)( )?$"
+  },
+  "BT-739-Organization-Company": {
+    "type": "phone",
+    "maxLength": 30,
+    "pattern": "^((\\(\\+?[0-9]+\\))|\\+?[0-9]+)( - |-| )?(((\\(\\d+\\))|\\d+)( - |-| )?)*(\\d+)( )?$"
+  },
+  "OPP-050-Organization": {
+    "type": "indicator",
+    "codeListId": "indicator",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "not",
+            "operand": {
+              "op": "inField",
+              "field": {
+                "id": "OPT-200-Organization-Company",
+                "absolute": false
+              },
+              "other": {
+                "id": "OPT-300-Procedure-Buyer",
+                "absolute": false
+              }
+            }
+          },
+          {
+            "op": "compare",
+            "term": {
+              "fn": "count",
+              "field": {
+                "id": "OPT-300-Procedure-Buyer",
+                "absolute": false
+              }
+            },
+            "cmp": "<",
+            "value": 2
+          }
+        ]
+      }
+    }
+  },
+  "OPT-201-Organization-TouchPoint": {
+    "type": "id",
+    "idScheme": "TPO",
+    "pattern": "^TPO-\\d{4}$"
+  },
+  "BT-500-Organization-TouchPoint": {
+    "type": "text-multilingual",
+    "maxLength": 400
+  },
+  "BT-16-Organization-TouchPoint": {
+    "type": "text",
+    "maxLength": 1000,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-500-Organization-TouchPoint",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-505-Organization-TouchPoint": {
+    "type": "url",
+    "maxLength": 400,
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "BT-509-Organization-TouchPoint": {
+    "type": "url",
+    "maxLength": 400,
+    "pattern": "((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}(\\d)?\\.))[\\w\\?!\\./:;,\\-_=#+*%@\"\\(\\)&]+"
+  },
+  "BT-510(a)-Organization-TouchPoint": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-513-Organization-TouchPoint",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-510(b)-Organization-TouchPoint": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-510(a)-Organization-TouchPoint",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-510(c)-Organization-TouchPoint": {
+    "type": "text",
+    "maxLength": 400,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-510(b)-Organization-TouchPoint",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-513-Organization-TouchPoint": {
+    "type": "text",
+    "maxLength": 400,
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-514-Organization-TouchPoint",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-512-Organization-TouchPoint": {
+    "type": "text",
+    "maxLength": 400,
+    "requiredWhen": {
+      "op": "in",
+      "field": {
+        "id": "BT-514-Organization-TouchPoint",
+        "absolute": false
+      },
+      "values": [
+        "postcode-country"
+      ]
+    }
+  },
+  "BT-507-Organization-TouchPoint": {
+    "type": "code",
+    "codeListId": "nuts-lvl3",
+    "required": true,
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "notIn",
+        "field": {
+          "id": "BT-514-Organization-TouchPoint",
+          "absolute": false
+        },
+        "values": [
+          "nuts-country"
+        ]
+      }
+    }
+  },
+  "BT-514-Organization-TouchPoint": {
+    "type": "code",
+    "codeListId": "country",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "absent",
+        "field": {
+          "id": "BT-500-Organization-TouchPoint",
+          "absolute": false
+        }
+      }
+    }
+  },
+  "BT-502-Organization-TouchPoint": {
+    "type": "text",
+    "maxLength": 400
+  },
+  "BT-506-Organization-TouchPoint": {
+    "type": "email",
+    "maxLength": 400,
+    "pattern": "^[\\w!#$%&''*+/=?_-]+(\\.[\\w!#$%&''*+/=?_-]+)*@([\\w]([\\w_-]*[\\w])?\\.)+([\\w]{2,})$"
+  },
+  "BT-503-Organization-TouchPoint": {
+    "type": "phone",
+    "maxLength": 30,
+    "pattern": "^((\\(\\+?[0-9]+\\))|\\+?[0-9]+)( - |-| )?(((\\(\\d+\\))|\\d+)( - |-| )?)*(\\d+)( )?$"
+  },
+  "BT-739-Organization-TouchPoint": {
+    "type": "phone",
+    "maxLength": 30,
+    "pattern": "^((\\(\\+?[0-9]+\\))|\\+?[0-9]+)( - |-| )?(((\\(\\d+\\))|\\d+)( - |-| )?)*(\\d+)( )?$"
+  },
+  "BT-36-Lot-Unit": {
+    "type": "code",
+    "codeListId": "duration-unit",
+    "unitOf": "BT-36-Lot",
+    "visibleWhen": {
+      "op": "not",
+      "operand": {
+        "op": "or",
+        "operands": [
+          {
+            "op": "and",
+            "operands": [
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-537-Lot",
+                  "absolute": false
+                }
+              },
+              {
+                "op": "present",
+                "field": {
+                  "id": "BT-536-Lot",
+                  "absolute": false
+                }
+              }
+            ]
+          },
+          {
+            "op": "present",
+            "field": {
+              "id": "BT-538-Lot",
+              "absolute": false
+            }
+          }
+        ]
+      }
+    }
+  }
+}

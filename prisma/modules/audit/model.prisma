@@ -1,0 +1,17 @@
+enum AuditAction {
+  INSERT
+  UPDATE
+  DELETE
+}
+
+model AuditEntry {
+  id               String      @id @db.Uuid
+  action           AuditAction
+  entityName       String
+  entityId         String
+  executedByUserId String      @db.Uuid
+  changes          Json
+  createdAt        DateTime    @default(now()) @db.Timestamptz(3)
+
+  @@map("audit_entry")
+}

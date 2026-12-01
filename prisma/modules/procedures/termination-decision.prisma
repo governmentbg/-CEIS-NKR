@@ -1,0 +1,108 @@
+enum TerminationDecisionStatus {
+  DRAFT
+  READY_FOR_APPROVAL
+  SENT_FOR_APPROVAL
+  APPROVED
+  READY_FOR_SIGN
+  SIGNED
+}
+
+enum TerminationDecisionDocumentType {
+  COUNCIL_APPROVAL
+  CONCEDENT_SIGNATURE
+}
+
+enum TerminationDecisionDocumentStatus {
+  ACTIVE
+  ARCHIVED
+}
+
+enum TerminationDecisionType {
+  TERMINATE_ONLY
+  TERMINATE_AND_REPEAT_PROCEDURE
+  TERMINATE_AND_NEW_PROCEDURE
+}
+
+enum TerminationLegalBasis {
+  ART117_1_1
+  ART117_1_2_ART102_1_3
+  ART117_1_3
+  ART117_1_4
+  ART117_1_5
+  ART117_1_6
+  ART117_1_7_ART115A_1_2_1
+  ART117_2_SENTENCE1_ART29_3
+  ART117_2_SENTENCE2
+}
+
+enum NewProcedureOpeningNoticeType {
+  CONCESSION_NOTICE
+  PRIOR_INFORMATION_NOTICE
+  NATIONAL_NOTICE
+}
+
+enum RepeatProcedureConditionType {
+  SAME_CONDITIONS_EXCEPT_DEADLINES
+  WITH_APPROVED_CHANGES
+}
+
+model TerminationDecision {
+  id                                   String                          @id @db.Uuid
+  procedureId                          String                          @unique @db.Uuid
+  procedure                            Procedure                       @relation(fields: [procedureId], references: [id], onDelete: Restrict)
+  isForProcedureAboveEuropeanThreshold Boolean
+  isForOpenProcedure                   Boolean
+  status                               TerminationDecisionStatus       @default(DRAFT)
+
+  terminationDecisionType              TerminationDecisionType?
+  terminationLegalBasis                TerminationLegalBasis?
+  additionalLegalBasis                 String?
+  factualCircumstances                 String?
+  motives                              String?
+  additionalDispositiveItems           String[]
+
+  newProcedureConcessionName           String?
+  newProcedureOpeningNoticeType        NewProcedureOpeningNoticeType?
+  hasContractEntryConditions           Boolean?
+  contractEntryConditions              Json?
+
+  repeatProcedureConditionType         RepeatProcedureConditionType?
+  openingNoticeChanges                 Json?
+  documentationChanges                 Json?
+
+  approvalActAuthority                 String?
+  approvalActNumber                    String?
+  approvalActDate                      DateTime?                       @db.Timestamptz(3)
+  signatoryName                        String?
+
+  signedTerminationDecisionDocumentId  String?                         @db.Uuid
+  decisionNumber                       String?
+  decisionDate                         DateTime?                       @db.Timestamptz(3)
+
+  createdAt                            DateTime                        @default(now()) @db.Timestamptz(3)
+  createdByUserId                      String                          @db.Uuid
+  updatedAt                            DateTime                        @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId                      String                          @db.Uuid
+
+  documents                            TerminationDecisionDocument[]
+
+  @@map("termination_decision")
+}
+
+model TerminationDecisionDocument {
+  id                    String                            @id @db.Uuid
+  terminationDecisionId String                            @db.Uuid
+  terminationDecision   TerminationDecision               @relation(fields: [terminationDecisionId], references: [id], onDelete: Restrict)
+  type                  TerminationDecisionDocumentType
+  status                TerminationDecisionDocumentStatus @default(ACTIVE)
+  documentId            String                            @db.Uuid
+  document              Document                          @relation(fields: [documentId], references: [id], onDelete: Restrict)
+
+  createdAt             DateTime                          @default(now()) @db.Timestamptz(3)
+  createdByUserId       String                            @db.Uuid
+  updatedAt             DateTime                          @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId       String                            @db.Uuid
+
+  @@index([terminationDecisionId])
+  @@map("termination_decision_document")
+}

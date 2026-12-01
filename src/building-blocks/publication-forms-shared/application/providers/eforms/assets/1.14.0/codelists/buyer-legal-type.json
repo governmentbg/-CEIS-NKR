@@ -1,0 +1,97 @@
+[
+  {
+    "value": "body-pl",
+    "en": "Body governed by public law",
+    "bg": "Публичноправна организация"
+  },
+  {
+    "value": "body-pl-cga",
+    "en": "Body governed by public law, controlled by a central government authority",
+    "bg": "Публичноправна организация, контролирана от орган на централната власт"
+  },
+  {
+    "value": "body-pl-la",
+    "en": "Body governed by public law, controlled by a local authority",
+    "bg": "Публичноправна организация, контролирана от местен орган"
+  },
+  {
+    "value": "body-pl-ra",
+    "en": "Body governed by public law, controlled by a regional authority",
+    "bg": "Публичноправна организация, контролирана от регионален орган"
+  },
+  {
+    "value": "cga",
+    "en": "Central government authority",
+    "bg": "Орган на централната власт"
+  },
+  {
+    "value": "def-cont",
+    "en": "Defence contractor",
+    "bg": "Изпълнител от областта на отбраната"
+  },
+  {
+    "value": "eu-ins-bod-ag",
+    "en": "EU institution, body or agency",
+    "bg": "Институция, орган или агенция на ЕС"
+  },
+  {
+    "value": "int-org",
+    "en": "International organisation",
+    "bg": "Международна организация"
+  },
+  {
+    "value": "la",
+    "en": "Local authority",
+    "bg": "Местен орган"
+  },
+  {
+    "value": "org-sub",
+    "en": "Organisation awarding a contract subsidised by a contracting authority",
+    "bg": "Организация, която възлага поръчка, субсидирана от възлагащ орган"
+  },
+  {
+    "value": "org-sub-cga",
+    "en": "Organisation awarding a contract subsidised by a central government authority",
+    "bg": "Организация, която възлага поръчка, субсидирана от орган на централната власт"
+  },
+  {
+    "value": "org-sub-la",
+    "en": "Organisation awarding a contract subsidised by a local authority",
+    "bg": "Организация, която възлага поръчка, субсидирана от местен орган"
+  },
+  {
+    "value": "org-sub-ra",
+    "en": "Organisation awarding a contract subsidised by a regional authority",
+    "bg": "Организация, която възлага поръчка, субсидирана от регионален орган"
+  },
+  {
+    "value": "pub-undert",
+    "en": "Public undertaking",
+    "bg": "Публично предприятие"
+  },
+  {
+    "value": "pub-undert-cga",
+    "en": "Public undertaking, controlled by a central government authority",
+    "bg": "Публично предприятие, контролирано от орган на централната власт"
+  },
+  {
+    "value": "pub-undert-la",
+    "en": "Public undertaking, controlled by a local authority",
+    "bg": "Публично предприятие, контролирано от местен орган"
+  },
+  {
+    "value": "pub-undert-ra",
+    "en": "Public undertaking, controlled by a regional authority",
+    "bg": "Публично предприятие, контролирано от регионален орган"
+  },
+  {
+    "value": "ra",
+    "en": "Regional authority",
+    "bg": "Регионален орган"
+  },
+  {
+    "value": "spec-rights-entity",
+    "en": "Entity with special or exclusive rights",
+    "bg": "Образувание със специални или изключителни права"
+  }
+]

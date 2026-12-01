@@ -1,0 +1,84 @@
+enum ProcedureBatchClosingReportStatus {
+    DRAFT
+    SUBMITTED
+}
+
+enum ClosingReportParticipationForm {
+    INDEPENDENT
+    ASSOCIATION
+}
+
+enum ClosingReportPreliminaryExecution {
+    ALLOWED
+    NOT_ALLOWED
+    NOT_REQUESTED
+}
+
+// The report on the conducted procedure (чл. 192, ал. 2, т. 11 ЗК) an officer
+// fills in before closing a registry file. It holds only the answers the
+// officer enters; what the template loads from the concedent, the concession,
+// the procedure and its decisions is read from their own rows whenever the
+// report is shown or rendered. Closing renders the report as the file's
+// closing document and submits it, after which it is never edited again.
+model ProcedureBatchClosingReport {
+    id      String                            @id @db.Uuid
+    batchId String                            @unique @db.Uuid
+    status  ProcedureBatchClosingReportStatus @default(DRAFT)
+
+    applicationsAndOffersDeadline            DateTime? @db.Date
+    applicationsDeadline                     DateTime? @db.Date
+    preliminaryOffersDeadline                DateTime? @db.Date
+    applicationsAndPreliminaryOffersDeadline DateTime? @db.Date
+    finalOffersDeadline                      DateTime? @db.Date
+    otherProcedureDeadlines                  String?
+
+    concessionPaymentCriterion  Boolean?
+    concessionDurationCriterion Boolean?
+    otherAwardCriteria          String[]
+
+    applicationsAndOffersCount            Int?
+    smeParticipantsCount                  Int?
+    excludedArt99Count                    Int?
+    notEvaluatedArt102Count               Int?
+    applicantsCount                       Int?
+    excludedArt106Count                   Int?
+    preliminaryOffersCount                Int?
+    excludedArt109Count                   Int?
+    applicationsAndPreliminaryOffersCount Int?
+    excludedArt112Count                   Int?
+    finalOffersCount                      Int?
+    excludedParticipantsCount             Int?
+
+    rankedParticipants Json?
+
+    hasAppeals                              Boolean?
+    openingDecisionAppeal                   Json?
+    awardDecisionAppeal                     Json?
+    otherActionAppeal                       Json?
+    commissionDecisionAppeal                Json?
+    awardDecisionPreliminaryExecution       ClosingReportPreliminaryExecution?
+    wasSuspended                            Boolean?
+    suspensionGrounds                       String[]
+    terminationDecisionPreliminaryExecution ClosingReportPreliminaryExecution?
+
+    concessionaireName              String?
+    concessionaireEik               String?
+    concessionaireOtherRegistration String?
+    concessionaireNationality       String?
+    concessionaireParticipationForm ClosingReportParticipationForm?
+    concessionaireIsSme             Boolean?
+    concessionDurationMonths        Int?
+    hasTermExtensions               Boolean?
+    termExtensionMonths             Int?
+
+    additionalInformation String?
+
+    batch ProcedureBatch @relation(fields: [batchId], references: [id], onDelete: Restrict)
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    @@map("procedure_batch_closing_report")
+}

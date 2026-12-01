@@ -1,0 +1,124 @@
+// «Информация за прекратяване на концесионен договор» (чл. 71б ЗПБ, чл. 8ш,
+// ал. 12 ЗУЧК): one informational record per ЗПБ or ЗУЧК concession, filled
+// in, generated as a PDF, signed outside the register and published as the
+// signed file. It neither reads nor drives the concession's own termination.
+// See docs/adr/0030-concession-contract-termination-info.md.
+enum ConcessionTerminationInfoStatus {
+  DRAFT
+  READY_FOR_DOWNLOAD
+  READY_FOR_SIGN
+  SIGNED
+  PUBLISHED
+}
+
+enum ConcessionTerminationInfoDocumentStatus {
+  ACTIVE
+  ARCHIVED
+}
+
+// The union of both laws' grounds; the domain holds the ordered subset each
+// law allows.
+enum ConcessionTerminationLegalBasis {
+  TERM_EXPIRATION
+  INSOLVENCY
+  MUTUAL_AGREEMENT
+  PUBLIC_SAFETY_RISK
+  OTHER_CONTRACTUAL_GROUND
+  OBJECTIVE_IMPOSSIBILITY
+  COURT_ARBITRATION_DECISION
+  MINING_NOT_STARTED
+  CONCESSIONAIRE_TERMINATED
+  STATE_ENTERPRISE_TERMINATED
+  STATE_ENTERPRISE_PROHIBITION_BREACH
+  STATE_ENTERPRISE_OTHER_CONDITION
+  SUSPENSION_CAUSE_NOT_REMOVED
+  ENVIRONMENTAL_REQUIREMENTS_BREACH
+  OTHER
+  EXCLUSION_AT_SIGNING
+  OBJECT_DESTROYED
+  COMPANY_TERMINATED
+  COURT_TERMINATION
+  EXCLUSION_NOT_REPORTED
+  EXCLUSION_MEASURES_NOT_TAKEN
+  RESTRUCTURING_WITHOUT_CONSENT
+  RESTRUCTURING_CONSENT_REFUSED
+  CONTRACT_BREACH
+  OTHER_LEGAL_GROUND
+  CONTRACT_INVALID
+}
+
+enum ConcessionTerminationBreachingParty {
+  CONCESSIONAIRE
+  GRANTOR
+}
+
+model ConcessionTerminationInfo {
+  id           String                          @id @db.Uuid
+  concessionId String                          @unique @db.Uuid
+  concession   Concession                      @relation(fields: [concessionId], references: [id], onDelete: Restrict)
+  law          ConcessionLaw
+  status       ConcessionTerminationInfoStatus @default(DRAFT)
+
+  // Раздел I.2 (ЗПБ): prefilled once at creation from the published ЗПБ
+  // Формуляр, editable afterwards.
+  depositName     String?
+  depositSections String?
+  resourceType    String?
+
+  terminationDate       DateTime?                        @db.Date
+  legalBasis            ConcessionTerminationLegalBasis?
+  otherContractualBasis String?
+  additionalInformation String?
+  signatoryName         String?
+
+  // ЗПБ only
+  actName                       String?
+  actNumber                     String?
+  actDate                       DateTime? @db.Date
+  stateEnterpriseOtherCondition String?
+  otherBasis                    String?
+  objectAcceptanceDate          DateTime? @db.Date
+  handoverProtocolNumber        String?
+  handoverProtocolDate          DateTime? @db.Date
+
+  // ЗУЧК only
+  breachingParty  ConcessionTerminationBreachingParty?
+  otherLegalBasis String?
+
+  signedDocumentId String?   @unique @db.Uuid
+  signedDocument   Document? @relation("SignedConcessionTerminationInfoDocument", fields: [signedDocumentId], references: [id], onDelete: Restrict)
+  publishedAt      DateTime? @db.Timestamptz(3)
+
+  createdAt       DateTime @default(now()) @db.Timestamptz(3)
+  createdByUserId String   @db.Uuid
+  updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String   @db.Uuid
+
+  documents ConcessionTerminationInfoDocument[]
+
+  // The migration adds what Prisma cannot express:
+  //   "law" IN ('ZPB', 'ZUCHK')
+  //   ("status" = 'PUBLISHED') = ("publishedAt" IS NOT NULL)
+  //   ("status" IN ('SIGNED', 'PUBLISHED')) = ("signedDocumentId" IS NOT NULL)
+  @@map("concession_termination_info")
+}
+
+model ConcessionTerminationInfoDocument {
+  id                          String                                  @id @db.Uuid
+  concessionTerminationInfoId String                                  @db.Uuid
+  concessionTerminationInfo   ConcessionTerminationInfo               @relation(fields: [concessionTerminationInfoId], references: [id], onDelete: Restrict)
+  status                      ConcessionTerminationInfoDocumentStatus @default(ACTIVE)
+  documentId                  String                                  @unique @db.Uuid
+  document                    Document                                @relation(fields: [documentId], references: [id], onDelete: Restrict)
+
+  createdAt       DateTime @default(now()) @db.Timestamptz(3)
+  createdByUserId String   @db.Uuid
+  updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String   @db.Uuid
+
+  // At most one ACTIVE document per termination information is enforced by a
+  // partial unique index created in the migration — Prisma cannot express a
+  // WHERE-filtered unique in the schema.
+  @@index([concessionTerminationInfoId])
+  @@map("concession_termination_info_document")
+}

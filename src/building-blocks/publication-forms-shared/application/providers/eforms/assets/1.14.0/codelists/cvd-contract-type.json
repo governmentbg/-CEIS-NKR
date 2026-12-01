@@ -1,0 +1,17 @@
+[
+  {
+    "value": "oth-serv-contr",
+    "en": "Other service contract",
+    "bg": "Други договори за услуги"
+  },
+  {
+    "value": "pass-tran-serv",
+    "en": "Passenger road transport services",
+    "bg": "Услуги по автомобилен превоз на пътници"
+  },
+  {
+    "value": "veh-acq",
+    "en": "Vehicle purchase, lease or rent",
+    "bg": "Покупка, лизинг или наем на превозни средства"
+  }
+]

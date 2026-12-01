@@ -1,0 +1,1592 @@
+[
+    {
+        "id": "BGS01",
+        "name": "Айтос",
+        "nameEn": "Aytos",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS04",
+        "name": "Бургас",
+        "nameEn": "Burgas",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS06",
+        "name": "Средец",
+        "nameEn": "Sredets",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS08",
+        "name": "Камено",
+        "nameEn": "Kameno",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS09",
+        "name": "Карнобат",
+        "nameEn": "Karnobat",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS12",
+        "name": "Малко Търново",
+        "nameEn": "Malko Tarnovo",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS13",
+        "name": "Царево",
+        "nameEn": "Tsarevo",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS15",
+        "name": "Несебър",
+        "nameEn": "Nesebar",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS17",
+        "name": "Поморие",
+        "nameEn": "Pomorie",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS18",
+        "name": "Руен",
+        "nameEn": "Ruen",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS21",
+        "name": "Созопол",
+        "nameEn": "Sozopol",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS23",
+        "name": "Сунгурларе",
+        "nameEn": "Sungurlare",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BGS27",
+        "name": "Приморско",
+        "nameEn": "Primorsko",
+        "districtId": "BGS"
+    },
+    {
+        "id": "BLG01",
+        "name": "Банско",
+        "nameEn": "Bansko",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG02",
+        "name": "Белица",
+        "nameEn": "Belitsa",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG03",
+        "name": "Благоевград",
+        "nameEn": "Blagoevgrad",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG11",
+        "name": "Гоце Делчев",
+        "nameEn": "Gotse Delchev",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG13",
+        "name": "Гърмен",
+        "nameEn": "Garmen",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG28",
+        "name": "Кресна",
+        "nameEn": "Kresna",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG33",
+        "name": "Петрич",
+        "nameEn": "Petrich",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG37",
+        "name": "Разлог",
+        "nameEn": "Razlog",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG40",
+        "name": "Сандански",
+        "nameEn": "Sandanski",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG42",
+        "name": "Сатовча",
+        "nameEn": "Satovcha",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG44",
+        "name": "Симитли",
+        "nameEn": "Simitli",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG49",
+        "name": "Струмяни",
+        "nameEn": "Strumyani",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG52",
+        "name": "Хаджидимово",
+        "nameEn": "Hadzhidimovo",
+        "districtId": "BLG"
+    },
+    {
+        "id": "BLG53",
+        "name": "Якоруда",
+        "nameEn": "Yakoruda",
+        "districtId": "BLG"
+    },
+    {
+        "id": "DOB03",
+        "name": "Балчик",
+        "nameEn": "Balchik",
+        "districtId": "DOB"
+    },
+    {
+        "id": "DOB12",
+        "name": "Генерал Тошево",
+        "nameEn": "General Toshevo",
+        "districtId": "DOB"
+    },
+    {
+        "id": "DOB15",
+        "name": "Добрич-селска",
+        "nameEn": "Dobrich-selska",
+        "districtId": "DOB"
+    },
+    {
+        "id": "DOB17",
+        "name": "Каварна",
+        "nameEn": "Kavarna",
+        "districtId": "DOB"
+    },
+    {
+        "id": "DOB20",
+        "name": "Крушари",
+        "nameEn": "Krushari",
+        "districtId": "DOB"
+    },
+    {
+        "id": "DOB27",
+        "name": "Тервел",
+        "nameEn": "Tervel",
+        "districtId": "DOB"
+    },
+    {
+        "id": "DOB28",
+        "name": "Добрич",
+        "nameEn": "Dobrich",
+        "districtId": "DOB"
+    },
+    {
+        "id": "DOB29",
+        "name": "Шабла",
+        "nameEn": "Shabla",
+        "districtId": "DOB"
+    },
+    {
+        "id": "GAB05",
+        "name": "Габрово",
+        "nameEn": "Gabrovo",
+        "districtId": "GAB"
+    },
+    {
+        "id": "GAB12",
+        "name": "Дряново",
+        "nameEn": "Dryanovo",
+        "districtId": "GAB"
+    },
+    {
+        "id": "GAB29",
+        "name": "Севлиево",
+        "nameEn": "Sevlievo",
+        "districtId": "GAB"
+    },
+    {
+        "id": "GAB35",
+        "name": "Трявна",
+        "nameEn": "Tryavna",
+        "districtId": "GAB"
+    },
+    {
+        "id": "HKV09",
+        "name": "Димитровград",
+        "nameEn": "Dimitrovgrad",
+        "districtId": "HKV"
+    },
+    {
+        "id": "HKV11",
+        "name": "Ивайловград",
+        "nameEn": "Ivaylovgrad",
+        "districtId": "HKV"
+    },
+    {
+        "id": "HKV17",
+        "name": "Любимец",
+        "nameEn": "Lyubimets",
+        "districtId": "HKV"
+    },
+    {
+        "id": "HKV18",
+        "name": "Маджарово",
+        "nameEn": "Madzharovo",
+        "districtId": "HKV"
+    },
+    {
+        "id": "HKV19",
+        "name": "Минерални бани",
+        "nameEn": "Mineralni bani",
+        "districtId": "HKV"
+    },
+    {
+        "id": "HKV28",
+        "name": "Свиленград",
+        "nameEn": "Svilengrad",
+        "districtId": "HKV"
+    },
+    {
+        "id": "HKV29",
+        "name": "Симеоновград",
+        "nameEn": "Simeonovgrad",
+        "districtId": "HKV"
+    },
+    {
+        "id": "HKV30",
+        "name": "Стамболово",
+        "nameEn": "Stambolovo",
+        "districtId": "HKV"
+    },
+    {
+        "id": "HKV32",
+        "name": "Тополовград",
+        "nameEn": "Topolovgrad",
+        "districtId": "HKV"
+    },
+    {
+        "id": "HKV33",
+        "name": "Харманли",
+        "nameEn": "Harmanli",
+        "districtId": "HKV"
+    },
+    {
+        "id": "HKV34",
+        "name": "Хасково",
+        "nameEn": "Haskovo",
+        "districtId": "HKV"
+    },
+    {
+        "id": "JAM03",
+        "name": "Болярово",
+        "nameEn": "Bolyarovo",
+        "districtId": "JAM"
+    },
+    {
+        "id": "JAM07",
+        "name": "Елхово",
+        "nameEn": "Elhovo",
+        "districtId": "JAM"
+    },
+    {
+        "id": "JAM22",
+        "name": "Стралджа",
+        "nameEn": "Straldzha",
+        "districtId": "JAM"
+    },
+    {
+        "id": "JAM25",
+        "name": "Тунджа",
+        "nameEn": "Tundzha",
+        "districtId": "JAM"
+    },
+    {
+        "id": "JAM26",
+        "name": "Ямбол",
+        "nameEn": "Yambol",
+        "districtId": "JAM"
+    },
+    {
+        "id": "KNL04",
+        "name": "Бобов дол",
+        "nameEn": "Bobov dol",
+        "districtId": "KNL"
+    },
+    {
+        "id": "KNL05",
+        "name": "Бобошево",
+        "nameEn": "Boboshevo",
+        "districtId": "KNL"
+    },
+    {
+        "id": "KNL27",
+        "name": "Кочериново",
+        "nameEn": "Kocherinovo",
+        "districtId": "KNL"
+    },
+    {
+        "id": "KNL29",
+        "name": "Кюстендил",
+        "nameEn": "Kyustendil",
+        "districtId": "KNL"
+    },
+    {
+        "id": "KNL31",
+        "name": "Невестино",
+        "nameEn": "Nevestino",
+        "districtId": "KNL"
+    },
+    {
+        "id": "KNL38",
+        "name": "Рила",
+        "nameEn": "Rila",
+        "districtId": "KNL"
+    },
+    {
+        "id": "KNL41",
+        "name": "Сапарева баня",
+        "nameEn": "Sapareva banya",
+        "districtId": "KNL"
+    },
+    {
+        "id": "KNL48",
+        "name": "Дупница",
+        "nameEn": "Dupnitsa",
+        "districtId": "KNL"
+    },
+    {
+        "id": "KNL50",
+        "name": "Трекляно",
+        "nameEn": "Treklyano",
+        "districtId": "KNL"
+    },
+    {
+        "id": "KRZ02",
+        "name": "Ардино",
+        "nameEn": "Ardino",
+        "districtId": "KRZ"
+    },
+    {
+        "id": "KRZ08",
+        "name": "Джебел",
+        "nameEn": "Dzhebel",
+        "districtId": "KRZ"
+    },
+    {
+        "id": "KRZ14",
+        "name": "Кирково",
+        "nameEn": "Kirkovo",
+        "districtId": "KRZ"
+    },
+    {
+        "id": "KRZ15",
+        "name": "Крумовград",
+        "nameEn": "Krumovgrad",
+        "districtId": "KRZ"
+    },
+    {
+        "id": "KRZ16",
+        "name": "Кърджали",
+        "nameEn": "Kardzhali",
+        "districtId": "KRZ"
+    },
+    {
+        "id": "KRZ21",
+        "name": "Момчилград",
+        "nameEn": "Momchilgrad",
+        "districtId": "KRZ"
+    },
+    {
+        "id": "KRZ35",
+        "name": "Черноочене",
+        "nameEn": "Chernoochene",
+        "districtId": "KRZ"
+    },
+    {
+        "id": "LOV02",
+        "name": "Априлци",
+        "nameEn": "Apriltsi",
+        "districtId": "LOV"
+    },
+    {
+        "id": "LOV17",
+        "name": "Летница",
+        "nameEn": "Letnitsa",
+        "districtId": "LOV"
+    },
+    {
+        "id": "LOV18",
+        "name": "Ловеч",
+        "nameEn": "Lovech",
+        "districtId": "LOV"
+    },
+    {
+        "id": "LOV19",
+        "name": "Луковит",
+        "nameEn": "Lukovit",
+        "districtId": "LOV"
+    },
+    {
+        "id": "LOV33",
+        "name": "Тетевен",
+        "nameEn": "Teteven",
+        "districtId": "LOV"
+    },
+    {
+        "id": "LOV34",
+        "name": "Троян",
+        "nameEn": "Troyan",
+        "districtId": "LOV"
+    },
+    {
+        "id": "LOV36",
+        "name": "Угърчин",
+        "nameEn": "Ugarchin",
+        "districtId": "LOV"
+    },
+    {
+        "id": "LOV38",
+        "name": "Ябланица",
+        "nameEn": "Yablanitsa",
+        "districtId": "LOV"
+    },
+    {
+        "id": "MON02",
+        "name": "Берковица",
+        "nameEn": "Berkovitsa",
+        "districtId": "MON"
+    },
+    {
+        "id": "MON04",
+        "name": "Бойчиновци",
+        "nameEn": "Boychinovtsi",
+        "districtId": "MON"
+    },
+    {
+        "id": "MON07",
+        "name": "Брусарци",
+        "nameEn": "Brusartsi",
+        "districtId": "MON"
+    },
+    {
+        "id": "MON11",
+        "name": "Вълчедръм",
+        "nameEn": "Valchedram",
+        "districtId": "MON"
+    },
+    {
+        "id": "MON12",
+        "name": "Вършец",
+        "nameEn": "Varshets",
+        "districtId": "MON"
+    },
+    {
+        "id": "MON14",
+        "name": "Георги Дамяново",
+        "nameEn": "Georgi Damyanovo",
+        "districtId": "MON"
+    },
+    {
+        "id": "MON24",
+        "name": "Лом",
+        "nameEn": "Lom",
+        "districtId": "MON"
+    },
+    {
+        "id": "MON26",
+        "name": "Медковец",
+        "nameEn": "Medkovets",
+        "districtId": "MON"
+    },
+    {
+        "id": "MON29",
+        "name": "Монтана",
+        "nameEn": "Montana",
+        "districtId": "MON"
+    },
+    {
+        "id": "MON36",
+        "name": "Чипровци",
+        "nameEn": "Chiprovtsi",
+        "districtId": "MON"
+    },
+    {
+        "id": "MON38",
+        "name": "Якимово",
+        "nameEn": "Yakimovo",
+        "districtId": "MON"
+    },
+    {
+        "id": "PAZ03",
+        "name": "Батак",
+        "nameEn": "Batak",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ04",
+        "name": "Белово",
+        "nameEn": "Belovo",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ06",
+        "name": "Брацигово",
+        "nameEn": "Bratsigovo",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ08",
+        "name": "Велинград",
+        "nameEn": "Velingrad",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ14",
+        "name": "Лесичово",
+        "nameEn": "Lesichovo",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ19",
+        "name": "Пазарджик",
+        "nameEn": "Pazardzhik",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ20",
+        "name": "Панагюрище",
+        "nameEn": "Panagyurishte",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ21",
+        "name": "Пещера",
+        "nameEn": "Peshtera",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ24",
+        "name": "Ракитово",
+        "nameEn": "Rakitovo",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ29",
+        "name": "Септември",
+        "nameEn": "Septemvri",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ32",
+        "name": "Стрелча",
+        "nameEn": "Strelcha",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PAZ39",
+        "name": "Сърница",
+        "nameEn": "Sarnitsa",
+        "districtId": "PAZ"
+    },
+    {
+        "id": "PDV01",
+        "name": "Асеновград",
+        "nameEn": "Asenovgrad",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV07",
+        "name": "Брезово",
+        "nameEn": "Brezovo",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV12",
+        "name": "Калояново",
+        "nameEn": "Kaloyanovo",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV13",
+        "name": "Карлово",
+        "nameEn": "Karlovo",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV15",
+        "name": "Лъки",
+        "nameEn": "Laki",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV17",
+        "name": "Марица",
+        "nameEn": "Maritsa",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV22",
+        "name": "Пловдив",
+        "nameEn": "Plovdiv",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV23",
+        "name": "Първомай",
+        "nameEn": "Parvomay",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV25",
+        "name": "Раковски",
+        "nameEn": "Rakovski",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV26",
+        "name": "Родопи",
+        "nameEn": "Rodopi",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV28",
+        "name": "Садово",
+        "nameEn": "Sadovo",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV33",
+        "name": "Съединение",
+        "nameEn": "Saedinenie",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV37",
+        "name": "Хисаря",
+        "nameEn": "Hisarya",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV39",
+        "name": "Кричим",
+        "nameEn": "Krichim",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV40",
+        "name": "Перущица",
+        "nameEn": "Perushtitsa",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV41",
+        "name": "Стамболийски",
+        "nameEn": "Stamboliyski",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV42",
+        "name": "Куклен",
+        "nameEn": "Kuklen",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PDV43",
+        "name": "Сопот",
+        "nameEn": "Sopot",
+        "districtId": "PDV"
+    },
+    {
+        "id": "PER08",
+        "name": "Брезник",
+        "nameEn": "Breznik",
+        "districtId": "PER"
+    },
+    {
+        "id": "PER19",
+        "name": "Земен",
+        "nameEn": "Zemen",
+        "districtId": "PER"
+    },
+    {
+        "id": "PER22",
+        "name": "Ковачевци",
+        "nameEn": "Kovachevtsi",
+        "districtId": "PER"
+    },
+    {
+        "id": "PER32",
+        "name": "Перник",
+        "nameEn": "Pernik",
+        "districtId": "PER"
+    },
+    {
+        "id": "PER36",
+        "name": "Радомир",
+        "nameEn": "Radomir",
+        "districtId": "PER"
+    },
+    {
+        "id": "PER51",
+        "name": "Трън",
+        "nameEn": "Tran",
+        "districtId": "PER"
+    },
+    {
+        "id": "PVN03",
+        "name": "Белене",
+        "nameEn": "Belene",
+        "districtId": "PVN"
+    },
+    {
+        "id": "PVN08",
+        "name": "Гулянци",
+        "nameEn": "Gulyantsi",
+        "districtId": "PVN"
+    },
+    {
+        "id": "PVN10",
+        "name": "Долна Митрополия",
+        "nameEn": "Dolna Mitropolia",
+        "districtId": "PVN"
+    },
+    {
+        "id": "PVN11",
+        "name": "Долни Дъбник",
+        "nameEn": "Dolni Dabnik",
+        "districtId": "PVN"
+    },
+    {
+        "id": "PVN16",
+        "name": "Левски",
+        "nameEn": "Levski",
+        "districtId": "PVN"
+    },
+    {
+        "id": "PVN21",
+        "name": "Никопол",
+        "nameEn": "Nikopol",
+        "districtId": "PVN"
+    },
+    {
+        "id": "PVN23",
+        "name": "Искър",
+        "nameEn": "Iskar",
+        "districtId": "PVN"
+    },
+    {
+        "id": "PVN24",
+        "name": "Плевен",
+        "nameEn": "Pleven",
+        "districtId": "PVN"
+    },
+    {
+        "id": "PVN27",
+        "name": "Пордим",
+        "nameEn": "Pordim",
+        "districtId": "PVN"
+    },
+    {
+        "id": "PVN37",
+        "name": "Червен бряг",
+        "nameEn": "Cherven bryag",
+        "districtId": "PVN"
+    },
+    {
+        "id": "PVN39",
+        "name": "Кнежа",
+        "nameEn": "Knezha",
+        "districtId": "PVN"
+    },
+    {
+        "id": "RAZ11",
+        "name": "Завет",
+        "nameEn": "Zavet",
+        "districtId": "RAZ"
+    },
+    {
+        "id": "RAZ14",
+        "name": "Исперих",
+        "nameEn": "Isperih",
+        "districtId": "RAZ"
+    },
+    {
+        "id": "RAZ16",
+        "name": "Кубрат",
+        "nameEn": "Kubrat",
+        "districtId": "RAZ"
+    },
+    {
+        "id": "RAZ17",
+        "name": "Лозница",
+        "nameEn": "Loznitsa",
+        "districtId": "RAZ"
+    },
+    {
+        "id": "RAZ26",
+        "name": "Разград",
+        "nameEn": "Razgrad",
+        "districtId": "RAZ"
+    },
+    {
+        "id": "RAZ29",
+        "name": "Самуил",
+        "nameEn": "Samuil",
+        "districtId": "RAZ"
+    },
+    {
+        "id": "RAZ36",
+        "name": "Цар Калоян",
+        "nameEn": "Tsar Kaloyan",
+        "districtId": "RAZ"
+    },
+    {
+        "id": "RSE03",
+        "name": "Борово",
+        "nameEn": "Borovo",
+        "districtId": "RSE"
+    },
+    {
+        "id": "RSE04",
+        "name": "Бяла",
+        "nameEn": "Byala",
+        "districtId": "RSE"
+    },
+    {
+        "id": "RSE05",
+        "name": "Ветово",
+        "nameEn": "Vetovo",
+        "districtId": "RSE"
+    },
+    {
+        "id": "RSE08",
+        "name": "Две могили",
+        "nameEn": "Dve mogili",
+        "districtId": "RSE"
+    },
+    {
+        "id": "RSE13",
+        "name": "Иваново",
+        "nameEn": "Ivanovo",
+        "districtId": "RSE"
+    },
+    {
+        "id": "RSE27",
+        "name": "Русе",
+        "nameEn": "Ruse",
+        "districtId": "RSE"
+    },
+    {
+        "id": "RSE33",
+        "name": "Сливо поле",
+        "nameEn": "Slivo pole",
+        "districtId": "RSE"
+    },
+    {
+        "id": "RSE37",
+        "name": "Ценово",
+        "nameEn": "Tsenovo",
+        "districtId": "RSE"
+    },
+    {
+        "id": "SFO06",
+        "name": "Божурище",
+        "nameEn": "Bozhurishte",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO07",
+        "name": "Ботевград",
+        "nameEn": "Botevgrad",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO09",
+        "name": "Годеч",
+        "nameEn": "Godech",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO10",
+        "name": "Горна Малина",
+        "nameEn": "Gorna Malina",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO16",
+        "name": "Драгоман",
+        "nameEn": "Dragoman",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO17",
+        "name": "Елин Пелин",
+        "nameEn": "Elin Pelin",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO18",
+        "name": "Етрополе",
+        "nameEn": "Etropole",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO20",
+        "name": "Ихтиман",
+        "nameEn": "Ihtiman",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO24",
+        "name": "Копривщица",
+        "nameEn": "Koprivshtitsa",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO25",
+        "name": "Костенец",
+        "nameEn": "Kostenets",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO26",
+        "name": "Костинброд",
+        "nameEn": "Kostinbrod",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO34",
+        "name": "Правец",
+        "nameEn": "Pravets",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO39",
+        "name": "Самоков",
+        "nameEn": "Samokov",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO43",
+        "name": "Своге",
+        "nameEn": "Svoge",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO45",
+        "name": "Сливница",
+        "nameEn": "Slivnitsa",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO47",
+        "name": "Златица",
+        "nameEn": "Zlatitsa",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO54",
+        "name": "Антон",
+        "nameEn": "Anton",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO55",
+        "name": "Пирдоп",
+        "nameEn": "Pirdop",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO56",
+        "name": "Мирково",
+        "nameEn": "Mirkovo",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO57",
+        "name": "Чавдар",
+        "nameEn": "Chavdar",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO58",
+        "name": "Челопеч",
+        "nameEn": "Chelopech",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SFO59",
+        "name": "Долна баня",
+        "nameEn": "Dolna banya",
+        "districtId": "SFO"
+    },
+    {
+        "id": "SHU07",
+        "name": "Венец",
+        "nameEn": "Venets",
+        "districtId": "SHU"
+    },
+    {
+        "id": "SHU10",
+        "name": "Върбица",
+        "nameEn": "Varbitsa",
+        "districtId": "SHU"
+    },
+    {
+        "id": "SHU11",
+        "name": "Хитрино",
+        "nameEn": "Hitrino",
+        "districtId": "SHU"
+    },
+    {
+        "id": "SHU18",
+        "name": "Каолиново",
+        "nameEn": "Kaolinovo",
+        "districtId": "SHU"
+    },
+    {
+        "id": "SHU19",
+        "name": "Каспичан",
+        "nameEn": "Kaspichan",
+        "districtId": "SHU"
+    },
+    {
+        "id": "SHU21",
+        "name": "Никола Козлево",
+        "nameEn": "Nikola Kozlevo",
+        "districtId": "SHU"
+    },
+    {
+        "id": "SHU22",
+        "name": "Нови пазар",
+        "nameEn": "Novi pazar",
+        "districtId": "SHU"
+    },
+    {
+        "id": "SHU23",
+        "name": "Велики Преслав",
+        "nameEn": "Veliki Preslav",
+        "districtId": "SHU"
+    },
+    {
+        "id": "SHU25",
+        "name": "Смядово",
+        "nameEn": "Smyadovo",
+        "districtId": "SHU"
+    },
+    {
+        "id": "SHU30",
+        "name": "Шумен",
+        "nameEn": "Shumen",
+        "districtId": "SHU"
+    },
+    {
+        "id": "SLS01",
+        "name": "Алфатар",
+        "nameEn": "Alfatar",
+        "districtId": "SLS"
+    },
+    {
+        "id": "SLS07",
+        "name": "Главиница",
+        "nameEn": "Glavinitsa",
+        "districtId": "SLS"
+    },
+    {
+        "id": "SLS10",
+        "name": "Дулово",
+        "nameEn": "Dulovo",
+        "districtId": "SLS"
+    },
+    {
+        "id": "SLS15",
+        "name": "Кайнарджа",
+        "nameEn": "Kaynardzha",
+        "districtId": "SLS"
+    },
+    {
+        "id": "SLS31",
+        "name": "Силистра",
+        "nameEn": "Silistra",
+        "districtId": "SLS"
+    },
+    {
+        "id": "SLS32",
+        "name": "Ситово",
+        "nameEn": "Sitovo",
+        "districtId": "SLS"
+    },
+    {
+        "id": "SLS34",
+        "name": "Тутракан",
+        "nameEn": "Tutrakan",
+        "districtId": "SLS"
+    },
+    {
+        "id": "SLV11",
+        "name": "Котел",
+        "nameEn": "Kotel",
+        "districtId": "SLV"
+    },
+    {
+        "id": "SLV16",
+        "name": "Нова Загора",
+        "nameEn": "Nova Zagora",
+        "districtId": "SLV"
+    },
+    {
+        "id": "SLV20",
+        "name": "Сливен",
+        "nameEn": "Sliven",
+        "districtId": "SLV"
+    },
+    {
+        "id": "SLV24",
+        "name": "Твърдица",
+        "nameEn": "Tvarditsa",
+        "districtId": "SLV"
+    },
+    {
+        "id": "SML02",
+        "name": "Баните",
+        "nameEn": "Banite",
+        "districtId": "SML"
+    },
+    {
+        "id": "SML05",
+        "name": "Борино",
+        "nameEn": "Borino",
+        "districtId": "SML"
+    },
+    {
+        "id": "SML09",
+        "name": "Девин",
+        "nameEn": "Devin",
+        "districtId": "SML"
+    },
+    {
+        "id": "SML10",
+        "name": "Доспат",
+        "nameEn": "Dospat",
+        "districtId": "SML"
+    },
+    {
+        "id": "SML11",
+        "name": "Златоград",
+        "nameEn": "Zlatograd",
+        "districtId": "SML"
+    },
+    {
+        "id": "SML16",
+        "name": "Мадан",
+        "nameEn": "Madan",
+        "districtId": "SML"
+    },
+    {
+        "id": "SML18",
+        "name": "Неделино",
+        "nameEn": "Nedelino",
+        "districtId": "SML"
+    },
+    {
+        "id": "SML27",
+        "name": "Рудозем",
+        "nameEn": "Rudozem",
+        "districtId": "SML"
+    },
+    {
+        "id": "SML31",
+        "name": "Смолян",
+        "nameEn": "Smolyan",
+        "districtId": "SML"
+    },
+    {
+        "id": "SML38",
+        "name": "Чепеларе",
+        "nameEn": "Chepelare",
+        "districtId": "SML"
+    },
+    {
+        "id": "SOF46",
+        "name": "Столична",
+        "nameEn": "Stolichna",
+        "districtId": "SOF"
+    },
+    {
+        "id": "SZR04",
+        "name": "Братя Даскалови",
+        "nameEn": "Bratya Daskalovi",
+        "districtId": "SZR"
+    },
+    {
+        "id": "SZR07",
+        "name": "Гълъбово",
+        "nameEn": "Galabovo",
+        "districtId": "SZR"
+    },
+    {
+        "id": "SZR12",
+        "name": "Казанлък",
+        "nameEn": "Kazanlak",
+        "districtId": "SZR"
+    },
+    {
+        "id": "SZR22",
+        "name": "Мъглиж",
+        "nameEn": "Maglizh",
+        "districtId": "SZR"
+    },
+    {
+        "id": "SZR23",
+        "name": "Опан",
+        "nameEn": "Opan",
+        "districtId": "SZR"
+    },
+    {
+        "id": "SZR24",
+        "name": "Павел баня",
+        "nameEn": "Pavel banya",
+        "districtId": "SZR"
+    },
+    {
+        "id": "SZR27",
+        "name": "Раднево",
+        "nameEn": "Radnevo",
+        "districtId": "SZR"
+    },
+    {
+        "id": "SZR31",
+        "name": "Стара Загора",
+        "nameEn": "Stara Zagora",
+        "districtId": "SZR"
+    },
+    {
+        "id": "SZR36",
+        "name": "Чирпан",
+        "nameEn": "Chirpan",
+        "districtId": "SZR"
+    },
+    {
+        "id": "SZR37",
+        "name": "Гурково",
+        "nameEn": "Gurkovo",
+        "districtId": "SZR"
+    },
+    {
+        "id": "SZR38",
+        "name": "Николаево",
+        "nameEn": "Nikolaevo",
+        "districtId": "SZR"
+    },
+    {
+        "id": "TGV02",
+        "name": "Антоново",
+        "nameEn": "Antonovo",
+        "districtId": "TGV"
+    },
+    {
+        "id": "TGV22",
+        "name": "Омуртаг",
+        "nameEn": "Omurtag",
+        "districtId": "TGV"
+    },
+    {
+        "id": "TGV23",
+        "name": "Опака",
+        "nameEn": "Opaka",
+        "districtId": "TGV"
+    },
+    {
+        "id": "TGV24",
+        "name": "Попово",
+        "nameEn": "Popovo",
+        "districtId": "TGV"
+    },
+    {
+        "id": "TGV35",
+        "name": "Търговище",
+        "nameEn": "Targovishte",
+        "districtId": "TGV"
+    },
+    {
+        "id": "VAR01",
+        "name": "Аврен",
+        "nameEn": "Avren",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR02",
+        "name": "Аксаково",
+        "nameEn": "Aksakovo",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR04",
+        "name": "Белослав",
+        "nameEn": "Beloslav",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR05",
+        "name": "Бяла",
+        "nameEn": "Byala",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR06",
+        "name": "Варна",
+        "nameEn": "Varna",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR08",
+        "name": "Ветрино",
+        "nameEn": "Vetrino",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR09",
+        "name": "Вълчи дол",
+        "nameEn": "Valchi dol",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR13",
+        "name": "Долни чифлик",
+        "nameEn": "Dolni chiflik",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR14",
+        "name": "Девня",
+        "nameEn": "Devnya",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR16",
+        "name": "Дългопол",
+        "nameEn": "Dalgopol",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR24",
+        "name": "Провадия",
+        "nameEn": "Provadia",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VAR26",
+        "name": "Суворово",
+        "nameEn": "Suvorovo",
+        "districtId": "VAR"
+    },
+    {
+        "id": "VID01",
+        "name": "Белоградчик",
+        "nameEn": "Belogradchik",
+        "districtId": "VID"
+    },
+    {
+        "id": "VID03",
+        "name": "Бойница",
+        "nameEn": "Boynitsa",
+        "districtId": "VID"
+    },
+    {
+        "id": "VID06",
+        "name": "Брегово",
+        "nameEn": "Bregovo",
+        "districtId": "VID"
+    },
+    {
+        "id": "VID09",
+        "name": "Видин",
+        "nameEn": "Vidin",
+        "districtId": "VID"
+    },
+    {
+        "id": "VID15",
+        "name": "Грамада",
+        "nameEn": "Gramada",
+        "districtId": "VID"
+    },
+    {
+        "id": "VID16",
+        "name": "Димово",
+        "nameEn": "Dimovo",
+        "districtId": "VID"
+    },
+    {
+        "id": "VID22",
+        "name": "Кула",
+        "nameEn": "Kula",
+        "districtId": "VID"
+    },
+    {
+        "id": "VID25",
+        "name": "Макреш",
+        "nameEn": "Makresh",
+        "districtId": "VID"
+    },
+    {
+        "id": "VID30",
+        "name": "Ново село",
+        "nameEn": "Novo selo",
+        "districtId": "VID"
+    },
+    {
+        "id": "VID33",
+        "name": "Ружинци",
+        "nameEn": "Ruzhintsi",
+        "districtId": "VID"
+    },
+    {
+        "id": "VID37",
+        "name": "Чупрене",
+        "nameEn": "Chuprene",
+        "districtId": "VID"
+    },
+    {
+        "id": "VRC05",
+        "name": "Борован",
+        "nameEn": "Borovan",
+        "districtId": "VRC"
+    },
+    {
+        "id": "VRC08",
+        "name": "Бяла Слатина",
+        "nameEn": "Byala Slatina",
+        "districtId": "VRC"
+    },
+    {
+        "id": "VRC10",
+        "name": "Враца",
+        "nameEn": "Vratsa",
+        "districtId": "VRC"
+    },
+    {
+        "id": "VRC20",
+        "name": "Козлодуй",
+        "nameEn": "Kozloduy",
+        "districtId": "VRC"
+    },
+    {
+        "id": "VRC21",
+        "name": "Криводол",
+        "nameEn": "Krivodol",
+        "districtId": "VRC"
+    },
+    {
+        "id": "VRC27",
+        "name": "Мездра",
+        "nameEn": "Mezdra",
+        "districtId": "VRC"
+    },
+    {
+        "id": "VRC28",
+        "name": "Мизия",
+        "nameEn": "Mizia",
+        "districtId": "VRC"
+    },
+    {
+        "id": "VRC31",
+        "name": "Оряхово",
+        "nameEn": "Oryahovo",
+        "districtId": "VRC"
+    },
+    {
+        "id": "VRC32",
+        "name": "Роман",
+        "nameEn": "Roman",
+        "districtId": "VRC"
+    },
+    {
+        "id": "VRC35",
+        "name": "Хайредин",
+        "nameEn": "Hayredin",
+        "districtId": "VRC"
+    },
+    {
+        "id": "VTR04",
+        "name": "Велико Търново",
+        "nameEn": "Veliko Tarnovo",
+        "districtId": "VTR"
+    },
+    {
+        "id": "VTR06",
+        "name": "Горна Оряховица",
+        "nameEn": "Gorna Oryahovitsa",
+        "districtId": "VTR"
+    },
+    {
+        "id": "VTR13",
+        "name": "Елена",
+        "nameEn": "Elena",
+        "districtId": "VTR"
+    },
+    {
+        "id": "VTR14",
+        "name": "Златарица",
+        "nameEn": "Zlataritsa",
+        "districtId": "VTR"
+    },
+    {
+        "id": "VTR20",
+        "name": "Лясковец",
+        "nameEn": "Lyaskovets",
+        "districtId": "VTR"
+    },
+    {
+        "id": "VTR22",
+        "name": "Павликени",
+        "nameEn": "Pavlikeni",
+        "districtId": "VTR"
+    },
+    {
+        "id": "VTR26",
+        "name": "Полски Тръмбеш",
+        "nameEn": "Polski Trambesh",
+        "districtId": "VTR"
+    },
+    {
+        "id": "VTR28",
+        "name": "Свищов",
+        "nameEn": "Svishtov",
+        "districtId": "VTR"
+    },
+    {
+        "id": "VTR31",
+        "name": "Стражица",
+        "nameEn": "Strazhitsa",
+        "districtId": "VTR"
+    },
+    {
+        "id": "VTR32",
+        "name": "Сухиндол",
+        "nameEn": "Suhindol",
+        "districtId": "VTR"
+    }
+]

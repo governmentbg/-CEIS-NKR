@@ -1,0 +1,63 @@
+// The source ids ADR 0037 lists for a ЗУЧК concession on the amendment notice,
+// spelled out so the resolver is checked against the decision rather than
+// against its own sets
+// (docs/adr/0037-special-law-concession-basic-data-reduction.md).
+export const zuchkIdentificationSourceIds = [
+    "concession.awardDecisionNumber",
+    "concession.awardDecisionDate",
+    "concession.subjectShortDescription",
+    "concession.euFundedProjectCode",
+    "concession.euProjectInformation",
+];
+export const zuchkBecomesSourceIds = [
+    "concession.contractValueEur",
+    "concession.contractDurationMonths",
+    "concession.mainCpvCode",
+    "concession.additionalCpvCodes",
+    "concession.worksVolume",
+    "concession.investmentProgramAmountEur",
+    "concession.minimumConcessionRemunerationEur",
+    "concession.concessionPaymentsEur",
+    "concession.concessionaireName",
+    "concession.concessionaireRegistrationData",
+    "concession.concessionaireNationality",
+];
+export const zuchkDerivedChangeSourceIds = [
+    "amendmentChange.concessionValue",
+    "amendmentChange.concessionDuration",
+    "amendmentChange.works",
+    "amendmentChange.services",
+    "amendmentChange.servicesReplacement",
+    "amendmentChange.existingServicesChange",
+    "amendmentChange.economicActivities",
+    "amendmentChange.investmentProgram",
+    "amendmentChange.minimumRemuneration",
+    "amendmentChange.concessionPayments",
+    "amendmentChange.concessionaire",
+    "amendmentChange.removedServiceNames",
+    "amendmentChange.removedServiceCpvCodes",
+    "amendmentChange.removedServicePrices",
+    "amendmentChange.addedServiceNames",
+    "amendmentChange.addedServiceCpvCodes",
+    "amendmentChange.addedServicePrices",
+    "amendmentChange.changedServicePreviousNames",
+    "amendmentChange.changedServicePreviousCpvCodes",
+    "amendmentChange.changedServicePreviousPrices",
+    "amendmentChange.changedServiceNewNames",
+    "amendmentChange.changedServiceNewCpvCodes",
+    "amendmentChange.changedServiceNewPrices",
+    "amendmentChange.removedEconomicActivities",
+    "amendmentChange.addedEconomicActivities",
+    "amendmentChange.changedEconomicActivitiesPrevious",
+    "amendmentChange.changedEconomicActivitiesNew",
+];
+export const zuchkPreviousPublicationSourceIdList = [
+    "original.contractValueEur",
+    "original.contractDurationMonths",
+    "original.mainCpvCode",
+    "original.additionalCpvCodes",
+    "original.worksVolume",
+    "original.investmentProgramAmountEur",
+    "original.minimumConcessionRemunerationEur",
+    "original.concessionPaymentsEur",
+];

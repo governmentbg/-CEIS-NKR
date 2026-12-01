@@ -1,0 +1,62 @@
+[
+  {
+    "value": "part-req",
+    "en": "Requests to participate",
+    "bg": "Заявления за участие"
+  },
+  {
+    "value": "t-esubm",
+    "en": "Tenders submitted electronically",
+    "bg": "Оферти, подадени по електронен път"
+  },
+  {
+    "value": "t-med",
+    "en": "Tenders from medium tenderers",
+    "bg": "Оферти от средни предприятия"
+  },
+  {
+    "value": "t-micro",
+    "en": "Tenders from micro tenderers",
+    "bg": "Оферти от микропредприятия"
+  },
+  {
+    "value": "t-no-eea",
+    "en": "Tenders from tenders registered in countries outside of the European Economic Area",
+    "bg": "Оферти от оференти, регистрирани в държави извън Европейското икономическо пространство"
+  },
+  {
+    "value": "t-no-verif",
+    "en": "Tenders for which it has not been verified if they are admissible or inadmissible",
+    "bg": "Оферти, за които не е установено дали са допустими, или недопустими"
+  },
+  {
+    "value": "t-oth-eea",
+    "en": "Tenders from tenderers registered in other European Economic Area countries than the country of the buyer",
+    "bg": "Оферти от оференти, регистрирани в държави от Европейското икономическо пространство, различни от държавата на купувача"
+  },
+  {
+    "value": "t-small",
+    "en": "Tenders from small tenderers",
+    "bg": "Оферти от малки предприятия"
+  },
+  {
+    "value": "t-sme",
+    "en": "Tenders from micro, small or medium tenderers",
+    "bg": "Оферти от микро-, малки или средни предприятия"
+  },
+  {
+    "value": "t-verif-inad",
+    "en": "Tenders verified and inadmissible",
+    "bg": "Оферти, които са установени като недопустими"
+  },
+  {
+    "value": "t-verif-inad-low",
+    "en": "Tenders verified and inadmissible because of an abnormally low price or cost",
+    "bg": "Оферти, които са установени като недопустими поради необичайно ниска цена или разхо"
+  },
+  {
+    "value": "tenders",
+    "en": "Tenders",
+    "bg": "Оферти"
+  }
+]

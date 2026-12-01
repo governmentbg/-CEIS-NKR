@@ -1,0 +1,157 @@
+[
+  {
+    "value": "exg-crim",
+    "en": "Grounds relating to criminal convictions",
+    "bg": "Основания, свързани с наказателни присъди"
+  },
+  {
+    "value": "exg-crim-corrpt",
+    "en": "Corruption",
+    "bg": "Корупция"
+  },
+  {
+    "value": "exg-crim-fraud",
+    "en": "Fraud",
+    "bg": "Измами"
+  },
+  {
+    "value": "exg-crim-laund",
+    "en": "Money laundering or terrorist financing",
+    "bg": "Изпиране на пари или финансиране на тероризма"
+  },
+  {
+    "value": "exg-crim-part",
+    "en": "Participation in a criminal organisation",
+    "bg": "Участие в престъпна организация"
+  },
+  {
+    "value": "exg-crim-terror",
+    "en": "Terrorist offences or offences linked to terrorist activities",
+    "bg": "Терористични престъпления или престъпления, които са свързани с терористични дейности"
+  },
+  {
+    "value": "exg-crim-traffick",
+    "en": "Child labour and including other forms of trafficking in human beings",
+    "bg": "Детски труд и други форми на трафик на хора"
+  },
+  {
+    "value": "exg-mis",
+    "en": "Grounds relating to insolvency, conflicts of interests or professional misconduct",
+    "bg": "Основания, свързани с несъстоятелност, конфликти на интереси или професионално нарушение"
+  },
+  {
+    "value": "exg-mis-bre-env-law",
+    "en": "Breaching of obligations in the fields of environmental law",
+    "bg": "Нарушение на задължения в областта на екологичното право"
+  },
+  {
+    "value": "exg-mis-bre-lab-law",
+    "en": "Breaching of obligations in the fields of labour law",
+    "bg": "Нарушение на задължения в областта на трудовото право"
+  },
+  {
+    "value": "exg-mis-bre-soc-law",
+    "en": "Breaching of obligations in the fields of social law",
+    "bg": "Нарушение на задължения в областта на социалното право"
+  },
+  {
+    "value": "exg-mis-distortion",
+    "en": "Agreements with other economic operators aimed at distorting competition",
+    "bg": "Споразумения с други икономически оператори за нарушаване на конкуренцията"
+  },
+  {
+    "value": "exg-mis-misconduct",
+    "en": "Grave professional misconduct",
+    "bg": "Тежко професионално нарушение"
+  },
+  {
+    "value": "exg-mis-misrepresent",
+    "en": "Misrepresentation, withheld information, unable to provide required documents or obtained confidential information of this procedure",
+    "bg": "Неверни данни, укриване на информация, непредставяне на придружаващи документи или получаване на поверителна информация във връзка с процедурата"
+  },
+  {
+    "value": "exg-mis-off-cond",
+    "en": "Offence concerning its professional conduct in the domain of defence procurement",
+    "bg": "Нарушение, свързано с професионалното поведение при обществени поръчки в областта на отбраната"
+  },
+  {
+    "value": "exg-mis-partic-confl",
+    "en": "Conflict of interest due to its participation in the procurement procedure",
+    "bg": "Конфликт на интереси, свързан с участието в процедурата за възлагане на обществена поръчка"
+  },
+  {
+    "value": "exg-mis-prep-confl",
+    "en": "Direct or indirect involvement in the preparation of this procurement procedure",
+    "bg": "Пряко или косвено участие в подготовката на процедурата за възлагане на обществена поръчка"
+  },
+  {
+    "value": "exg-mis-sanction",
+    "en": "Early termination, damages, or other comparable sanctions",
+    "bg": "Предсрочно прекратяване на договор и налагане на обезщетения или други подобни санкции"
+  },
+  {
+    "value": "exg-mis-unrel-sec",
+    "en": "Lack of reliability to exclude risks to the security of the country",
+    "bg": "Липса на надеждност по отношение на изключването на рискове за сигурността на държавата"
+  },
+  {
+    "value": "exg-natl",
+    "en": "Purely national exclusion grounds",
+    "bg": "Чисто национални основания за изключване"
+  },
+  {
+    "value": "exg-natl-bre-nat-law",
+    "en": "Breaching of obligations set under purely national exclusion grounds",
+    "bg": "Неизпълнение на задълженията, установено на базата на специфични национални основания за изключване"
+  },
+  {
+    "value": "exg-pmt",
+    "en": "Grounds relating to the payment of taxes or social security contributions",
+    "bg": "Основания, свързани с плащането на данъци или социалноосигурителни вноски"
+  },
+  {
+    "value": "exg-pmt-bre-ssc",
+    "en": "Breaching obligation relating to payment of social security contributions",
+    "bg": "Неизпълнение на задължение, свързано с плащането на социалноосигурителни вноски"
+  },
+  {
+    "value": "exg-pmt-bre-tax",
+    "en": "Breaching obligation relating to payment of taxes",
+    "bg": "Неизпълнение на задължение, свързано с плащането на данъци"
+  },
+  {
+    "value": "exg-sitn",
+    "en": "Grounds relating to the situation of the economic operator",
+    "bg": "Основания, свързани със състоянието на икономическия оператор"
+  },
+  {
+    "value": "exg-sitn-as-susp",
+    "en": "Business activities are suspended",
+    "bg": "Прекратена стопанска дейност"
+  },
+  {
+    "value": "exg-sitn-bankr",
+    "en": "Bankruptcy",
+    "bg": "Банкрут"
+  },
+  {
+    "value": "exg-sitn-cred-arran",
+    "en": "Arrangement with creditors",
+    "bg": "Споразумение с кредиторите"
+  },
+  {
+    "value": "exg-sitn-insolvency",
+    "en": "Insolvency",
+    "bg": "Неплатежоспособност"
+  },
+  {
+    "value": "exg-sitn-liq-admin",
+    "en": "Assets being administered by liquidator",
+    "bg": "Администриране на активите от ликвидатор"
+  },
+  {
+    "value": "exg-sitn-other",
+    "en": "Analogous situation like bankruptcy, insolvency or arrangement with creditors under national law",
+    "bg": "Аналогична на несъстоятелност ситуация съгласно националното законодателство"
+  }
+]

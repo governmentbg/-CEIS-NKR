@@ -1,0 +1,17 @@
+[
+  {
+    "value": "cost",
+    "en": "Cost",
+    "bg": "Разходи"
+  },
+  {
+    "value": "price",
+    "en": "Price",
+    "bg": "Цена"
+  },
+  {
+    "value": "quality",
+    "en": "Quality",
+    "bg": "Качество"
+  }
+]

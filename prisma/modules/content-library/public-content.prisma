@@ -1,0 +1,41 @@
+enum PublicContentItemType {
+    external_link
+    internal_folder_link
+    internal_file_link
+    page
+    reference_page
+}
+
+model PublicContentItem {
+    id              String                @id @db.Uuid
+    name            String
+    type            PublicContentItemType
+    isPublic        Boolean
+    externalUrl     String?
+    folderId        String?               @db.Uuid
+    folder          Folder?               @relation(fields: [folderId], references: [id], onDelete: Restrict)
+    fileEntryId     String?               @db.Uuid
+    fileEntry       FileEntry?            @relation(fields: [fileEntryId], references: [id], onDelete: Restrict)
+    pageId          String?               @unique @db.Uuid
+    page            ContentPage?          @relation(fields: [pageId], references: [id], onDelete: Restrict)
+    createdAt       DateTime              @default(now()) @db.Timestamptz(3)
+    createdByUserId String                @db.Uuid
+    updatedAt       DateTime              @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String                @db.Uuid
+
+    @@index([folderId])
+    @@index([fileEntryId])
+    @@map("public_content_item")
+}
+
+model ContentPage {
+    id                String             @id @db.Uuid
+    htmlContent       String             @db.Text
+    publicContentItem PublicContentItem?
+    createdAt         DateTime           @default(now()) @db.Timestamptz(3)
+    createdByUserId   String             @db.Uuid
+    updatedAt         DateTime           @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId   String             @db.Uuid
+
+    @@map("content_page")
+}

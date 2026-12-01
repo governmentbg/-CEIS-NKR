@@ -1,0 +1,62 @@
+[
+  {
+    "value": "GRM",
+    "en": "gram",
+    "bg": "грам"
+  },
+  {
+    "value": "H87",
+    "en": "piece",
+    "bg": "брой"
+  },
+  {
+    "value": "HUR",
+    "en": "hour",
+    "bg": "час"
+  },
+  {
+    "value": "KGM",
+    "en": "kilogram",
+    "bg": "килограм"
+  },
+  {
+    "value": "KMK",
+    "en": "square kilometre",
+    "bg": "квадратен километър"
+  },
+  {
+    "value": "KTM",
+    "en": "kilometre",
+    "bg": "километър"
+  },
+  {
+    "value": "LTR",
+    "en": "litre",
+    "bg": "литър"
+  },
+  {
+    "value": "MGM",
+    "en": "milligram",
+    "bg": "милиграм"
+  },
+  {
+    "value": "MLT",
+    "en": "millilitre",
+    "bg": "милилитър"
+  },
+  {
+    "value": "MTK",
+    "en": "square metre",
+    "bg": "квадратен метър"
+  },
+  {
+    "value": "MTR",
+    "en": "metre",
+    "bg": "метър"
+  },
+  {
+    "value": "TNE",
+    "en": "tonne",
+    "bg": "тон"
+  }
+]

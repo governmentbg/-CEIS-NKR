@@ -1,0 +1,102 @@
+enum ProcedureComplaintStatus {
+  DRAFT
+  FILLED
+  PUBLISHED
+}
+
+enum ProcedureComplaintDecisionType {
+  DECISION
+  RULING
+}
+
+enum ComplainantType {
+  NATURAL_PERSON
+  LEGAL_ENTITY
+}
+
+enum ComplaintReviewBody {
+  CPC
+  SAC
+}
+
+enum ComplaintSubject {
+  OPENING_DECISION
+  CONCESSIONAIRE_SELECTION_DECISION
+  SECOND_RANK_CONCESSIONAIRE_SELECTION_DECISION
+  TERMINATION_DECISION
+  TERMINATION_WITH_NEW_PROCEDURE_DECISION
+  TERMINATION_WITH_REPEAT_PROCEDURE_DECISION
+  COMMISSION_EXCLUSION_DECISION
+  OTHER_CONCEDENT_DECISION
+  ACTION
+  INACTION
+  CPC_DECISION_ON_MERITS
+  CPC_RULING
+}
+
+model ProcedureComplaint {
+  id                        String                   @id @db.Uuid
+  procedureId               String                   @db.Uuid
+  procedure                 Procedure                @relation(fields: [procedureId], references: [id], onDelete: Restrict)
+  status                    ProcedureComplaintStatus @default(DRAFT)
+
+  complainantType           ComplainantType?
+  complainantName           String?
+  complainantRepresentative String?
+  isParticipant             Boolean?
+
+  complaintRegNumber        String?
+  complaintSubmitDate       DateTime?                @db.Timestamptz(3)
+  complaintReceiptDate      DateTime?                @db.Timestamptz(3)
+  reviewBody                ComplaintReviewBody?
+  complaintSubject          ComplaintSubject[]
+
+  complaintDocumentId       String?                  @unique @db.Uuid
+  complaintDocument         Document?                @relation("ComplaintDocument", fields: [complaintDocumentId], references: [id], onDelete: Restrict)
+  additionalDocuments       ProcedureComplaintAdditionalDocument[]
+  decisions                 ProcedureComplaintDecision[]
+
+  createdAt                 DateTime                 @default(now()) @db.Timestamptz(3)
+  createdByUserId           String                   @db.Uuid
+  updatedAt                 DateTime                 @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId           String                   @db.Uuid
+
+  @@index([procedureId])
+  @@map("procedure_complaint")
+}
+
+model ProcedureComplaintAdditionalDocument {
+  id                   String             @id @db.Uuid
+  procedureComplaintId String             @db.Uuid
+  procedureComplaint   ProcedureComplaint @relation(fields: [procedureComplaintId], references: [id], onDelete: Restrict)
+  documentId           String             @unique @db.Uuid
+  document             Document           @relation("ComplaintAdditionalDocument", fields: [documentId], references: [id], onDelete: Restrict)
+
+  createdAt            DateTime           @default(now()) @db.Timestamptz(3)
+  createdByUserId      String             @db.Uuid
+  updatedAt            DateTime           @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId      String             @db.Uuid
+
+  @@index([procedureComplaintId])
+  @@map("procedure_complaint_additional_document")
+}
+
+model ProcedureComplaintDecision {
+  id                   String                          @id @db.Uuid
+  procedureComplaintId String                          @db.Uuid
+  procedureComplaint   ProcedureComplaint              @relation(fields: [procedureComplaintId], references: [id], onDelete: Restrict)
+  type                 ProcedureComplaintDecisionType
+  reviewBody           ComplaintReviewBody
+  decisionNumber       String
+  decisionDate         DateTime                        @db.Timestamptz(3)
+  documentId           String                          @unique @db.Uuid
+  document             Document                        @relation("ComplaintDecisionDocument", fields: [documentId], references: [id], onDelete: Restrict)
+
+  createdAt            DateTime                        @default(now()) @db.Timestamptz(3)
+  createdByUserId      String                          @db.Uuid
+  updatedAt            DateTime                        @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId      String                          @db.Uuid
+
+  @@index([procedureComplaintId])
+  @@map("procedure_complaint_decision")
+}

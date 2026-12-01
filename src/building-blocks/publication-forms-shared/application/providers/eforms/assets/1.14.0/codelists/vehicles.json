@@ -1,0 +1,17 @@
+[
+  {
+    "value": "vehicles",
+    "en": "The number of all vehicles falling within the scope of the CVD directive",
+    "bg": "Броят на всички превозни средства от обхвата на Директивата за чистите превозни средства"
+  },
+  {
+    "value": "vehicles-clean",
+    "en": "The number of clean vehicles",
+    "bg": "Броят на чистите (екологосъобразните) превозни средства"
+  },
+  {
+    "value": "vehicles-zero-emission",
+    "en": "The number of zero-emission heavy-duty vehicles",
+    "bg": "Броят на тежкотоварните превозни средства с нулеви емисии"
+  }
+]

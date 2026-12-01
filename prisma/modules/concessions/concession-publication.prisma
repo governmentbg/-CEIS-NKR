@@ -1,0 +1,95 @@
+// The award notice announces the concession; the amendment notice announces a
+// change to one in force. Corrigendum, termination and completion notices are
+// added by the ADRs that introduce them.
+enum ConcessionPublicationKind {
+    AWARD_NOTICE
+    AMENDMENT_NOTICE
+}
+
+// The legal ground a concession amendment rests on — the six semantics of the
+// eForms `modification-justification` codelist, which transpose the grounds
+// Directive 2014/23/EU Article 43(1) permits. Two of them, ADDITIONAL_WORKS_
+// SERVICES and UNFORESEEN_CIRCUMSTANCES (чл. 138 and чл. 139 ЗК), oblige an
+// Official Journal notice; the rest are announced nationally. See
+// docs/adr/0013-concession-amendment-publication-forms.md.
+enum ConcessionModificationGround {
+    ADDITIONAL_WORKS_SERVICES
+    UNFORESEEN_CIRCUMSTANCES
+    REVIEW_CLAUSE
+    NON_SUBSTANTIAL
+    DE_MINIMIS
+    CONCESSIONAIRE_REPLACEMENT
+}
+
+model ConcessionPublication {
+    id                String                    @id @db.Uuid
+    concessionId      String                    @db.Uuid
+    concession        Concession                @relation(fields: [concessionId], references: [id], onDelete: Restrict)
+    publicationFormId String                    @unique @db.Uuid
+    formKey           String
+    kind              ConcessionPublicationKind @default(AWARD_NOTICE)
+    status            PublicationFormStatus     @default(draft)
+
+    // The publication this one follows — the concession's most recent published
+    // notice. Null on an award notice, set on an amendment notice. Restrict blocks
+    // deleting a publication while a later notice still points at it.
+    correctsPublicationId String?                 @db.Uuid
+    corrects              ConcessionPublication?  @relation("ConcessionPublicationCorrections", fields: [correctsPublicationId], references: [id], onDelete: Restrict)
+    correctedBy           ConcessionPublication[] @relation("ConcessionPublicationCorrections")
+
+    // Why the amendment this notice announces was made, which is what decided
+    // whether the change went to the Official Journal or to the national
+    // register. It is the routing input that produced `formKey`, so the pair is
+    // the register's whole record of that decision and belongs on one row.
+    //
+    // Set only on an amendment notice of a ЗК concession above the European
+    // threshold — the one case whose routing has a choice to make. The migration
+    // states the half of that a single table can see:
+    //   "modificationGround" IS NULL OR kind = 'AMENDMENT_NOTICE'
+    // The rest — ЗК, above the threshold, and agreeing with `formKey` — is
+    // asserted by `ConcessionPublication.create`, which unlike a CHECK can also
+    // reject a ground that disagrees with the form key it routed to.
+    //
+    // Kept here rather than on the amendment because apply-back deletes the
+    // amendment row and moves this one onto the original: a concession
+    // accumulates one such row per applied amendment, so this is where its
+    // amendment history lives and the only place a ground can survive it. See
+    // docs/adr/0013-concession-amendment-publication-forms.md.
+    modificationGround ConcessionModificationGround?
+
+    // The published notice identity, stamped when the publication reaches
+    // Published: the notice identifier and the returned publication number.
+    noticeIdentifier  String?
+    publicationNumber String?
+    publishedAt       DateTime? @db.Timestamptz(3)
+
+    // The Държавен вестник issue that carried the notice, reported by the
+    // officer because no service ever will. Set only by the below-threshold ЗК
+    // confirmation and null on every other form. Kept here rather than on the
+    // concession because a later notice appears in its own issue, and distinct
+    // from publicationNumber, which identifies the notice itself rather than an
+    // issue of a newspaper carrying many unrelated ones.
+    stateGazetteIssueNumber     String?
+    stateGazetteIssueDate       DateTime? @db.Date
+    // Set when the officer published the notice without its issue, which may
+    // then be recorded once, later (docs/adr/0030-publication-without-state-
+    // gazette-issue.md).
+    stateGazetteIssueDeferredAt DateTime? @db.Timestamptz(3)
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    // At most one award notice per form key per concession is enforced by a
+    // partial unique index ((concessionId, formKey) WHERE kind = AWARD_NOTICE)
+    // created in the migration — Prisma cannot express a WHERE-filtered unique
+    // in the schema. A concession under Приложение № 4 above the threshold opens
+    // with two award rows, its Формуляр and its TED notice
+    // (docs/adr/0023-zk-annex4-exception-concessions.md). Amendment
+    // notices stay unbounded: an original accumulates one per applied amendment,
+    // and "one amendment notice in flight" follows from one-amendment-per-
+    // concession. See docs/adr/0012-concession-amendments.md.
+    @@index([concessionId])
+    @@map("concession_publication")
+}

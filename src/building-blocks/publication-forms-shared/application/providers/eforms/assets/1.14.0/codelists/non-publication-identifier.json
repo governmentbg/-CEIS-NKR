@@ -1,0 +1,237 @@
+[
+  {
+    "value": "awa-cri-com",
+    "en": "Description of the method to be used if weighting cannot be expressed by criteria (BT-543)",
+    "bg": "Описание на метода, който трябва да се използва, ако претеглянето не може да бъде изразено по критерии (BT-543)"
+  },
+  {
+    "value": "awa-cri-des",
+    "en": "Award criterion – Description (BT-540)",
+    "bg": "Критерий за възлагане – Описание (BT-540)"
+  },
+  {
+    "value": "awa-cri-fix",
+    "en": "Award criterion – Number is a fixed value (BT-5422)",
+    "bg": "Критерий за възлагане – Числото е фиксирана стойност (BT-5422)"
+  },
+  {
+    "value": "awa-cri-nam",
+    "en": "Award criterion – Name (BT-734)",
+    "bg": "Критерий за възлагане – Наименование (BT-734)"
+  },
+  {
+    "value": "awa-cri-num",
+    "en": "Award criterion number (BT-541)",
+    "bg": "Номер на критерия за възлагане (BT-541)"
+  },
+  {
+    "value": "awa-cri-ord",
+    "en": "Justification for not indicating the weighting of the award criteria (BT-733)",
+    "bg": "Обосновка за непосочване на тежестта на критериите за възлагане (BT-733)"
+  },
+  {
+    "value": "awa-cri-thr",
+    "en": "Award criterion – Number is a type of threshold (BT-5423)",
+    "bg": "Критерий за възлагане – Числото е вид праг (BT-5423)"
+  },
+  {
+    "value": "awa-cri-typ",
+    "en": "Award criterion – Type (BT-539)",
+    "bg": "Критерий за възлагане – Вид (BT-539)"
+  },
+  {
+    "value": "awa-cri-wei",
+    "en": "Award criterion – Number is a type of weight (BT-5421)",
+    "bg": "Критерий за възлагане – Числото е вид тегло (BT-5421)"
+  },
+  {
+    "value": "buy-rev-cou",
+    "en": "Number of buyer review requests (BT-635)",
+    "bg": "Брой искания за преглед на купувача (BT-635)"
+  },
+  {
+    "value": "buy-rev-typ",
+    "en": "Type of alleged irregularity (BT-636)",
+    "bg": "Вид на предполагаемата нередност (BT-636)"
+  },
+  {
+    "value": "con-rev-buy",
+    "en": "Estimated revenue coming from the buyer who granted the concession (BT-160)",
+    "bg": "Прогнозни приходи от купувача, който е предоставил концесията (BT-160)"
+  },
+  {
+    "value": "con-rev-use",
+    "en": "Estimated revenue coming from the users of the concession (BT-162)",
+    "bg": "Прогнозни приходи от ползвателите на концесията (BT-162)"
+  },
+  {
+    "value": "cou-ori",
+    "en": "Country of origin of the product or the service (BT-191)",
+    "bg": "Държава на произход на стоката или услугата (BT-191)"
+  },
+  {
+    "value": "cro-bor-law",
+    "en": "Applicable cross-border law (BT-09)",
+    "bg": "Приложимо трансгранично право (BT-09)"
+  },
+  {
+    "value": "dir-awa-jus",
+    "en": "Justification for direct award (BT-136)",
+    "bg": "Обосновка за пряко възлагане (BT-136)"
+  },
+  {
+    "value": "dir-awa-pre",
+    "en": "Identifier of the previous procedure that justifies direct award (BT-1252)",
+    "bg": "Идентификатор на предходната процедура, оправдаваща прякото възлагане (BT-1252)"
+  },
+  {
+    "value": "dir-awa-tex",
+    "en": "Direct award – Other justification (BT-135)",
+    "bg": "Пряко възлагане – Друга обосновка (BT-135)"
+  },
+  {
+    "value": "gro-max-ide",
+    "en": "Group Framework Value Lot Identifier (BT-556)",
+    "bg": "Групова рамка стойност лот идентификатор (BT-556)"
+  },
+  {
+    "value": "gro-max-val",
+    "en": "Estimated value of the framework agreements in the group of lots (BT-156)",
+    "bg": "Прогнозна стойност на рамковите споразумения в групата обособени позиции (BT-156)"
+  },
+  {
+    "value": "gro-ree-val",
+    "en": "Re-estimated value of the framework agreements within a group of lots (BT-1561)",
+    "bg": "Нова прогнозна стойност по рамковите споразумения по група обособени позиции (BT-1561)"
+  },
+  {
+    "value": "max-val",
+    "en": "Maximum value of the framework agreement (BT-709)",
+    "bg": "Максимална стойност на рамковото споразумение (BT-709)"
+  },
+  {
+    "value": "no-awa-rea",
+    "en": "The reason why a winner was not chosen (BT-144)",
+    "bg": "Причината, поради която не е избран победител (BT-144)"
+  },
+  {
+    "value": "not-app-val",
+    "en": "Approximate value of the framework agreements (BT-1118)",
+    "bg": "Приблизителна стойност на рамковите споразумения (BT-1118)"
+  },
+  {
+    "value": "not-max-val",
+    "en": "Estimated value of the framework agreements in this procedure (BT-118)",
+    "bg": "Прогнозна стойност на рамковите споразумения в тази процедура (BT-118)"
+  },
+  {
+    "value": "not-val",
+    "en": "Value of all contracts awarded in this notice (BT-161)",
+    "bg": "Стойност на всички договори, възложени с това съобщение (BT-161)"
+  },
+  {
+    "value": "pro-acc",
+    "en": "The procedure is accelerated (BT-106)",
+    "bg": "Процедурата се ускорява (BT-106)"
+  },
+  {
+    "value": "pro-acc-jus",
+    "en": "Justification for the accelerated procedure (BT-1351)",
+    "bg": "Обосновка на ускорената процедура (BT-1351)"
+  },
+  {
+    "value": "pro-fea",
+    "en": "Main features of the procedure (BT-88)",
+    "bg": "Главните характеристики на процедурата (BT-88)"
+  },
+  {
+    "value": "pro-typ",
+    "en": "Type of procedure (BT-105)",
+    "bg": "Вид процедура (BT-105)"
+  },
+  {
+    "value": "rec-sub-cou",
+    "en": "Number of tenders or requests to participate received (BT-759)",
+    "bg": "Брой на получените оферти или заявления за участие (BT-759)"
+  },
+  {
+    "value": "rec-sub-typ",
+    "en": "Type of received submissions (BT-760)",
+    "bg": "Вид на получените заявления (BT-760)"
+  },
+  {
+    "value": "ree-val",
+    "en": "Re-estimated value of the framework agreement (BT-660)",
+    "bg": "Нова прогнозна стойност за рамковото споразумение (BT-660)"
+  },
+  {
+    "value": "rev-req",
+    "en": "Number of complainants (BT-712)",
+    "bg": "Брой на жалбоподателите (BT-712)"
+  },
+  {
+    "value": "sub-con",
+    "en": "Subcontracting (BT-773)",
+    "bg": "Възлагане на подизпълнители (BT-773)"
+  },
+  {
+    "value": "sub-des",
+    "en": "Subcontracting – Description (BT-554)",
+    "bg": "Възлагане на подизпълнители – Описание (BT-554)"
+  },
+  {
+    "value": "sub-per",
+    "en": "Percentage of subcontracting (BT-555)",
+    "bg": "Процент на подизпълнителите (BT-555)"
+  },
+  {
+    "value": "sub-per-kno",
+    "en": "Estimated percentage of the contract that the contractor will subcontract to third parties, compared to the whole contract (BT-731)",
+    "bg": "Прогнозен процент от договора, който изпълнителят ще възложи на трети страни за подизпълнение, в сравнение с целия договор (BT-731)"
+  },
+  {
+    "value": "sub-val",
+    "en": "Value of subcontracting (BT-553)",
+    "bg": "Стойност на възлагането на подизпълнители (BT-553)"
+  },
+  {
+    "value": "sub-val-kno",
+    "en": "Estimated value of the part of the contract that the contractor will subcontract to third parties (BT-730)",
+    "bg": "Прогнозна стойност на частта от договора, която изпълнителят ще възложи на трети страни (BT-730)"
+  },
+  {
+    "value": "ten-ran",
+    "en": "Rank in the list of winners (BT-171)",
+    "bg": "Класиране в списъка на победителите (BT-171)"
+  },
+  {
+    "value": "ten-val-hig",
+    "en": "Value of the highest admissible tender (BT-711)",
+    "bg": "Стойност на най-високата допустима оферта (BT-711)"
+  },
+  {
+    "value": "ten-val-low",
+    "en": "Value of the lowest admissible tender (BT-710)",
+    "bg": "Стойност на най-ниската допустима оферта (BT-710)"
+  },
+  {
+    "value": "val-con-des",
+    "en": "Method used for calculating the estimated value of the concession (BT-163)",
+    "bg": "Метод, използван за изчисляване на прогнозната стойност на концесията (BT-163)"
+  },
+  {
+    "value": "win-cho",
+    "en": "Winner selection status (BT-142)",
+    "bg": "Статус на избор на победител (BT-142)"
+  },
+  {
+    "value": "win-ten-val",
+    "en": "Value of the result (BT-720)",
+    "bg": "Стойност на резултата (BT-720)"
+  },
+  {
+    "value": "win-ten-var",
+    "en": "The tender is a variant (BT-193)",
+    "bg": "Офертата е вариант (BT-193)"
+  }
+]

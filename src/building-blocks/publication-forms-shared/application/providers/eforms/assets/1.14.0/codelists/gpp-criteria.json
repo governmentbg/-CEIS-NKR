@@ -1,0 +1,22 @@
+[
+  {
+    "value": "eu",
+    "en": "EU Green Public Procurement criteria",
+    "bg": "Критерии на ЕС за екологосъобразни обществени поръчки"
+  },
+  {
+    "value": "national",
+    "en": "National Green Public Procurement criteria",
+    "bg": "Национални критерии за екологосъобразни обществени поръчки"
+  },
+  {
+    "value": "none",
+    "en": "No Green Public Procurement criteria",
+    "bg": "Няма критерии за екологосъобразни обществени поръчки"
+  },
+  {
+    "value": "other",
+    "en": "Other Green Public Procurement criteria",
+    "bg": "Други критерии за екологосъобразни обществени поръчки"
+  }
+]

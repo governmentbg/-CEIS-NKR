@@ -1,0 +1,24 @@
+model NewsArticle {
+  id                 String    @id @db.Uuid
+  title              String
+  isPublic           Boolean
+  isDraft            Boolean   @default(false)
+  htmlContent        String    @db.Text
+  contentText        String    @default("")
+  thumbnailImageUrl  String?
+  thumbnailImageId   String?   @db.Uuid
+  thumbnailImage     Document? @relation(fields: [thumbnailImageId], references: [id], onDelete: Restrict)
+  publishedAt        DateTime? @db.Timestamptz(3)
+  publishedByUserId  String?   @db.Uuid
+  lastEditedAt       DateTime  @db.Timestamptz(3)
+  lastEditedByUserId String    @db.Uuid
+  createdAt          DateTime  @default(now()) @db.Timestamptz(3)
+  createdByUserId    String    @db.Uuid
+  updatedAt          DateTime  @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId    String    @db.Uuid
+
+  @@index([thumbnailImageId])
+  @@index([isDraft, createdAt])
+  @@index([isPublic, publishedAt(sort: Desc), id(sort: Desc)])
+  @@map("news_article")
+}

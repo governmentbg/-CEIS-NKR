@@ -1,0 +1,12 @@
+[
+  {
+    "value": "fix-tot",
+    "en": "Fixed value (total)",
+    "bg": "Фиксирана стойност (общо)"
+  },
+  {
+    "value": "fix-unit",
+    "en": "Fixed value (per unit)",
+    "bg": "Фиксирана стойност (за единица)"
+  }
+]

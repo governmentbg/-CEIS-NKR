@@ -1,0 +1,38 @@
+model Document {
+  id              String   @id @db.Uuid
+  name            String
+  cloudName       String
+  bucket          String
+  contentType     String
+  extension       String
+  size            Int
+  sha256Hash      String
+  scopeId         String?  @db.Uuid
+  createdAt       DateTime      @default(now()) @db.Timestamptz(3)
+  createdByUserId String        @db.Uuid
+  updatedAt       DateTime      @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String        @db.Uuid
+  userImages        User[]         @ignore
+  fileEntries       FileEntry[]    @ignore
+  openingDecisionDocuments OpeningDecisionDocument[] @ignore
+  openingDecisionDocumentPublications OpeningDecisionDocument[] @relation("OpeningDecisionDocumentPublication") @ignore
+  terminationDecisionDocuments TerminationDecisionDocument[] @ignore
+  amendmentDecisionDocuments AmendmentDecisionDocument[] @ignore
+  amendmentDecisionDocumentPublications AmendmentDecisionDocument[] @relation("AmendmentDecisionDocumentPublication") @ignore
+  signedAmendmentDecision    AmendmentDecision?          @relation("SignedAmendmentDecisionDocument") @ignore
+  procedurePublicationCorrigendumNotice ProcedurePublication? @relation("ProcedurePublicationCorrigendumNoticeDocument") @ignore
+  procedureDocumentEntries ProcedureDocumentEntry[]  @ignore
+  concessionDocumentEntries ConcessionDocumentEntry[] @ignore
+  complaintDocument          ProcedureComplaint?         @relation("ComplaintDocument") @ignore
+  complaintAdditionalDocuments ProcedureComplaintAdditionalDocument[] @relation("ComplaintAdditionalDocument") @ignore
+  complaintDecisionDocument  ProcedureComplaintDecision? @relation("ComplaintDecisionDocument") @ignore
+  procedureBatchClosingDocument ProcedureBatch?          @relation("ProcedureBatchClosingDocument") @ignore
+  concessionaireSelectionDecisionDocuments ConcessionaireSelectionDecisionDocument[] @ignore
+  signedConcessionaireSelectionDecision    ConcessionaireSelectionDecision?          @relation("SignedConcessionaireSelectionDecisionDocument") @ignore
+  concessionTerminationInfoDocuments ConcessionTerminationInfoDocument[] @ignore
+  signedConcessionTerminationInfo    ConcessionTerminationInfo?          @relation("SignedConcessionTerminationInfoDocument") @ignore
+  newsArticleThumbnails NewsArticle[] @ignore
+  procedureBatchPreliminaryControlDocument ProcedureBatchPreliminaryControlDocument? @ignore
+
+  @@map("document")
+}

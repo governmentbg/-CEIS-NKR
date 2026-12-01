@@ -1,0 +1,27 @@
+[
+  {
+    "value": "large",
+    "en": "Large",
+    "bg": "Голямо предприятие"
+  },
+  {
+    "value": "medium",
+    "en": "Medium",
+    "bg": "Средно предприятие"
+  },
+  {
+    "value": "micro",
+    "en": "Micro",
+    "bg": "Микропредприятие"
+  },
+  {
+    "value": "small",
+    "en": "Small",
+    "bg": "Малко предприятие"
+  },
+  {
+    "value": "sme",
+    "en": "Micro, small, or medium",
+    "bg": "Микро-, малко или средно предприятие"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "value": "not-requ",
+    "en": "Not required",
+    "bg": "Не се изисква"
+  },
+  {
+    "value": "nyk",
+    "en": "Not yet known",
+    "bg": "Все още не е известно"
+  },
+  {
+    "value": "par-requ",
+    "en": "Request to participate requirement",
+    "bg": "Изисква се в заявлението за участие"
+  },
+  {
+    "value": "t-requ",
+    "en": "Tender requirement",
+    "bg": "Изисква се в офертата"
+  }
+]

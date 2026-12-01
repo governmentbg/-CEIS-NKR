@@ -1,0 +1,29 @@
+enum ConcedentContactDetailsType {
+  concedent
+  service
+}
+
+model ConcedentContactDetails {
+  id              String                       @id @db.Uuid
+  concedentId     String                       @db.Uuid
+  type            ConcedentContactDetailsType
+  districtId      String?
+  municipalityId  String?
+  settlementId    String?
+  nutsCode        String?
+  postCode        String?
+  address         String?
+  email           String?
+  websiteUrl      String?
+  phoneNumber     String?
+  faxNumber       String?
+  serviceName     String?
+  createdAt       DateTime                     @default(now()) @db.Timestamptz(3)
+  createdByUserId String                       @db.Uuid
+  updatedAt       DateTime                     @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String                       @db.Uuid
+  concedent       Concedent                    @relation(fields: [concedentId], references: [id], onDelete: Restrict)
+
+  @@unique([concedentId, type])
+  @@map("concedent_contact_details")
+}

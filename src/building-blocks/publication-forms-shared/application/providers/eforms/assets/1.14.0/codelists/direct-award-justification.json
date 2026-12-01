@@ -1,0 +1,222 @@
+[
+  {
+    "value": "additional",
+    "en": "Need for additional works or services by the original contractor",
+    "bg": "Потребност от допълнително строителство или услуги от първоначалния изпълнител"
+  },
+  {
+    "value": "artistic",
+    "en": "The contract can be provided only by a particular economic operator because of creation or acquisition of a unique work of art or artistic performance",
+    "bg": "Поръчката може да бъде изпълнена само от определен икономически оператор, защото се създава или придобива единствено по рода си произведение на изкуството или творческо изпълнение"
+  },
+  {
+    "value": "bargain",
+    "en": "Bargain purchase taking advantage of a particularly advantageous opportunity available for a very short time at a price considerably lower than market prices",
+    "bg": "Изгодна покупка, при която се оползотворява особено добра възможност, налична за много кратко време, при цена, значително по-ниска от пазарните цени"
+  },
+  {
+    "value": "below-thres",
+    "en": "Contracts with estimated value below the procurement thresholds",
+    "bg": "Договори с прогнозна стойност под праговете за обществените поръчки"
+  },
+  {
+    "value": "below-thres-sme",
+    "en": "Small contract with a small or medium-sized enterprise (article 5(4) 2nd paragraph of Regulation 1370/2007)",
+    "bg": "Малък договор с малко или средно предприятие (член 5, параграф 4, втора алинея от Регламент 1370/2007)"
+  },
+  {
+    "value": "char-imp",
+    "en": "Structural and geographical characteristics of market/network or improvement of quality of services or cost-efficiency – only for rail (article 5(4a) of Regulation 1370/2007)",
+    "bg": "Структурни и географски характеристики на пазара/мрежата или подобряване на качеството на услугите или ефективността на разходите — само за железопътен транспорт (член 5, параграф 4а от Регламент  1370/2007)"
+  },
+  {
+    "value": "closure",
+    "en": "Purchase on particularly advantageous terms from an economic operator which is definitely winding up its business activities",
+    "bg": "Покупка при особено изгодни условия от икономически оператор, който окончателно прекратява стопанската си дейност"
+  },
+  {
+    "value": "commodity",
+    "en": "Procurement of supplies quoted and purchased on a commodity market",
+    "bg": "Поръчка за доставки на стоки, които се търгуват на стокова борса и се купуват на тази борса"
+  },
+  {
+    "value": "contest",
+    "en": "Service contract to be awarded to the winner or one of winners under the rules of a design contest",
+    "bg": "Поръчка за услуга, която ще бъде възложена на победителя или на един от победителите съгласно правилата за провеждане на конкурс за проект"
+  },
+  {
+    "value": "crisis",
+    "en": "The periods for the restricted procedure and the negotiated procedure with prior publication of a contract notice are incompatible with the urgency resulting from a crisis",
+    "bg": "Сроковете за ограничената процедура и процедурата на договаряне с предварително обявление са несъвместими с неотложността на случая, дължаща се на криза"
+  },
+  {
+    "value": "defse-excl",
+    "en": "Defence-specific and security-specific exclusions",
+    "bg": "Особени изключвания за сектора на отбраната и особени изключвания за сектора на сигурността"
+  },
+  {
+    "value": "dir24-list",
+    "en": "Contracts listed in Directive 2014/24/EU Art. 7, but not falling within the scope of Directive 2014/25/EU",
+    "bg": "Поръчки по чл. 7 от Директива 2014/24/EС, които са извън обхвата на Директива 2014/25/EС"
+  },
+  {
+    "value": "dir81-annexii",
+    "en": "The contract falls within the services listed in Annex II of the Directive 2009/81/EC",
+    "bg": "Поръчката е част от услугите, посочени в приложение ІІ към Директива 2009/81/ЕО"
+  },
+  {
+    "value": "dir81-transport",
+    "en": "Contract related to the provision of air and maritime transport services for the armed forces of a Member State deployed or to be deployed abroad, under the strict conditions stated in the Directive",
+    "bg": "Поръчка за въздушни и морски транспортни услуги за въоръжените сили на държава членка, които са или ще бъдат разположени в друга държава, при строго спазване на условията, посочени в Директивата"
+  },
+  {
+    "value": "ecom-excl",
+    "en": "Specific exclusion in the field of electronic communications",
+    "bg": "Особено изключване в областта на електронните съобщения"
+  },
+  {
+    "value": "energy-supply",
+    "en": "Contracts awarded for the supply of energy or of fuels for the production of energy",
+    "bg": "Възложени поръчки за доставка на енергия или на горива за производството на енергия"
+  },
+  {
+    "value": "exc-circ-rail",
+    "en": "Exceptional circumstances – only for rail (article 5(3a) of Regulation 1370/2007)",
+    "bg": "Извънредни обстоятелства — само за железопътен транспорт (член 5, параграф 3а от Регламент 1370/2007)"
+  },
+  {
+    "value": "exclusive",
+    "en": "The contract can be provided only by a particular economic operator because of exclusive rights, including intellectual property rights",
+    "bg": "Поръчката може да бъде изпълнена само от определен икономически оператор заради изключителни права, в т.ч. права върху интелектуална собственост"
+  },
+  {
+    "value": "existing",
+    "en": "Partial replacement or extension of existing supplies or installations by the original supplier ordered under the strict conditions stated in the Directive",
+    "bg": "Частично заместване или удължаване на съществуващите доставки или съоръжения от първоначалния доставчик, поръчани при строго спазване на условията, посочени в Директивата"
+  },
+  {
+    "value": "in-house",
+    "en": "Public contract between organisations within the public sector ('in-house'), contracts awarded to affiliated undertakings, or contracts awarded to a joint venture or within a joint venture",
+    "bg": "Обществена поръчка между организации в рамките на публичния сектор („вътрешна поръчка“), поръчки, възложени на свързани предприятия, или поръчки, възложени на съвместно предприятие или в рамките на съвместно предприятие"
+  },
+  {
+    "value": "int-oper",
+    "en": "Internal operator (article 5(2) of Regulation 1370/2007)",
+    "bg": "Вътрешен оператор (член 5, параграф 2 от Регламент 1370/2007)"
+  },
+  {
+    "value": "int-rules",
+    "en": "Procedure according to international rules",
+    "bg": "Процедура по международните правила"
+  },
+  {
+    "value": "irregular",
+    "en": "Only irregular or unacceptable tenders were received in response to a previous notice. All and only those tenderers of the previous procedure which have satisfied the selection criteria, have not fulfilled the exclusion grounds and have satisfied formal requirements, were included in the negotiations",
+    "bg": "В отговор на предишно обявление са получени само нередовни или неприемливи оферти. В договарянето са включени само онези оференти, които при предишната процедура са отговаряли на критериите за подбор, не са изпълнявали основанията за изключване и са отговаряли на формалните изисквания"
+  },
+  {
+    "value": "liquidator",
+    "en": "Purchase on particularly advantageous terms from the liquidator in an insolvency procedure, an arrangement with creditors or a similar procedure under national laws and regulations",
+    "bg": "Покупка при особено изгодни условия от ликвидатора/синдика при производство по несъстоятелност, споразумение с кредиторите или друго сходно производство по силата на националните законови и подзаконови нормативни актове"
+  },
+  {
+    "value": "non-buyer-aw",
+    "en": "Contract awarded by parties that are not buyers",
+    "bg": "Поръчки, възложени от лица, които не са купувачи"
+  },
+  {
+    "value": "non-contr",
+    "en": "Certain cases of non-contractual nature",
+    "bg": "Някои случаи от недоговорно естество"
+  },
+  {
+    "value": "non-dir",
+    "en": "The procurement falls outside the scope of application of the directive",
+    "bg": "Обществената поръчка не попада в обхвата на приложение на директивата"
+  },
+  {
+    "value": "non-p-int",
+    "en": "Contracts for non-pecuniary interest",
+    "bg": "Поръчки с непаричен интерес"
+  },
+  {
+    "value": "not-wss",
+    "en": "Contracts whose purpose is not the execution of works, the supply of products and the provision of services",
+    "bg": "Поръчки, чието предназначение не е строителство, доставка на стоки и предоставяне на услуги"
+  },
+  {
+    "value": "other-activity",
+    "en": "Contracts awarded for purposes other than the pursuit of a covered activity or for the pursuit of such an activity in a third country",
+    "bg": "Поръчки, възложени за цели, различни от осъществяването на обхваната дейност, или за осъществяването на обхваната дейност в трета държава"
+  },
+  {
+    "value": "other-exclusive",
+    "en": "The contract can be provided only by a particular economic operator because of protection of other exclusive rights, including intellectual property rights, other than those defined in Directive 2014/23/EU Art. 5(10)",
+    "bg": "Поръчката може де бъде изпълнена само от определен икономически оператор заради закрилата на други изключителни права, в т.ч. права върху интелектуална собственост, различни от определените в член 5, точка 10 от Директива 2014/23/ЕС"
+  },
+  {
+    "value": "rd",
+    "en": "The contract concerns research and development services other than those referred to in Directive 2009/81/EC Art. 13",
+    "bg": "Поръчката се отнася до научноизследователски и развойни услуги, различни от посочените в член 13 от Директива 2009/81/ЕО"
+  },
+  {
+    "value": "repetition",
+    "en": "New works or services, constituting a repetition of existing works or services and ordered in accordance with the strict conditions stated in the Directive",
+    "bg": "Ново строителство или услуги, които представляват повторение на съществуващо строителство или услуги и които са поръчани при строго спазване на условията, посочени в Директивата"
+  },
+  {
+    "value": "resd",
+    "en": "Purpose of the contract is purely research, experiment, study or development under the conditions stated in the Directive",
+    "bg": "Предмет на поръчката са само научни изследвания, опити, проучвания или разработка съгласно условията, посочени в Директивата"
+  },
+  {
+    "value": "rl-third",
+    "en": "Contracts awarded for purposes of resale or lease to third parties",
+    "bg": "Поръчки, възложени с цел препродажба или отдаване на лизинг на трети лица"
+  },
+  {
+    "value": "sc-right",
+    "en": "Service contract awarded on the basis of an exclusive right",
+    "bg": "Поръчка за услуги, възложена на основание на изключително право"
+  },
+  {
+    "value": "serv-excl",
+    "en": "Specific exclusions for service contracts",
+    "bg": "Особени изключвания за поръчките за услуги"
+  },
+  {
+    "value": "sim-infra",
+    "en": "Simultaneous management of the entire or major part of the infrastructure – only for rail (article 5(4b) of Regulation 1370/2007)",
+    "bg": "Едновременно управление на цялата или на по-голямата част от инфраструктурата — само за железопътен транспорт (член 5, параграф 4б от Регламент (ЕО) № 1370/2007)"
+  },
+  {
+    "value": "spe-arrang",
+    "en": "Activities directly exposed to competition and contracts subject to special arrangements",
+    "bg": "Дейности, пряко изложени на конкуренция, или поръчки, за които се прилагат специални правила"
+  },
+  {
+    "value": "technical",
+    "en": "The contract can be provided only by a particular economic operator because of an absence of competition for technical reasons",
+    "bg": "Поръчката може да бъде изпълнена само от определен икономически оператор поради липсата на конкуренция, дължаща се на технически причини"
+  },
+  {
+    "value": "tra-ser",
+    "en": "Concessions for air transport services based on the granting of an operating licence within the meaning of Regulation (EC) No 1008/2008",
+    "bg": "Концесии за въздухоплавателни транспортни услуги въз основа на издаване на оперативен лиценз по смисъла на Регламент (ЕО) № 1008/2008"
+  },
+  {
+    "value": "unsuitable",
+    "en": "No suitable tenders, requests to participate, or applications were received in response to a previous notice",
+    "bg": "В отговор на предишно обявление не са получени подходящи оферти, заявления за участие или заявления"
+  },
+  {
+    "value": "urgency",
+    "en": "Extreme urgency brought about by events unforeseeable for the buyer",
+    "bg": "Крайна неотложност, която се дължи на непредвидими за купувача събития"
+  },
+  {
+    "value": "water-purch",
+    "en": "Contracts awarded for the purchase of water",
+    "bg": "Възложени поръчки за покупка на вода"
+  }
+]

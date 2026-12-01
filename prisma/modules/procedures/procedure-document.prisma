@@ -1,0 +1,73 @@
+enum ProcedureDocumentType {
+  CONCESSION_DOCUMENTATION
+  DOCUMENTATION_ANNEXES
+  AMENDED_DOCUMENTATION
+  AMENDED_DOCUMENTATION_ANNEXES
+  CONCESSION_JUSTIFICATION
+  CLARIFICATIONS_AND_INFO
+  SUBMITTED_COMPLAINTS
+  COMPLAINT_DECISIONS
+  PROCEDURE_REPORT
+  OTHER
+}
+
+enum ProcedureDocumentStatus {
+  ACTIVE
+  DELETED
+}
+
+model ProcedureDocument {
+  id              String                   @id @db.Uuid
+  procedureId     String                   @db.Uuid
+  procedure       Procedure                @relation(fields: [procedureId], references: [id], onDelete: Restrict)
+  type            ProcedureDocumentType
+  description     String
+  isPublic        Boolean                  @default(true)
+  status          ProcedureDocumentStatus  @default(ACTIVE)
+
+  // NULL on a real/original document. On an amendment copy, points back at the
+  // original document it was copied from, so apply-back can tell an updated
+  // original from a document newly added inside the amendment. @unique makes it a
+  // 1-to-1 back-reference: an original is copied onto at most one amendment (the
+  // one-amendment-per-procedure rule), so each original id appears at most once
+  // here while the many NULL originals coexist (Postgres allows multiple NULLs).
+  sourceProcedureDocumentId String?            @unique @db.Uuid
+  sourceProcedureDocument   ProcedureDocument? @relation("ProcedureDocumentAmendmentSource", fields: [sourceProcedureDocumentId], references: [id], onDelete: Restrict)
+  amendmentCopy             ProcedureDocument? @relation("ProcedureDocumentAmendmentSource")
+
+  createdAt       DateTime                 @default(now()) @db.Timestamptz(3)
+  createdByUserId String                   @db.Uuid
+  updatedAt       DateTime                 @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String                   @db.Uuid
+
+  entries         ProcedureDocumentEntry[]
+
+  @@index([procedureId])
+  @@map("procedure_document")
+}
+
+model ProcedureDocumentEntry {
+  id                  String            @id @db.Uuid
+  procedureDocumentId String            @db.Uuid
+  procedureDocument   ProcedureDocument @relation(fields: [procedureDocumentId], references: [id], onDelete: Restrict)
+  documentId          String            @db.Uuid
+  document            Document          @relation(fields: [documentId], references: [id], onDelete: Restrict)
+  activeUntil         DateTime?         @db.Timestamptz(3)
+  isPublic            Boolean           @default(true)
+
+  // NULL on a real/original entry. On an amendment copy, points back at the
+  // original entry it was copied from (the source document's active version).
+  // @unique makes it a 1-to-1 back-reference for the same reason as the document:
+  // a source entry is copied onto at most one amendment entry.
+  sourceProcedureDocumentEntryId String?                 @unique @db.Uuid
+  sourceProcedureDocumentEntry   ProcedureDocumentEntry? @relation("ProcedureDocumentEntryAmendmentSource", fields: [sourceProcedureDocumentEntryId], references: [id], onDelete: Restrict)
+  amendmentCopy                  ProcedureDocumentEntry? @relation("ProcedureDocumentEntryAmendmentSource")
+
+  createdAt           DateTime          @default(now()) @db.Timestamptz(3)
+  createdByUserId     String            @db.Uuid
+  updatedAt           DateTime          @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId     String            @db.Uuid
+
+  @@index([procedureDocumentId])
+  @@map("procedure_document_entry")
+}

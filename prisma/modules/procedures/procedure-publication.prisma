@@ -1,0 +1,70 @@
+enum ProcedurePublicationKind {
+    CONCESSION_NOTICE
+    CORRIGENDUM
+}
+
+model ProcedurePublication {
+    id                String                   @id @db.Uuid
+    procedureId       String                   @db.Uuid
+    procedure         Procedure                @relation(fields: [procedureId], references: [id], onDelete: Restrict)
+    publicationFormId String                   @unique @db.Uuid
+    formKey           String
+    kind              ProcedurePublicationKind @default(CONCESSION_NOTICE)
+    status            PublicationFormStatus    @default(draft)
+
+    // A corrigendum amends an earlier publication of the same procedure; the notice
+    // it corrects (null on the concession notice itself). Restrict blocks deleting a
+    // publication while a corrigendum still points at it.
+    correctsPublicationId String?                @db.Uuid
+    corrects              ProcedurePublication?  @relation("ProcedurePublicationCorrections", fields: [correctsPublicationId], references: [id], onDelete: Restrict)
+    correctedBy           ProcedurePublication[] @relation("ProcedurePublicationCorrections")
+
+    // The published notice identity, stamped when the publication reaches Published:
+    // BT-701 (the TED notice identifier) and the TED publication number. A later
+    // corrigendum reads them to reference the previous notice without re-parsing XML.
+    noticeIdentifier  String?
+    publicationNumber String?
+    publishedAt       DateTime? @db.Timestamptz(3)
+
+    // The Държавен вестник issue that carried the publication, reported by the
+    // officer because no service ever will. Set by the confirmation of the
+    // national opening notice and of its corrigendum, and null on every other
+    // form — which form waits for an issue is the provider's answer, so no CHECK
+    // can state it: the column is family-blind and the kind alone does not say
+    // whether a row is national (docs/adr/0022-procedure-amendment-gazette-
+    // publication.md). Distinct from the notice's own stateGazetteSubmissionDate
+    // answer, which is the date it was sent to the Gazette rather than the issue
+    // that printed it.
+    stateGazetteIssueNumber     String?
+    stateGazetteIssueDate       DateTime? @db.Date
+    // Set when the officer published the notice without its issue, which may
+    // then be recorded once, later (docs/adr/0030-publication-without-state-
+    // gazette-issue.md).
+    stateGazetteIssueDeferredAt DateTime? @db.Timestamptz(3)
+
+    // The "Обявление за поправка" of a below-threshold corrigendum: the legal
+    // correction document, rendered by this module beside the consolidated
+    // notice its form stores. Written once the corrigendum is published and
+    // never replaced (docs/adr/0036-bg-procedure-corrigendum-notice-document.md).
+    corrigendumNoticeDocumentId String?   @unique @db.Uuid
+    corrigendumNoticeDocument   Document? @relation("ProcedurePublicationCorrigendumNoticeDocument", fields: [corrigendumNoticeDocumentId], references: [id], onDelete: Restrict)
+
+    // The amendment decision that ordered this corrigendum, stamped by apply-back
+    // when both move onto the original. Its documentation-changes table is
+    // Раздел V of the correction document.
+    amendmentDecisionId String?            @unique @db.Uuid
+    amendmentDecision   AmendmentDecision? @relation(fields: [amendmentDecisionId], references: [id], onDelete: Restrict)
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    // At most one concession notice per procedure is enforced by a partial unique
+    // index (procedureId WHERE kind = CONCESSION_NOTICE) created in the migration —
+    // Prisma cannot express a WHERE-filtered unique in the schema. Corrigenda stay
+    // unbounded so a procedure's history holds the notice plus every corrigendum
+    // that amended it. See docs/adr/0002-procedure-amendments.md.
+    @@index([procedureId])
+    @@map("procedure_publication")
+}

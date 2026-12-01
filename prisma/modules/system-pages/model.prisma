@@ -1,0 +1,18 @@
+enum SystemPageType {
+    accessibility_policy
+    privacy_policy
+    feedback
+    about
+}
+
+model SystemPage {
+    id              String         @id @db.Uuid
+    type            SystemPageType @unique
+    htmlContent     String         @db.Text
+    createdAt       DateTime       @default(now()) @db.Timestamptz(3)
+    createdByUserId String         @db.Uuid
+    updatedAt       DateTime       @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String         @db.Uuid
+
+    @@map("system_page")
+}
