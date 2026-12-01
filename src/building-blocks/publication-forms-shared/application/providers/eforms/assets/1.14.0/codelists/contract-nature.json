@@ -1,0 +1,17 @@
+[
+  {
+    "value": "services",
+    "en": "Services",
+    "bg": "Услуги"
+  },
+  {
+    "value": "supplies",
+    "en": "Supplies",
+    "bg": "Доставки"
+  },
+  {
+    "value": "works",
+    "en": "Works",
+    "bg": "Строителство"
+  }
+]

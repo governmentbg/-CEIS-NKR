@@ -1,0 +1,17 @@
+[
+  {
+    "value": "inc",
+    "en": "Accessibility criteria for persons with disabilities are included",
+    "bg": "Включени са критерии за достъпността за лицата с увреждания"
+  },
+  {
+    "value": "n-inc",
+    "en": "Accessibility criteria for persons with disabilities are not included because the procurement is not intended for use by natural persons",
+    "bg": "Критерии за достъпността за лицата с увреждания не са включени, защото поръчката не е предназначена за използване от физически лица"
+  },
+  {
+    "value": "n-inc-just",
+    "en": "Accessibility criteria for persons with disabilities are not included with the following justification",
+    "bg": "Критерии за достъпността за лицата с увреждания не са включени, а обосновката е следната"
+  }
+]

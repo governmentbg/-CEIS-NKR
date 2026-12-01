@@ -1,0 +1,42 @@
+[
+  {
+    "value": "cancel",
+    "en": "Notice cancelled",
+    "bg": "Анулирано обявление"
+  },
+  {
+    "value": "cancel-intent",
+    "en": "Cancellation intention",
+    "bg": "Намерение за отмяна"
+  },
+  {
+    "value": "cor-buy",
+    "en": "Buyer correction",
+    "bg": "Поправка на грешки, допуснати от купувача"
+  },
+  {
+    "value": "cor-esen",
+    "en": "eSender correction",
+    "bg": "Поправка на грешки, допуснати от платформата eSender"
+  },
+  {
+    "value": "cor-pub",
+    "en": "Publisher correction",
+    "bg": "Поправка на грешки, допуснати от издателя"
+  },
+  {
+    "value": "info-release",
+    "en": "Information now available",
+    "bg": "Информацията вече е налична"
+  },
+  {
+    "value": "susp-review",
+    "en": "Procedure suspended due to a complaint, appeal or any other action for review",
+    "bg": "Процедурата е спряна поради жалба, обжалване или друго действие за преразглеждане"
+  },
+  {
+    "value": "update-add",
+    "en": "Information updated",
+    "bg": "Актуализирана информация"
+  }
+]

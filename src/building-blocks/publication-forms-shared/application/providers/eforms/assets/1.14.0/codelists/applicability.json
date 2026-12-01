@@ -1,0 +1,17 @@
+[
+  {
+    "value": "no",
+    "en": "No",
+    "bg": "Не"
+  },
+  {
+    "value": "not-known",
+    "en": "Not yet known",
+    "bg": "Все още не е известно"
+  },
+  {
+    "value": "yes",
+    "en": "Yes",
+    "bg": "Да"
+  }
+]

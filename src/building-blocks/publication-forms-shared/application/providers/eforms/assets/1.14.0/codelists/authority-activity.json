@@ -1,0 +1,52 @@
+[
+  {
+    "value": "defence",
+    "en": "Defence",
+    "bg": "Отбрана"
+  },
+  {
+    "value": "econ-aff",
+    "en": "Economic affairs",
+    "bg": "Икономически дейности"
+  },
+  {
+    "value": "education",
+    "en": "Education",
+    "bg": "Образование"
+  },
+  {
+    "value": "env-pro",
+    "en": "Environmental protection",
+    "bg": "Опазване на околната среда"
+  },
+  {
+    "value": "gen-pub",
+    "en": "General public services",
+    "bg": "Услуги по общофункционално управление на държавата"
+  },
+  {
+    "value": "hc-am",
+    "en": "Housing and community amenities",
+    "bg": "Жилищно строителство и колективна инфраструктура"
+  },
+  {
+    "value": "health",
+    "en": "Health",
+    "bg": "Здравеопазване"
+  },
+  {
+    "value": "pub-os",
+    "en": "Public order and safety",
+    "bg": "Обществен ред и сигурност"
+  },
+  {
+    "value": "rcr",
+    "en": "Recreation, culture and religion",
+    "bg": "Отдих, култура и вероизповедания"
+  },
+  {
+    "value": "soc-pro",
+    "en": "Social protection",
+    "bg": "Социална закрила"
+  }
+]
