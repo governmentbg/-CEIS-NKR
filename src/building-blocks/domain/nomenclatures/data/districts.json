@@ -1,0 +1,142 @@
+[
+    {
+        "id": "BGS",
+        "name": "Бургас",
+        "nameEn": "Burgas"
+    },
+    {
+        "id": "BLG",
+        "name": "Благоевград",
+        "nameEn": "Blagoevgrad"
+    },
+    {
+        "id": "DOB",
+        "name": "Добрич",
+        "nameEn": "Dobrich"
+    },
+    {
+        "id": "GAB",
+        "name": "Габрово",
+        "nameEn": "Gabrovo"
+    },
+    {
+        "id": "HKV",
+        "name": "Хасково",
+        "nameEn": "Haskovo"
+    },
+    {
+        "id": "JAM",
+        "name": "Ямбол",
+        "nameEn": "Yambol"
+    },
+    {
+        "id": "KNL",
+        "name": "Кюстендил",
+        "nameEn": "Kyustendil"
+    },
+    {
+        "id": "KRZ",
+        "name": "Кърджали",
+        "nameEn": "Kardzhali"
+    },
+    {
+        "id": "LOV",
+        "name": "Ловеч",
+        "nameEn": "Lovech"
+    },
+    {
+        "id": "MON",
+        "name": "Монтана",
+        "nameEn": "Montana"
+    },
+    {
+        "id": "PAZ",
+        "name": "Пазарджик",
+        "nameEn": "Pazardzhik"
+    },
+    {
+        "id": "PDV",
+        "name": "Пловдив",
+        "nameEn": "Plovdiv"
+    },
+    {
+        "id": "PER",
+        "name": "Перник",
+        "nameEn": "Pernik"
+    },
+    {
+        "id": "PVN",
+        "name": "Плевен",
+        "nameEn": "Pleven"
+    },
+    {
+        "id": "RAZ",
+        "name": "Разград",
+        "nameEn": "Razgrad"
+    },
+    {
+        "id": "RSE",
+        "name": "Русе",
+        "nameEn": "Ruse"
+    },
+    {
+        "id": "SFO",
+        "name": "София",
+        "nameEn": "Sofia"
+    },
+    {
+        "id": "SHU",
+        "name": "Шумен",
+        "nameEn": "Shumen"
+    },
+    {
+        "id": "SLS",
+        "name": "Силистра",
+        "nameEn": "Silistra"
+    },
+    {
+        "id": "SLV",
+        "name": "Сливен",
+        "nameEn": "Sliven"
+    },
+    {
+        "id": "SML",
+        "name": "Смолян",
+        "nameEn": "Smolyan"
+    },
+    {
+        "id": "SOF",
+        "name": "София (столица)",
+        "nameEn": "Sofia (stolitsa)"
+    },
+    {
+        "id": "SZR",
+        "name": "Стара Загора",
+        "nameEn": "Stara Zagora"
+    },
+    {
+        "id": "TGV",
+        "name": "Търговище",
+        "nameEn": "Targovishte"
+    },
+    {
+        "id": "VAR",
+        "name": "Варна",
+        "nameEn": "Varna"
+    },
+    {
+        "id": "VID",
+        "name": "Видин",
+        "nameEn": "Vidin"
+    },
+    {
+        "id": "VRC",
+        "name": "Враца",
+        "nameEn": "Vratsa"
+    },
+    {
+        "id": "VTR",
+        "name": "Велико Търново",
+        "nameEn": "Veliko Tarnovo"
+    }
+]
