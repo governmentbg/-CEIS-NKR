@@ -1,0 +1,792 @@
+[
+  {
+    "value": "AFG",
+    "en": "Afghanistan",
+    "bg": "Афганистан"
+  },
+  {
+    "value": "ALA",
+    "en": "Åland Islands",
+    "bg": "Oстрови Оланд"
+  },
+  {
+    "value": "ALB",
+    "en": "Albania",
+    "bg": "Албания"
+  },
+  {
+    "value": "AND",
+    "en": "Andorra",
+    "bg": "Андора"
+  },
+  {
+    "value": "ARG",
+    "en": "Argentina",
+    "bg": "Аржентина"
+  },
+  {
+    "value": "ARM",
+    "en": "Armenia",
+    "bg": "Армения"
+  },
+  {
+    "value": "AUS",
+    "en": "Australia",
+    "bg": "Австралия"
+  },
+  {
+    "value": "AUT",
+    "en": "Austria",
+    "bg": "Aвcтpия"
+  },
+  {
+    "value": "AZE",
+    "en": "Azerbaijan",
+    "bg": "Азербайджан"
+  },
+  {
+    "value": "BEL",
+    "en": "Belgium",
+    "bg": "Бeлгия"
+  },
+  {
+    "value": "BGD",
+    "en": "Bangladesh",
+    "bg": "Бангладеш"
+  },
+  {
+    "value": "BGR",
+    "en": "Bulgaria",
+    "bg": "България"
+  },
+  {
+    "value": "BHR",
+    "en": "Bahrain",
+    "bg": "Бахрейн"
+  },
+  {
+    "value": "BIH",
+    "en": "Bosnia and Herzegovina",
+    "bg": "Босна и Херцеговина"
+  },
+  {
+    "value": "BLM",
+    "en": "Saint Barthélemy",
+    "bg": "Сен Бартелеми"
+  },
+  {
+    "value": "BLR",
+    "en": "Belarus",
+    "bg": "Беларус"
+  },
+  {
+    "value": "BMU",
+    "en": "Bermuda",
+    "bg": "Бермудски острови"
+  },
+  {
+    "value": "BRA",
+    "en": "Brazil",
+    "bg": "Бразилия"
+  },
+  {
+    "value": "BRB",
+    "en": "Barbados",
+    "bg": "Барбадос"
+  },
+  {
+    "value": "BRN",
+    "en": "Brunei",
+    "bg": "Бруней"
+  },
+  {
+    "value": "BTN",
+    "en": "Bhutan",
+    "bg": "Бутан"
+  },
+  {
+    "value": "CAN",
+    "en": "Canada",
+    "bg": "Канада"
+  },
+  {
+    "value": "CHE",
+    "en": "Switzerland",
+    "bg": "Швейцария"
+  },
+  {
+    "value": "CHL",
+    "en": "Chile",
+    "bg": "Чили"
+  },
+  {
+    "value": "CHN",
+    "en": "China",
+    "bg": "Китай"
+  },
+  {
+    "value": "COL",
+    "en": "Colombia",
+    "bg": "Колумбия"
+  },
+  {
+    "value": "CPT",
+    "en": "Clipperton",
+    "bg": "Клипертон"
+  },
+  {
+    "value": "CPV",
+    "en": "Cabo Verde",
+    "bg": "Кабо Верде"
+  },
+  {
+    "value": "CRI",
+    "en": "Costa Rica",
+    "bg": "Коста Рика"
+  },
+  {
+    "value": "CUB",
+    "en": "Cuba",
+    "bg": "Куба"
+  },
+  {
+    "value": "CYM",
+    "en": "Cayman Islands",
+    "bg": "Кайманови острови"
+  },
+  {
+    "value": "CYP",
+    "en": "Cyprus",
+    "bg": "Кипъp"
+  },
+  {
+    "value": "CZE",
+    "en": "Czechia",
+    "bg": "Чехия"
+  },
+  {
+    "value": "DEU",
+    "en": "Germany",
+    "bg": "Гepмaния"
+  },
+  {
+    "value": "DJI",
+    "en": "Djibouti",
+    "bg": "Джибути"
+  },
+  {
+    "value": "DNK",
+    "en": "Denmark",
+    "bg": "Дaния"
+  },
+  {
+    "value": "DOM",
+    "en": "Dominican Republic",
+    "bg": "Доминиканска република"
+  },
+  {
+    "value": "DZA",
+    "en": "Algeria",
+    "bg": "Алжир"
+  },
+  {
+    "value": "ECU",
+    "en": "Ecuador",
+    "bg": "Еквадор"
+  },
+  {
+    "value": "EGY",
+    "en": "Egypt",
+    "bg": "Египет"
+  },
+  {
+    "value": "ESP",
+    "en": "Spain",
+    "bg": "Иcпaния"
+  },
+  {
+    "value": "EST",
+    "en": "Estonia",
+    "bg": "Ecтoния"
+  },
+  {
+    "value": "ETH",
+    "en": "Ethiopia",
+    "bg": "Етиопия"
+  },
+  {
+    "value": "FIN",
+    "en": "Finland",
+    "bg": "Финлaндия"
+  },
+  {
+    "value": "FRA",
+    "en": "France",
+    "bg": "Фpaнция"
+  },
+  {
+    "value": "FRO",
+    "en": "Faroes",
+    "bg": "Фарьорски острови"
+  },
+  {
+    "value": "FSM",
+    "en": "Micronesia",
+    "bg": "Микронезия"
+  },
+  {
+    "value": "GBR",
+    "en": "United Kingdom",
+    "bg": "Обединено кралство"
+  },
+  {
+    "value": "GEO",
+    "en": "Georgia",
+    "bg": "Грузия"
+  },
+  {
+    "value": "GGY",
+    "en": "Guernsey",
+    "bg": "Гърнси"
+  },
+  {
+    "value": "GIN",
+    "en": "Guinea",
+    "bg": "Гвинея"
+  },
+  {
+    "value": "GNB",
+    "en": "Guinea-Bissau",
+    "bg": "Гвинея Бисау"
+  },
+  {
+    "value": "GRC",
+    "en": "Greece",
+    "bg": "Гъpция"
+  },
+  {
+    "value": "GRL",
+    "en": "Greenland",
+    "bg": "Гренландия"
+  },
+  {
+    "value": "GTM",
+    "en": "Guatemala",
+    "bg": "Гватемала"
+  },
+  {
+    "value": "GUM",
+    "en": "Guam",
+    "bg": "Гуам"
+  },
+  {
+    "value": "HND",
+    "en": "Honduras",
+    "bg": "Хондурас"
+  },
+  {
+    "value": "HRV",
+    "en": "Croatia",
+    "bg": "Хърватия"
+  },
+  {
+    "value": "HTI",
+    "en": "Haiti",
+    "bg": "Хаити"
+  },
+  {
+    "value": "HUN",
+    "en": "Hungary",
+    "bg": "Унгapия"
+  },
+  {
+    "value": "IDN",
+    "en": "Indonesia",
+    "bg": "Индонезия"
+  },
+  {
+    "value": "IMN",
+    "en": "Isle of Man",
+    "bg": "Остров Ман"
+  },
+  {
+    "value": "IND",
+    "en": "India",
+    "bg": "Индия"
+  },
+  {
+    "value": "IRL",
+    "en": "Ireland",
+    "bg": "Иpлaндия"
+  },
+  {
+    "value": "IRN",
+    "en": "Iran",
+    "bg": "Иран"
+  },
+  {
+    "value": "IRQ",
+    "en": "Iraq",
+    "bg": "Ирак"
+  },
+  {
+    "value": "ISL",
+    "en": "Iceland",
+    "bg": "Исландия"
+  },
+  {
+    "value": "ISR",
+    "en": "Israel",
+    "bg": "Израел"
+  },
+  {
+    "value": "ITA",
+    "en": "Italy",
+    "bg": "Итaлия"
+  },
+  {
+    "value": "JEY",
+    "en": "Jersey",
+    "bg": "Джърси"
+  },
+  {
+    "value": "JOR",
+    "en": "Jordan",
+    "bg": "Йордания"
+  },
+  {
+    "value": "JPN",
+    "en": "Japan",
+    "bg": "Япония"
+  },
+  {
+    "value": "KAZ",
+    "en": "Kazakhstan",
+    "bg": "Казахстан"
+  },
+  {
+    "value": "KEN",
+    "en": "Kenya",
+    "bg": "Кения"
+  },
+  {
+    "value": "KGZ",
+    "en": "Kyrgyzstan",
+    "bg": "Киргизстан"
+  },
+  {
+    "value": "KHM",
+    "en": "Cambodia",
+    "bg": "Камбоджа"
+  },
+  {
+    "value": "KIR",
+    "en": "Kiribati",
+    "bg": "Кирибати"
+  },
+  {
+    "value": "KOR",
+    "en": "South Korea",
+    "bg": "Южна Корея"
+  },
+  {
+    "value": "KWT",
+    "en": "Kuwait",
+    "bg": "Кувейт"
+  },
+  {
+    "value": "LAO",
+    "en": "Laos",
+    "bg": "Лаос"
+  },
+  {
+    "value": "LBN",
+    "en": "Lebanon",
+    "bg": "Ливан"
+  },
+  {
+    "value": "LIE",
+    "en": "Liechtenstein",
+    "bg": "Лихтенщайн"
+  },
+  {
+    "value": "LKA",
+    "en": "Sri Lanka",
+    "bg": "Шри Ланка"
+  },
+  {
+    "value": "LSO",
+    "en": "Lesotho",
+    "bg": "Лесото"
+  },
+  {
+    "value": "LTU",
+    "en": "Lithuania",
+    "bg": "Литвa"
+  },
+  {
+    "value": "LUX",
+    "en": "Luxembourg",
+    "bg": "Люксембург"
+  },
+  {
+    "value": "LVA",
+    "en": "Latvia",
+    "bg": "Лaтвия"
+  },
+  {
+    "value": "MAF",
+    "en": "Saint Martin",
+    "bg": "Сен Мартен"
+  },
+  {
+    "value": "MAR",
+    "en": "Morocco",
+    "bg": "Мароко"
+  },
+  {
+    "value": "MCO",
+    "en": "Monaco",
+    "bg": "Монако"
+  },
+  {
+    "value": "MDA",
+    "en": "Moldova",
+    "bg": "Молдова"
+  },
+  {
+    "value": "MDG",
+    "en": "Madagascar",
+    "bg": "Мадагаскар"
+  },
+  {
+    "value": "MDV",
+    "en": "Maldives",
+    "bg": "Малдивски острови"
+  },
+  {
+    "value": "MEX",
+    "en": "Mexico",
+    "bg": "Мексико"
+  },
+  {
+    "value": "MHL",
+    "en": "Marshall Islands",
+    "bg": "Маршалови острови"
+  },
+  {
+    "value": "MLT",
+    "en": "Malta",
+    "bg": "Малта"
+  },
+  {
+    "value": "MMR",
+    "en": "Myanmar/Burma",
+    "bg": "Мианмар/Бирма"
+  },
+  {
+    "value": "MNE",
+    "en": "Montenegro",
+    "bg": "Черна гора"
+  },
+  {
+    "value": "MNG",
+    "en": "Mongolia",
+    "bg": "Монголия"
+  },
+  {
+    "value": "MOZ",
+    "en": "Mozambique",
+    "bg": "Мозамбик"
+  },
+  {
+    "value": "MSR",
+    "en": "Montserrat",
+    "bg": "Монтсерат"
+  },
+  {
+    "value": "MUS",
+    "en": "Mauritius",
+    "bg": "Мавриций"
+  },
+  {
+    "value": "MWI",
+    "en": "Malawi",
+    "bg": "Малави"
+  },
+  {
+    "value": "MYS",
+    "en": "Malaysia",
+    "bg": "Малайзия"
+  },
+  {
+    "value": "NAM",
+    "en": "Namibia",
+    "bg": "Намибия"
+  },
+  {
+    "value": "NCL",
+    "en": "New Caledonia",
+    "bg": "Нова Каледония"
+  },
+  {
+    "value": "NER",
+    "en": "Niger",
+    "bg": "Нигер"
+  },
+  {
+    "value": "NGA",
+    "en": "Nigeria",
+    "bg": "Нигерия"
+  },
+  {
+    "value": "NIC",
+    "en": "Nicaragua",
+    "bg": "Никарагуа"
+  },
+  {
+    "value": "NLD",
+    "en": "Netherlands",
+    "bg": "Нидерландия"
+  },
+  {
+    "value": "NOR",
+    "en": "Norway",
+    "bg": "Норвегия"
+  },
+  {
+    "value": "NPL",
+    "en": "Nepal",
+    "bg": "Непал"
+  },
+  {
+    "value": "NRU",
+    "en": "Nauru",
+    "bg": "Науру"
+  },
+  {
+    "value": "NZL",
+    "en": "New Zealand",
+    "bg": "Нова Зеландия"
+  },
+  {
+    "value": "OMN",
+    "en": "Oman",
+    "bg": "Оман"
+  },
+  {
+    "value": "PAK",
+    "en": "Pakistan",
+    "bg": "Пакистан"
+  },
+  {
+    "value": "PER",
+    "en": "Peru",
+    "bg": "Перу"
+  },
+  {
+    "value": "PHL",
+    "en": "Philippines",
+    "bg": "Филипини"
+  },
+  {
+    "value": "PNG",
+    "en": "Papua New Guinea",
+    "bg": "Папуа-Нова Гвинея"
+  },
+  {
+    "value": "POL",
+    "en": "Poland",
+    "bg": "Полша"
+  },
+  {
+    "value": "PRI",
+    "en": "Puerto Rico",
+    "bg": "Пуерто Рико"
+  },
+  {
+    "value": "PRT",
+    "en": "Portugal",
+    "bg": "Пopтyгaлия"
+  },
+  {
+    "value": "PRY",
+    "en": "Paraguay",
+    "bg": "Парагвай"
+  },
+  {
+    "value": "PSE",
+    "en": "Palestine",
+    "bg": "Палестина"
+  },
+  {
+    "value": "PYF",
+    "en": "French Polynesia",
+    "bg": "Френска Полинезия"
+  },
+  {
+    "value": "ROU",
+    "en": "Romania",
+    "bg": "Pyмъния"
+  },
+  {
+    "value": "RUS",
+    "en": "Russia",
+    "bg": "Русия"
+  },
+  {
+    "value": "SAU",
+    "en": "Saudi Arabia",
+    "bg": "Саудитска Арабия"
+  },
+  {
+    "value": "SDN",
+    "en": "Sudan",
+    "bg": "Судан"
+  },
+  {
+    "value": "SEN",
+    "en": "Senegal",
+    "bg": "Сенегал"
+  },
+  {
+    "value": "SGP",
+    "en": "Singapore",
+    "bg": "Сингапур"
+  },
+  {
+    "value": "SJM",
+    "en": "Svalbard and Jan Mayen",
+    "bg": "Свалбард и Ян Майен"
+  },
+  {
+    "value": "SLV",
+    "en": "El Salvador",
+    "bg": "Ел Салвадор"
+  },
+  {
+    "value": "SMR",
+    "en": "San Marino",
+    "bg": "Сан Марино"
+  },
+  {
+    "value": "SPM",
+    "en": "Saint Pierre and Miquelon",
+    "bg": "Сен Пиер и Микелон"
+  },
+  {
+    "value": "SRB",
+    "en": "Serbia",
+    "bg": "Сърбия"
+  },
+  {
+    "value": "SVK",
+    "en": "Slovakia",
+    "bg": "Словакия"
+  },
+  {
+    "value": "SVN",
+    "en": "Slovenia",
+    "bg": "Cлoвeния"
+  },
+  {
+    "value": "SWE",
+    "en": "Sweden",
+    "bg": "Швeция"
+  },
+  {
+    "value": "SWZ",
+    "en": "Eswatini",
+    "bg": "Есватини"
+  },
+  {
+    "value": "THA",
+    "en": "Thailand",
+    "bg": "Тайланд"
+  },
+  {
+    "value": "TJK",
+    "en": "Tajikistan",
+    "bg": "Таджикистан"
+  },
+  {
+    "value": "TKM",
+    "en": "Turkmenistan",
+    "bg": "Туркменистан"
+  },
+  {
+    "value": "TLS",
+    "en": "Timor-Leste",
+    "bg": "Източен Тимор"
+  },
+  {
+    "value": "TTO",
+    "en": "Trinidad and Tobago",
+    "bg": "Тринидад и Тобаго"
+  },
+  {
+    "value": "TUN",
+    "en": "Tunisia",
+    "bg": "Тунис"
+  },
+  {
+    "value": "TUR",
+    "en": "Türkiye",
+    "bg": "Typция"
+  },
+  {
+    "value": "UKR",
+    "en": "Ukraine",
+    "bg": "Украйна"
+  },
+  {
+    "value": "URY",
+    "en": "Uruguay",
+    "bg": "Уругвай"
+  },
+  {
+    "value": "USA",
+    "en": "United States",
+    "bg": "Съединени щати"
+  },
+  {
+    "value": "UZB",
+    "en": "Uzbekistan",
+    "bg": "Узбекистан"
+  },
+  {
+    "value": "VCT",
+    "en": "Saint Vincent and the Grenadines",
+    "bg": "Сейнт Винсънт и Гренадини"
+  },
+  {
+    "value": "VEN",
+    "en": "Venezuela",
+    "bg": "Венесуела"
+  },
+  {
+    "value": "VGB",
+    "en": "British Virgin Islands",
+    "bg": "Британски Вирджински острови"
+  },
+  {
+    "value": "VIR",
+    "en": "US Virgin Islands",
+    "bg": "Американски Вирджински острови"
+  },
+  {
+    "value": "VNM",
+    "en": "Viet Nam",
+    "bg": "Виетнам"
+  },
+  {
+    "value": "WLF",
+    "en": "Wallis and Futuna",
+    "bg": "Уолис и Футуна"
+  },
+  {
+    "value": "ZAF",
+    "en": "South Africa",
+    "bg": "Южна Африка"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "value": "accepted",
+    "en": "Accepted",
+    "bg": "Прието"
+  },
+  {
+    "value": "other",
+    "en": "Other",
+    "bg": "Друго"
+  },
+  {
+    "value": "rej-dl-passed",
+    "en": "Rejected, because the complainant does not have legal standing, as the deadline for submitting a review request has already passed",
+    "bg": "Отхвърлено, защото жалбоподателят няма право да иска преразглеждане (да обжалва), тъй като срокът за подаване на искане за преразглеждане е изтекъл"
+  },
+  {
+    "value": "rej-ncomp",
+    "en": "Rejected, because the review body does not have the competence to conduct the review",
+    "bg": "Отхвърлено, защото органът за преразглеждане (обжалване) не е компетентен да извърши преразглеждането"
+  },
+  {
+    "value": "rej-nirreg",
+    "en": "Rejected for no irregularities",
+    "bg": "Отхвърлено поради липса на нередности"
+  },
+  {
+    "value": "rej-npaid",
+    "en": "Rejected, because the fee was not paid",
+    "bg": "Отхвърлено, защото не е платена таксата"
+  },
+  {
+    "value": "rej-other",
+    "en": "Rejected, because the complainant does not have legal standing, for other reasons than the deadline for submitting a review request has already passed",
+    "bg": "Отхвърлено, защото жалбоподателят няма право да иска преразглеждане (да обжалва) поради друга причина, различна от изтичането на срока за подаване на искане за преразглеждане"
+  },
+  {
+    "value": "rej-resolv",
+    "en": "Rejected, because the problem has already been resolved",
+    "bg": "Отхвърлено, защото проблемът вече е разрешен"
+  },
+  {
+    "value": "rej-signed",
+    "en": "Rejected, because the contract has already been signed",
+    "bg": "Отхвърлено, защото договорът вече е подписан"
+  }
+]

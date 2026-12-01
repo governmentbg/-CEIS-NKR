@@ -1,0 +1,17 @@
+[
+  {
+    "value": "none",
+    "en": "Participation is not reserved.",
+    "bg": "Участието не е запазено."
+  },
+  {
+    "value": "res-pub-ser",
+    "en": "Participation is reserved to organisations pursuing a public service mission and fulfilling other relevant conditions in the legislation.",
+    "bg": "Участието е запазено за организации, изпълняващи задачи по предоставяне на обществени услуги и отговарящи на другите относими условия в законодателството."
+  },
+  {
+    "value": "res-ws",
+    "en": "Participation is reserved to sheltered workshops and economic operators aiming at the social and professional integration of disabled or disadvantaged persons.",
+    "bg": "Участието е запазено за защитени предприятия и икономически оператори, чиято цел е социално и професионално включване на лицата с увреждания и лицата в неравностойно положение."
+  }
+]

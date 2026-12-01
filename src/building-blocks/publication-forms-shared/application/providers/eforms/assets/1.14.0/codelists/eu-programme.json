@@ -1,0 +1,727 @@
+[
+  {
+    "value": "AFIS2020",
+    "en": "Anti Fraud Information System (AFIS) (2014/2020)",
+    "bg": "Информационна система за борба с измамите (AFIS) (2014/2020)"
+  },
+  {
+    "value": "AGR",
+    "en": "European Agricultural Guarantee Fund (after transfers between EAGF and EAFRD) (2014/2020)",
+    "bg": "Европейски фонд за гарантиране на земеделието (след трансфери между ЕФГЗ и ЕЗФРСР) (2014/2020)"
+  },
+  {
+    "value": "AMF",
+    "en": "Asylum and Migration Fund (AMF) (2014/2020)",
+    "bg": "Фонд „Убежище и миграция“ (ФУМ) (2014/2020)"
+  },
+  {
+    "value": "AMIF",
+    "en": "Asylum, Migration and Integration Fund (AMIF) (2021/2027)",
+    "bg": "Фонд „Убежище, миграция и интеграция“ (ФУМИ) (2021/2027)"
+  },
+  {
+    "value": "ANTIFRAUD",
+    "en": "EU Anti-Fraud Programme (2021/2027)",
+    "bg": "Програма на ЕС за борба с измамите (2021/2027)"
+  },
+  {
+    "value": "BMVI",
+    "en": "Integrated Border Management Fund (IBMF) – instrument for border management and visa (BMVi) (2021/2027)",
+    "bg": "Фонд за интегрирано управление на границите (ФИУГ) — Инструмент за управлението на границите и за визите (ИУГВ) (2021/2027)"
+  },
+  {
+    "value": "CCEI",
+    "en": "Integrated Border Management Fund (IBMF) – Instrument for financial support for customs control equipment (CCEi) (2021/2027)",
+    "bg": "Фонд за интегрирано управление на границите (ФИУГ) — Инструмент за финансово подпомагане за оборудване за митнически контрол (ИФПОМК) (2021/2027)"
+  },
+  {
+    "value": "CDF2020",
+    "en": "Rights, equality and citizenship programme (2014/2020)",
+    "bg": "Програма „Права, равенство и гражданство“ (2014/2020)"
+  },
+  {
+    "value": "CEF",
+    "en": "Connecting Europe Facility (CEF) (2014/2020)",
+    "bg": "Механизъм за свързване на Европа (МСЕ) (2014/2020)"
+  },
+  {
+    "value": "CEF_2021",
+    "en": "Connecting Europe Facility (CEF) (2021/2027)",
+    "bg": "Механизъм за свързване на Европа (МСЕ) (2021/2027)"
+  },
+  {
+    "value": "CERV",
+    "en": "Citizens, Equality, Rights and Values (2021/2027)",
+    "bg": "Граждани, равенство, права и ценности (2021/2027)"
+  },
+  {
+    "value": "CF",
+    "en": "Cohesion Fund (CF) (2014/2020)",
+    "bg": "Кохезионен фонд (КФ) (2014/2020)"
+  },
+  {
+    "value": "CF_2021",
+    "en": "Cohesion Fund (CF) (2021/2027)",
+    "bg": "Кохезионен фонд (КФ) (2021/2027)"
+  },
+  {
+    "value": "CF_DET",
+    "en": "Contribution from the Cohesion Fund to the CEF programme (2014/2020)",
+    "bg": "Средства от Кохезионния фонд за програмата МСЕ (2014/2020)"
+  },
+  {
+    "value": "CFSP_2021",
+    "en": "Common Foreign and Security Policy (CFSP) (2021/2027)",
+    "bg": "Обща външна политика и политика на сигурност (ОВППС) (2021/2027)"
+  },
+  {
+    "value": "CFSP2020",
+    "en": "Common foreign and security policy (CFSP) (2014/2020)",
+    "bg": "Обща външна политика и политика на сигурност (ОВППС) (2014/2020)"
+  },
+  {
+    "value": "CIFP_07_13",
+    "en": "Competitiveness and Innovation Framework Programme (2007/2013)",
+    "bg": "Рамковата програма за конкурентоспособност и иновации (2007/2013)"
+  },
+  {
+    "value": "CIT2020",
+    "en": "Europe for Citizens (2014/2020)",
+    "bg": "Европа за гражданите (2014/2020)"
+  },
+  {
+    "value": "COMPREG",
+    "en": "Competitiveness (more developed regions) (2014/2020)",
+    "bg": "Конкурентоспособност (по-развити региони) (2014/2020)"
+  },
+  {
+    "value": "CONS",
+    "en": "Consumer programme (2014/2020)",
+    "bg": "Програма „Потребители“ (2014/2020)"
+  },
+  {
+    "value": "COPERNICUS",
+    "en": "European Earth Observation Programme (Copernicus) (2014/2020)",
+    "bg": "Европейска програма за наблюдение на Земята („Коперник“) (2014/2020)"
+  },
+  {
+    "value": "COSME",
+    "en": "Programme for the competitiveness of enterprises and small and medium-sized enterprises (COSME) (2014/2020)",
+    "bg": "Програма за конкурентоспособност на предприятията и малките и средните предприятия (COSME) (2014/2020)"
+  },
+  {
+    "value": "CPM_H3",
+    "en": "Union Civil Protection Mechanism — Member States (2014/2020)",
+    "bg": "Механизъм за гражданска защита на Съюза — Държави членки (2014/2020)"
+  },
+  {
+    "value": "CPM_H4",
+    "en": "Union Civil Protection Mechanism — Outside EU (2014/2020)",
+    "bg": "Механизъм за гражданска защита на Съюза — Извън ЕС (2014/2020)"
+  },
+  {
+    "value": "CREA",
+    "en": "Creative Europe programme (2014/2020)",
+    "bg": "Програма „Творческа Европа“ (2014/2020)"
+  },
+  {
+    "value": "CREATIVEEU",
+    "en": "Creative Europe (2021/2027)",
+    "bg": "Творческа Европа (2021/2027)"
+  },
+  {
+    "value": "CUST2020",
+    "en": "Action programme for customs in the European Union (Customs 2020) (2014/2020)",
+    "bg": "Програма за действие за митниците в Европейския съюз („Митници 2020“) (2014/2020)"
+  },
+  {
+    "value": "CUSTOMS",
+    "en": "Cooperation in the field of customs (CUSTOMS) (2021/2027)",
+    "bg": "Сътрудничество в областта на митниците („Митници“) (2021/2027)"
+  },
+  {
+    "value": "DCI2020",
+    "en": "Development Cooperation Instrument (DCI) (2014/2020)",
+    "bg": "Инструмент за сътрудничество за развитие (ИСР) (2014/2020)"
+  },
+  {
+    "value": "DIGITALEU",
+    "en": "Digital Europe Programme (2021/2027)",
+    "bg": "Програма „Цифрова Европа“ (2021/2027)"
+  },
+  {
+    "value": "E4A",
+    "en": "The Union programme for education, training, youth and sport (Erasmus+) (2014/2020)",
+    "bg": "Програма на Съюза в областта на образованието, обучението, младежта и спорта („Еразъм+“) (2014/2020)"
+  },
+  {
+    "value": "EAFRD",
+    "en": "European Agricultural Fund for Rural Development (after transfers between EAGF and EAFRD) (2014/2020)",
+    "bg": "Европейски земеделски фонд за развитие на селските райони (след трансфери между ЕФГЗ и ЕЗФРСР) (2014/2020)"
+  },
+  {
+    "value": "EAFRD_2021",
+    "en": "European Agricultural Fund for Rural Development (EAFRD) (2021/2027)",
+    "bg": "Европейски земеделски фонд за развитие на селските райони (ЕЗФРСР) (2021/2027)"
+  },
+  {
+    "value": "EAFRD2020",
+    "en": "European Agricultural Fund for Rural Development (EAFRD) (2014/2020)",
+    "bg": "Европейски земеделски фонд за развитие на селските райони (ЕЗФРСР) (2014/2020)"
+  },
+  {
+    "value": "EAGF_2021",
+    "en": "European Agricultural Guarantee Fund (EAGF) (2021/2027)",
+    "bg": "Европейски фонд за гарантиране на земеделието (ЕФГЗ) (2021/2027)"
+  },
+  {
+    "value": "EAGF2020",
+    "en": "European Agricultural Guarantee Fund (EAGF) (2014/2020)",
+    "bg": "Европейски фонд за гарантиране на земеделието (ЕФГЗ) (2014/2020)"
+  },
+  {
+    "value": "EAR2020",
+    "en": "Emergency Aid Reserve (EAR) (2014/2020)",
+    "bg": "Резерв за спешна помощ (РСП) (2014/2020)"
+  },
+  {
+    "value": "EDF",
+    "en": "European Defence Fund (EDF) (2021/2027)",
+    "bg": "Европейски фонд за отбрана (ЕФО) (2021/2027)"
+  },
+  {
+    "value": "EDIDP",
+    "en": "European Defence Industrial Development Programme (2019/2020)",
+    "bg": "Европейска програма за промишлено развитие в областта на отбраната (2019/2020)"
+  },
+  {
+    "value": "EFSD",
+    "en": "European Fund for Sustainable Development (EFSD) (2017/2020)",
+    "bg": "Европейски фонд за устойчиво развитие (ЕФУР) (2017/2020)"
+  },
+  {
+    "value": "EFSI",
+    "en": "European Fund for Strategic Investments (EFSI) (2015/2020)",
+    "bg": "Европейски фонд за стратегически инвестиции (ЕФСИ) (2015/2020)"
+  },
+  {
+    "value": "EGF_2021",
+    "en": "European Globalisation Adjustment Fund (EGF) (2021/2027)",
+    "bg": "Европейски фонд за приспособяване към глобализацията (ЕФПГ) (2021/2027)"
+  },
+  {
+    "value": "EGF2020",
+    "en": "European Globalisation Adjustment Fund (EGF) (2014/2020)",
+    "bg": "Европейски фонд за приспособяване към глобализацията (ЕФПГ) (2014/2020)"
+  },
+  {
+    "value": "EIDHR2020",
+    "en": "European Instrument for Democracy and Human Rights (EIDHR) (2014/2020)",
+    "bg": "Европейски инструмент за демокрация и права на човека (ЕИДПЧ) (2014/2020)"
+  },
+  {
+    "value": "EINS",
+    "en": "European Instrument for Nuclear Safety (EINS) (2021/2027)",
+    "bg": "Европейски инструмент за сътрудничество в областта на ядрената безопасност (EINS) (2021/2027)"
+  },
+  {
+    "value": "EMFAF",
+    "en": "European Maritime, Fisheries and Aquaculture Fund (EMFAF) (2021/2027)",
+    "bg": "Европейски фонд за морско дело, рибарство и аквакултури (ЕФМДРА) (2021/2027)"
+  },
+  {
+    "value": "EMFF_2021",
+    "en": "European Maritime and Fisheries Fund (EMFF) (2021/2027)",
+    "bg": "Европейски фонд за морско дело и рибарство (ЕФМДР) (2021/2027)"
+  },
+  {
+    "value": "EMFF2020",
+    "en": "European Maritime and Fisheries Fund (EMFF) (2014/2020)",
+    "bg": "Европейски фонд за морско дело и рибарство (ЕФМДР) (2014/2020)"
+  },
+  {
+    "value": "ENI",
+    "en": "European Neighbourhood Instrument (ENI) (2014/2020)",
+    "bg": "Европейски инструмент за съседство (ЕИС) (2014/2020)"
+  },
+  {
+    "value": "EPF",
+    "en": "European Peace Facility (2021/2027)",
+    "bg": "Европейски механизъм за подкрепа на мира (2021/2027)"
+  },
+  {
+    "value": "ERASMUS_PLUS",
+    "en": "Erasmus+ (2021/2027)",
+    "bg": "„Еразъм+“ (2021/2027)"
+  },
+  {
+    "value": "ERDF",
+    "en": "European Regional Development Fund (ERDF) (2014/2020)",
+    "bg": "Европейски фонд за регионално развитие (ЕФРР) (2014/2020)"
+  },
+  {
+    "value": "ERDF_2021",
+    "en": "European Regional Development Fund (ERDF) (2021/2027)",
+    "bg": "Европейски фонд за регионално развитие (ЕФРР) (2021/2027)"
+  },
+  {
+    "value": "ESC",
+    "en": "European Solidarity Corps (ESC) (2018/2020)",
+    "bg": "Европейски корпус за солидарност (ESC) (2018/2020)"
+  },
+  {
+    "value": "ESC_2021",
+    "en": "European Solidarity Corps (ESC) (2021/2027)",
+    "bg": "Европейски корпус за солидарност (ESC) (2021/2027)"
+  },
+  {
+    "value": "ESF",
+    "en": "European Social Fund (ESF) (2014/2020)",
+    "bg": "Европейски социален фонд (ЕСФ) (2014/2020)"
+  },
+  {
+    "value": "ESF_PLUS",
+    "en": "European Social Fund Plus (ESF+) (2021/2027)",
+    "bg": "Европейския социален фонд плюс (ЕСФ+) (2021/2027)"
+  },
+  {
+    "value": "ESI_2021",
+    "en": "Instrument for emergency support within the Union (ESI) (2021/2027)",
+    "bg": "Инструмент за спешна подкрепа в рамките на Съюза (ИСП) (2021/2027)"
+  },
+  {
+    "value": "ESP2017",
+    "en": "European statistical programme (ESP) (2013/2017)",
+    "bg": "Европейска статистическа програма (ESP) (2013/2017)"
+  },
+  {
+    "value": "ESP2020",
+    "en": "European statistical programme (ESP) (2013/2020)",
+    "bg": "Европейска статистическа програма (ESP) (2013/2020)"
+  },
+  {
+    "value": "EU4HEALTH",
+    "en": "EU4Health Programme (2021/2027)",
+    "bg": "EU4Health Programme (2021/2027)"
+  },
+  {
+    "value": "EUAV",
+    "en": "EU Aid Volunteers initiative (EUAV) (2014/2020)",
+    "bg": "Инициатива „Доброволци на ЕС за хуманитарна помощ“ (EUAV) (2014/2020)"
+  },
+  {
+    "value": "EURATOM",
+    "en": "Euratom research and training programme (2014/2018)",
+    "bg": "Програма на Евратом за научни изследвания и обучение (2014/2018)"
+  },
+  {
+    "value": "EURATOM_07_13",
+    "en": "Euratom Research and Training Programme (2007/2013)",
+    "bg": "Програма на Евратом за научни изследвания и обучение (2007/2013)"
+  },
+  {
+    "value": "EURATOM_19_20",
+    "en": "Euratom Research and Training Programme (2019/2020)",
+    "bg": "Програма на Евратом за научни изследвания и обучение (2019/2020)"
+  },
+  {
+    "value": "EURATOM_21_27",
+    "en": "Euratom Research and Training Programme (2021/2027)",
+    "bg": "Програма на Евратом за научни изследвания и обучение (2021/2027)"
+  },
+  {
+    "value": "EURI",
+    "en": "European Union Recovery Instrument (EURI) (2021/2027)",
+    "bg": "Инструмент на Европейския съюз за възстановяване (EURI) (2021/2027)"
+  },
+  {
+    "value": "EURODAC2020",
+    "en": "Comparison of fingerprints for the effective application of the Dublin Convention (EURODAC) (2014/2020)",
+    "bg": "Сравняване на дактилоскопични отпечатъци с оглед на ефективното прилагане на Дъблинската конвенция (Евродак) (2014/2020)"
+  },
+  {
+    "value": "EUSF_2021",
+    "en": "European Union Solidarity Fund (EUSF) (2021/2027)",
+    "bg": "Фонд „Солидарност“ на Европейския съюз (ФСЕС) (2021/2027)"
+  },
+  {
+    "value": "EUSF_H3",
+    "en": "European Union Solidarity Fund (EUSF) — Member States (2014/2020)",
+    "bg": "Фонд „Солидарност“ на Европейския съюз (ФСЕС) — Държави членки (2014/2020)"
+  },
+  {
+    "value": "EUSF_H4",
+    "en": "European Union Solidarity Fund (EUSF) — Countries negotiating for accession (2014/2020)",
+    "bg": "Фонд „Солидарност“ на Европейския съюз (ФСЕС) — Държави, преговарящи за присъединяване (2014/2020)"
+  },
+  {
+    "value": "EUSF2020",
+    "en": "European Union Solidarity Fund (EUSF) (2014/2020)",
+    "bg": "Фонд „Солидарност“ на Европейския съюз (ФСЕС) (2014/2020)"
+  },
+  {
+    "value": "FEAD",
+    "en": "Fund for European Aid to the Most Deprived (FEAD) (2014/2020)",
+    "bg": "Фонд за европейско подпомагане на най-нуждаещите се лица (FEAD) (2014/2020)"
+  },
+  {
+    "value": "FF2020",
+    "en": "Food and feed (2014/2020)",
+    "bg": "Храни и фуражи (2014/2020)"
+  },
+  {
+    "value": "FINSER2020",
+    "en": "Specific activities in the field of financial reporting and auditing (2014/2020)",
+    "bg": "Специфични дейности в областта на финансовото отчитане и одита (2014/2020)"
+  },
+  {
+    "value": "FISC2020",
+    "en": "Action programme for taxation in the European Union (Fiscalis 2020) (2014/2020)",
+    "bg": "Програма за действие за данъчно облагане в Европейския съюз („Фискалис 2020“) (2014/2020)"
+  },
+  {
+    "value": "FISCALIS",
+    "en": "Cooperation in the field of taxation (FISCALIS) (2021/2027)",
+    "bg": "Сътрудничество в областта на данъчното облагане („Фискалис“) (2021/2027)"
+  },
+  {
+    "value": "FP6",
+    "en": "Sixth Framework Programme for Research and Innovation (2001/2006)",
+    "bg": "Шеста рамкова програма за научни изследвания и иновации (2001/2006)"
+  },
+  {
+    "value": "FP7",
+    "en": "Seventh Framework Programme for Research and Innovation (2007/2013)",
+    "bg": "Седма рамкова програма за научни изследвания и иновации (2007/2013)"
+  },
+  {
+    "value": "GAL2014",
+    "en": "Implementation and exploitation of European satellite navigation systems (EGNOS and Galileo) (2014/2020)",
+    "bg": "Изграждане и експлоатация на европейските системи за спътникова навигация (EGNOS и „Галилео“) (2014/2020)"
+  },
+  {
+    "value": "GRLD2020",
+    "en": "EU cooperation with Greenland (2014/2020)",
+    "bg": "Сътрудничество на ЕС с Гренландия (2014/2020)"
+  },
+  {
+    "value": "H2020",
+    "en": "The framework programme for research and innovation (Horizon 2020) (2014/2020)",
+    "bg": "Рамкова програма за научни изследвания и иновации („Хоризонт 2020“) (2014/2020)"
+  },
+  {
+    "value": "HEALTH",
+    "en": "Union's action in the field of health (Health programme) (2014/2020)",
+    "bg": "Действие на Съюза в областта на здравеопазването (програма за обществено здравеопазване) (2014/2020)"
+  },
+  {
+    "value": "HERC3",
+    "en": "Programme to promote activities in the field of the protection of the European Union's financial interests (Hercule III) (2014/2020)",
+    "bg": "Програма за насърчаване на дейности в областта на защитата на финансовите интереси на Европейския съюз („Херкулес III“) (2014/2020)"
+  },
+  {
+    "value": "HFR_09_11",
+    "en": "Supplementary high flux reactor (HFR) programmes (2009/2011)",
+    "bg": "Допълнителни програми за реактора с висока плътност на неутронния поток (HFR) (2009/2011)"
+  },
+  {
+    "value": "HFR_16_19",
+    "en": "Supplementary high flux reactor (HFR) programmes (2016/2019)",
+    "bg": "Допълнителни програми за реактора с висока плътност на неутронния поток (HFR) (2016/2019)"
+  },
+  {
+    "value": "HFR_20_23",
+    "en": "Supplementary high flux reactor (HFR) programmes (2020/2023)",
+    "bg": "Допълнителни програми за реактора с висока плътност на неутронния поток (HFR) (2020/2023)"
+  },
+  {
+    "value": "HFR2015",
+    "en": "Supplementary high flux reactor (HFR) programmes (2012/2015)",
+    "bg": "Допълнителни програми за реактора с висока плътност на неутронния поток (HFR) (2012/2015)"
+  },
+  {
+    "value": "HORIZONEU",
+    "en": "Horizon Europe – the Framework Programme for Research and Innovation (2021/2027)",
+    "bg": "„Хоризонт Европа“ — рамковата програма за научни изследвания и иновации (2021/2027)"
+  },
+  {
+    "value": "HUMA_2021",
+    "en": "Humanitarian Aid (HUMA) (2021/2027)",
+    "bg": "Хуманитарна помощ (HUMA) (2021/2027)"
+  },
+  {
+    "value": "HUMA2020",
+    "en": "Humanitarian aid (2014/2020)",
+    "bg": "Хуманитарна помощ (2014/2020)"
+  },
+  {
+    "value": "ICFS",
+    "en": "Enhancing consumers involvement in EU policy making in the field of financial services (2017/2020)",
+    "bg": "Засилване на участието на потребителите в изготвянето на политиката на Съюза в областта на финансовите услуги (2017/2020)"
+  },
+  {
+    "value": "IES",
+    "en": "Instrument for emergency support within the Union (2016/2020)",
+    "bg": "Инструмент за спешна подкрепа в рамките на Съюза (2016/2020)"
+  },
+  {
+    "value": "IF",
+    "en": "Innovation Fund (IF) (2021/2027)",
+    "bg": "Фонд за иновации (ФИ) (2021/2027)"
+  },
+  {
+    "value": "IFS2020",
+    "en": "Instrument contributing to Stability and Peace (IcSP) (2014/2020)",
+    "bg": "Инструмент, допринасящ за стабилността и мира (IcSP) (2014/2020)"
+  },
+  {
+    "value": "INSC2020",
+    "en": "Instrument for Nuclear Safety Cooperation (INSC) (2014/2020)",
+    "bg": "Инструмент за сътрудничество в областта на ядрената безопасност (INSC) (2014/2020)"
+  },
+  {
+    "value": "INVESTEU",
+    "en": "InvestEU Programme (2021/2027)",
+    "bg": "Програма InvestEU (2021/2027)"
+  },
+  {
+    "value": "IPA2",
+    "en": "Instrument for Pre-accession Assistance (IPA II) (2014/2020)",
+    "bg": "Инструмент за предприсъединителна помощ (ИПП II) (2014/2020)"
+  },
+  {
+    "value": "IPAIII",
+    "en": "Instrument for Pre-accession assistance (IPA III) (2021/2027)",
+    "bg": "Инструмент за предприсъединителна помощ (ИПП ІIІ) (2021/2027)"
+  },
+  {
+    "value": "ISA2015",
+    "en": "Interoperability Solutions for European Public Administrations (ISA) (2010/2015)",
+    "bg": "Решения за оперативна съвместимост за европейските публични администрации (ISA) (2010/2015)"
+  },
+  {
+    "value": "ISA2020",
+    "en": "Interoperability Solutions for European public administrations, businesses and citizens (ISA2) (2016/2020)",
+    "bg": "Решения за оперативна съвместимост за европейските публични администрации, предприятията и гражданите (ISA2) (2016/2020)"
+  },
+  {
+    "value": "ISF",
+    "en": "Internal Security Fund (ISF) (2014/2020)",
+    "bg": "Фонд „Вътрешна сигурност“ (ISF) (2014/2020)"
+  },
+  {
+    "value": "ISF_2021",
+    "en": "Internal Security Fund (ISF) (2021/2027)",
+    "bg": "Фонд „Вътрешна сигурност“ (ISF) (2021/2027)"
+  },
+  {
+    "value": "ITER",
+    "en": "International thermonuclear experimental reactor (ITER) (2014/2018)",
+    "bg": "Международен експериментален термоядрен реактор (ITER) (2014/2018)"
+  },
+  {
+    "value": "ITER_19_20",
+    "en": "International Thermonuclear Experimental Reactor (ITER) (2019/2020)",
+    "bg": "Международен експериментален термоядрен реактор (ITER) (2019/2020)"
+  },
+  {
+    "value": "ITER_2021",
+    "en": "International Thermonuclear Experimental Reactor (ITER) (2021/2027)",
+    "bg": "Международен експериментален термоядрен реактор (ITER) (2021/2027)"
+  },
+  {
+    "value": "JTF",
+    "en": "Just Transition Fund (2021/2027)",
+    "bg": "Фонд за справедлив преход (2021/2027)"
+  },
+  {
+    "value": "JUST",
+    "en": "Justice programme (2014/2020)",
+    "bg": "Програма „Правосъдие“ (2014/2020)"
+  },
+  {
+    "value": "JUSTICE",
+    "en": "Justice Programme (2021/2027)",
+    "bg": "Програма „Правосъдие“ (2021/2027)"
+  },
+  {
+    "value": "LIFE_2021",
+    "en": "Programme for the Environment and Climate Action (LIFE) (2021/2027)",
+    "bg": "Програма за околната среда и действията по климата (LIFE) (2021/2027)"
+  },
+  {
+    "value": "LIFE2020",
+    "en": "Programme for the Environment and Climate Action (LIFE) (2014/2020)",
+    "bg": "Програма за околната среда и действията по климата (LIFE) (2014/2020)"
+  },
+  {
+    "value": "LOAN2020",
+    "en": "Guarantee Fund for external actions (2014/2020)",
+    "bg": "Гаранционен фонд за външни дейности (2014/2020)"
+  },
+  {
+    "value": "MF_2021",
+    "en": "Modernisation Fund (2021/2030)",
+    "bg": "Модернизационен фонд (2021/2030)"
+  },
+  {
+    "value": "MFA",
+    "en": "Macro financial assistance (MFA) (2014/2020)",
+    "bg": "Макрофинансова помощ (МФП) (2014/2020)"
+  },
+  {
+    "value": "MM_2021",
+    "en": "Military mobility (2021/2027)",
+    "bg": "Военна мобилност (2021/2027)"
+  },
+  {
+    "value": "ND",
+    "en": "Nuclear decommissioning assistance programmes in Bulgaria, Lithuania and Slovakia (2014/2020)",
+    "bg": "Програми за подпомагане на извеждането от експлоатация на ядрени съоръжения в България, Литва и Словакия (2014/2020)"
+  },
+  {
+    "value": "ND_LITH",
+    "en": "Nuclear decommissioning assistance programmes (Lithuania) (2021/2027)",
+    "bg": "Извеждане от експлоатация на ядрени съоръжения (Литва) (2021/2027)"
+  },
+  {
+    "value": "ND_OTHER",
+    "en": "Nuclear Safety and decommissioning (incl. for Bulgaria and Slovakia) (2021/2027)",
+    "bg": "Ядрена безопасност и извеждане от експлоатация на ядрени съоръжения (включително за България и Словакия) (2021/2027)"
+  },
+  {
+    "value": "NDICI",
+    "en": "Neighbourhood, Development and International Cooperation Instrument (NDICI) (2021/2027)",
+    "bg": "Инструмент за съседство, сътрудничество за развитие и международно сътрудничество (ИССРМС) (2021/2027)"
+  },
+  {
+    "value": "OCT",
+    "en": "Overseas Countries and Territories (OCT) (including Greenland) (2021/2027)",
+    "bg": "Отвъдморски страни и територии (OCT) (включително Гренландия) (2021/2027)"
+  },
+  {
+    "value": "OUTREG",
+    "en": "Outermost and sparsely populated regions (2014/2020)",
+    "bg": "Най-отдалечени и слабо населени региони (2014/2020)"
+  },
+  {
+    "value": "PERI2020",
+    "en": "Exchange, assistance and training programme for the protection of the euro against counterfeiting (Pericles 2020) (2014/2020)",
+    "bg": "Програма за обмен, помощ и обучение за защитата на еврото срещу подправяне („Перикъл 2020“) (2014/2020)"
+  },
+  {
+    "value": "PERICLES",
+    "en": "Protection of the euro against counterfeiting (the ‘Pericles IV programme’) (2021/2027)",
+    "bg": "Защита на еврото от фалшифициране (програма „Перикъл IV“) (2021/2027)"
+  },
+  {
+    "value": "PI",
+    "en": "Partnership instrument for cooperation with third countries (PI) (2014/2020)",
+    "bg": "Инструмент за партньорство за сътрудничество с трети държави (PI) (2014/2020)"
+  },
+  {
+    "value": "PSCI",
+    "en": "European Union programme for employment and social innovation (EaSI) (2014/2020)",
+    "bg": "Програма на Европейския съюз за заетост и социални иновации (EaSI) (2014/2020)"
+  },
+  {
+    "value": "PSLF_JTM2021",
+    "en": "Public sector loan facility under the Just Transition Mechanism (JTM) (2021/2027)",
+    "bg": "Механизъм за отпускане на заеми в публичния сектор в рамките на механизма за справедлив преход (2021/2027)"
+  },
+  {
+    "value": "REACT_EU",
+    "en": "React-EU (2021/2023)",
+    "bg": "React-EU (2021/2023)"
+  },
+  {
+    "value": "REGCONV",
+    "en": "Regional convergence (less developed regions) (2014/2020)",
+    "bg": "Регионално сближаване (по-слабо развити региони) (2014/2020)"
+  },
+  {
+    "value": "RESCEU",
+    "en": "Union Civil Protection Mechanism (rescEU) (2021/2027)",
+    "bg": "Механизъм за гражданска защита на Съюза (rescEU) (2021/2027)"
+  },
+  {
+    "value": "RFMOs",
+    "en": "Compulsory contributions to regional fisheries management organisations (RFMOs) and to other international organisations (2014/2020)",
+    "bg": "Задължителни вноски в регионални организации за управление на рибарството и в други международни организации (2014/2020)"
+  },
+  {
+    "value": "RIGHTS_2021",
+    "en": "Rights and Values Programme (2021/2027)",
+    "bg": "Програма „Права и ценности“ (2021/2027)"
+  },
+  {
+    "value": "RRF",
+    "en": "European Recovery and Resilience Facility (incl. Technical Support Instrument) (2021/2027)",
+    "bg": "Програма за подкрепа на реформите (вкл. инструмента за осъществяване на реформи и механизма за конвергенция) (2021/2027)"
+  },
+  {
+    "value": "SEAR_2021",
+    "en": "Solidarity and Emergency Aid Reserve (SEAR) (2021/2027)",
+    "bg": "Резерв за солидарност и спешна помощ (SEAR) (2021/2027)"
+  },
+  {
+    "value": "SFAs",
+    "en": "Sustainable Fisheries Partnership Agreements (SFPAs) (2014/2020)",
+    "bg": "Споразумения за партньорство в областта на рибарството (СУР) (2014/2020)"
+  },
+  {
+    "value": "SINGLEMKT",
+    "en": "Single Market Programme, including COSME, ISA2, ESP, consumer involvement in fin. Services, financial reporting, Health, Food and Feed, consumer programme (2021/2027)",
+    "bg": "Програма за единния пазар, включително COSME, ISA2, ESP, участие на потребителите във финансовите услуги, финансово докладване, програми за здравеопазване, храни и фуражи, програма за потребителите (2021/2027)"
+  },
+  {
+    "value": "SIS2020",
+    "en": "Schengen Information System (SIS) (2014/2020)",
+    "bg": "Шенгенска информационна система (ШИС) (2014/2020)"
+  },
+  {
+    "value": "SPACE",
+    "en": "European Space Programme (2021/2027)",
+    "bg": "Европейска космическа програма (2021/2027)"
+  },
+  {
+    "value": "TA_IA",
+    "en": "Technical assistance and innovative actions (2014/2020)",
+    "bg": "Техническа помощ и иновационни дейности (2014/2020)"
+  },
+  {
+    "value": "TCC",
+    "en": "Instrument of financial support for encouraging the economic development of the Turkish Cypriot community (TCC) (2014/2020)",
+    "bg": "Инструмент за финансова подкрепа с цел насърчаване на икономическото развитие на общността на кипърските турци (2014/2020)"
+  },
+  {
+    "value": "TCC_2021",
+    "en": "Support to the Turkish Cypriot Community (2021/2027)",
+    "bg": "Подкрепа за общността на кипърските турци (2021/2027)"
+  },
+  {
+    "value": "TERRCOOP",
+    "en": "European territorial cooperation (2014/2020)",
+    "bg": "Европейско териториално сътрудничество (2014/2020)"
+  },
+  {
+    "value": "TRANSREG",
+    "en": "Transition regions (2014/2020)",
+    "bg": "Региони в преход (2014/2020)"
+  },
+  {
+    "value": "UKF_2024",
+    "en": "Ukraine Facility (2024/2027)",
+    "bg": "Механизъм за Украйна (2024/2027)"
+  },
+  {
+    "value": "VIS2020",
+    "en": "Visa Information System (VIS) (2014/2020)",
+    "bg": "Визова информационна система (ВИС) (2014/2020)"
+  },
+  {
+    "value": "YEI",
+    "en": "Youth employment initiative (specific top-up allocation) (2014/2020)",
+    "bg": "Инициатива за младежка заетост (специално отпуснати допълнителни средства) (2014/2020)"
+  }
+]

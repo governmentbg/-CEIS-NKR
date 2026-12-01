@@ -1,0 +1,17 @@
+[
+  {
+    "value": "late-all",
+    "en": "At the discretion of the buyer, all missing tenderer-related documents may be submitted later.",
+    "bg": "По преценка на купувача всички липсващи документи, отнасящи се до оферентите, могат да бъдат подадени по-късно."
+  },
+  {
+    "value": "late-none",
+    "en": "No documents can be submitted later.",
+    "bg": "Никакви документи не може да бъдат подадени по-късно."
+  },
+  {
+    "value": "late-some",
+    "en": "At the discretion of the buyer, some missing tenderer-related documents may be submitted later.",
+    "bg": "По преценка на купувача някои липсващи документи, отнасящи се до оферентите, могат да бъдат подадени по-късно."
+  }
+]

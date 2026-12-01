@@ -1,0 +1,782 @@
+[
+  {
+    "value": "AED",
+    "en": "UAE dirham",
+    "bg": "Дирхам на ОАЕ"
+  },
+  {
+    "value": "AFN",
+    "en": "Afghani",
+    "bg": "Афган"
+  },
+  {
+    "value": "ALL",
+    "en": "Lek",
+    "bg": "Лек"
+  },
+  {
+    "value": "AMD",
+    "en": "Dram",
+    "bg": "Драм"
+  },
+  {
+    "value": "ANG",
+    "en": "Netherlands Antillean guilder",
+    "bg": "Нидерландско-антилски гулден"
+  },
+  {
+    "value": "AOA",
+    "en": "Kwanza",
+    "bg": "Кванза"
+  },
+  {
+    "value": "ARS",
+    "en": "Argentine peso",
+    "bg": "Аржентинско песо"
+  },
+  {
+    "value": "AUD",
+    "en": "Australian dollar",
+    "bg": "Австралийски долар"
+  },
+  {
+    "value": "AWG",
+    "en": "Aruban guilder",
+    "bg": "Арубски флорин"
+  },
+  {
+    "value": "AZN",
+    "en": "Azerbaijan manat",
+    "bg": "Азербайджански манат"
+  },
+  {
+    "value": "BAM",
+    "en": "Convertible mark",
+    "bg": "Конвертируема марка"
+  },
+  {
+    "value": "BBD",
+    "en": "Barbados dollar",
+    "bg": "Барбадоски долар"
+  },
+  {
+    "value": "BDT",
+    "en": "Taka",
+    "bg": "Така"
+  },
+  {
+    "value": "BGN",
+    "en": "Lev",
+    "bg": "Лев"
+  },
+  {
+    "value": "BHD",
+    "en": "Bahraini dinar",
+    "bg": "Бахрейнски динар"
+  },
+  {
+    "value": "BIF",
+    "en": "Burundi franc",
+    "bg": "Бурундски франк"
+  },
+  {
+    "value": "BMD",
+    "en": "Bermuda dollar",
+    "bg": "Бермудски долар"
+  },
+  {
+    "value": "BND",
+    "en": "Brunei dollar",
+    "bg": "Брунейски долар"
+  },
+  {
+    "value": "BOB",
+    "en": "Boliviano",
+    "bg": "Боливиано"
+  },
+  {
+    "value": "BRL",
+    "en": "Real",
+    "bg": "Реал"
+  },
+  {
+    "value": "BSD",
+    "en": "Bahamian dollar",
+    "bg": "Бахамски долар"
+  },
+  {
+    "value": "BTN",
+    "en": "Ngultrum",
+    "bg": "Нгултрум"
+  },
+  {
+    "value": "BWP",
+    "en": "Pula",
+    "bg": "Пула"
+  },
+  {
+    "value": "BYN",
+    "en": "Belarusian rouble",
+    "bg": "Беларуска рубла"
+  },
+  {
+    "value": "BZD",
+    "en": "Belize dollar",
+    "bg": "Белизки долар"
+  },
+  {
+    "value": "CAD",
+    "en": "Canadian dollar",
+    "bg": "Канадски долар"
+  },
+  {
+    "value": "CDF",
+    "en": "Congolese franc",
+    "bg": "Конгоански франк"
+  },
+  {
+    "value": "CHF",
+    "en": "Swiss franc",
+    "bg": "Швейцарски франк"
+  },
+  {
+    "value": "CLP",
+    "en": "Chilean peso",
+    "bg": "Чилийско песо"
+  },
+  {
+    "value": "CNY",
+    "en": "Renminbi-yuan",
+    "bg": "Юан"
+  },
+  {
+    "value": "COP",
+    "en": "Colombian peso",
+    "bg": "Колумбийско песо"
+  },
+  {
+    "value": "CRC",
+    "en": "Costa Rican colon",
+    "bg": "Костарикански колон"
+  },
+  {
+    "value": "CUP",
+    "en": "Cuban peso",
+    "bg": "Кубинско песо"
+  },
+  {
+    "value": "CVE",
+    "en": "Cabo Verde escudo",
+    "bg": "Ескудо на Кабо Верде"
+  },
+  {
+    "value": "CZK",
+    "en": "Czech koruna",
+    "bg": "Чешка крона"
+  },
+  {
+    "value": "DJF",
+    "en": "Djibouti franc",
+    "bg": "Джибутски франк"
+  },
+  {
+    "value": "DKK",
+    "en": "Danish krone",
+    "bg": "Датска крона"
+  },
+  {
+    "value": "DOP",
+    "en": "Dominican peso",
+    "bg": "Доминиканско песо"
+  },
+  {
+    "value": "DZD",
+    "en": "Algerian dinar",
+    "bg": "Алжирски динар"
+  },
+  {
+    "value": "EGP",
+    "en": "Egyptian pound",
+    "bg": "Египетска лира"
+  },
+  {
+    "value": "ERN",
+    "en": "Nakfa",
+    "bg": "Накфа"
+  },
+  {
+    "value": "ETB",
+    "en": "Birr",
+    "bg": "Бир"
+  },
+  {
+    "value": "EUR",
+    "en": "Euro",
+    "bg": "Евро"
+  },
+  {
+    "value": "FJD",
+    "en": "Fiji dollar",
+    "bg": "Фиджийски долар"
+  },
+  {
+    "value": "FKP",
+    "en": "Falkland Islands pound",
+    "bg": "Лира на Фолкландските острови"
+  },
+  {
+    "value": "GBP",
+    "en": "Pound sterling",
+    "bg": "Британска лира"
+  },
+  {
+    "value": "GEL",
+    "en": "Lari",
+    "bg": "Лари"
+  },
+  {
+    "value": "GHS",
+    "en": "Ghana cedi",
+    "bg": "Ганайско седи"
+  },
+  {
+    "value": "GIP",
+    "en": "Gibraltar pound",
+    "bg": "Гибралтарска лира"
+  },
+  {
+    "value": "GMD",
+    "en": "Dalasi",
+    "bg": "Даласи"
+  },
+  {
+    "value": "GNF",
+    "en": "Guinean franc",
+    "bg": "Гвинейски франк"
+  },
+  {
+    "value": "GTQ",
+    "en": "Quetzal",
+    "bg": "Кетцал"
+  },
+  {
+    "value": "GYD",
+    "en": "Guyana dollar",
+    "bg": "Гвиански долар"
+  },
+  {
+    "value": "HKD",
+    "en": "Hong Kong dollar",
+    "bg": "Хонконгски долар"
+  },
+  {
+    "value": "HNL",
+    "en": "Lempira",
+    "bg": "Лемпира"
+  },
+  {
+    "value": "HTG",
+    "en": "Gourde",
+    "bg": "Гурд"
+  },
+  {
+    "value": "HUF",
+    "en": "Forint",
+    "bg": "Форинт"
+  },
+  {
+    "value": "IDR",
+    "en": "Rupiah",
+    "bg": "Рупия"
+  },
+  {
+    "value": "ILS",
+    "en": "Shekel",
+    "bg": "Шекел"
+  },
+  {
+    "value": "INR",
+    "en": "Indian rupee",
+    "bg": "Индийска рупия"
+  },
+  {
+    "value": "IQD",
+    "en": "Iraqi dinar",
+    "bg": "Иракски динар"
+  },
+  {
+    "value": "IRR",
+    "en": "Iranian rial",
+    "bg": "Ирански риал"
+  },
+  {
+    "value": "ISK",
+    "en": "Iceland króna",
+    "bg": "Исландска крона"
+  },
+  {
+    "value": "JMD",
+    "en": "Jamaica dollar",
+    "bg": "Ямайски долар"
+  },
+  {
+    "value": "JOD",
+    "en": "Jordanian dinar",
+    "bg": "Йордански динар"
+  },
+  {
+    "value": "JPY",
+    "en": "Yen",
+    "bg": "Йена"
+  },
+  {
+    "value": "KES",
+    "en": "Kenyan shilling",
+    "bg": "Кенийски шилинг"
+  },
+  {
+    "value": "KGS",
+    "en": "Som",
+    "bg": "Сом"
+  },
+  {
+    "value": "KHR",
+    "en": "Riel",
+    "bg": "Риел"
+  },
+  {
+    "value": "KMF",
+    "en": "Comorian franc",
+    "bg": "Коморски франк"
+  },
+  {
+    "value": "KPW",
+    "en": "North Korean won",
+    "bg": "Севернокорейски вон"
+  },
+  {
+    "value": "KRW",
+    "en": "South Korean won",
+    "bg": "Южнокорейски вон"
+  },
+  {
+    "value": "KWD",
+    "en": "Kuwaiti dinar",
+    "bg": "Кувейтски динар"
+  },
+  {
+    "value": "KYD",
+    "en": "Cayman Islands dollar",
+    "bg": "Долар на Каймановите острови"
+  },
+  {
+    "value": "KZT",
+    "en": "Tenge",
+    "bg": "Тенге"
+  },
+  {
+    "value": "LAK",
+    "en": "Kip",
+    "bg": "Кип"
+  },
+  {
+    "value": "LBP",
+    "en": "Lebanese pound",
+    "bg": "Ливанска лира"
+  },
+  {
+    "value": "LKR",
+    "en": "Sri Lankan rupee",
+    "bg": "Шриланкска рупия"
+  },
+  {
+    "value": "LRD",
+    "en": "Liberian dollar",
+    "bg": "Либерийски долар"
+  },
+  {
+    "value": "LSL",
+    "en": "Loti",
+    "bg": "Лоти"
+  },
+  {
+    "value": "LYD",
+    "en": "Libyan dinar",
+    "bg": "Либийски динар"
+  },
+  {
+    "value": "MAD",
+    "en": "Moroccan dirham",
+    "bg": "Марокански дирхам"
+  },
+  {
+    "value": "MDL",
+    "en": "Moldovan leu",
+    "bg": "Молдовска лея"
+  },
+  {
+    "value": "MGA",
+    "en": "Ariary",
+    "bg": "Ариари"
+  },
+  {
+    "value": "MKD",
+    "en": "Denar",
+    "bg": "Денар"
+  },
+  {
+    "value": "MMK",
+    "en": "Kyat",
+    "bg": "Киат"
+  },
+  {
+    "value": "MNT",
+    "en": "Tugrik",
+    "bg": "Тугрик"
+  },
+  {
+    "value": "MOP",
+    "en": "Pataca",
+    "bg": "Патака"
+  },
+  {
+    "value": "MRU",
+    "en": "Ouguiya",
+    "bg": "Угия"
+  },
+  {
+    "value": "MUR",
+    "en": "Mauritian rupee",
+    "bg": "Маврицийска рупия"
+  },
+  {
+    "value": "MVR",
+    "en": "Rufiyaa",
+    "bg": "Руфия"
+  },
+  {
+    "value": "MWK",
+    "en": "Malawian kwacha",
+    "bg": "Малавийска куача"
+  },
+  {
+    "value": "MXN",
+    "en": "Mexican peso",
+    "bg": "Мексиканско песо"
+  },
+  {
+    "value": "MYR",
+    "en": "Ringgit",
+    "bg": "Рингит"
+  },
+  {
+    "value": "MZN",
+    "en": "Metical",
+    "bg": "Метикал"
+  },
+  {
+    "value": "NAD",
+    "en": "Namibian dollar",
+    "bg": "Намибийски долар"
+  },
+  {
+    "value": "NGN",
+    "en": "Naira",
+    "bg": "Найра"
+  },
+  {
+    "value": "NIO",
+    "en": "Córdoba oro",
+    "bg": "Златна кордоба"
+  },
+  {
+    "value": "NOK",
+    "en": "Norwegian krone",
+    "bg": "Норвежка крона"
+  },
+  {
+    "value": "NPR",
+    "en": "Nepalese rupee",
+    "bg": "Непалска рупия"
+  },
+  {
+    "value": "NZD",
+    "en": "New Zealand dollar",
+    "bg": "Новозеландски долар"
+  },
+  {
+    "value": "OMR",
+    "en": "Omani rial",
+    "bg": "Омански риал"
+  },
+  {
+    "value": "PAB",
+    "en": "Balboa",
+    "bg": "Балбоа"
+  },
+  {
+    "value": "PEN",
+    "en": "Sol",
+    "bg": "Сол"
+  },
+  {
+    "value": "PGK",
+    "en": "Kina",
+    "bg": "Кина"
+  },
+  {
+    "value": "PHP",
+    "en": "Philippine peso",
+    "bg": "Филипинско песо"
+  },
+  {
+    "value": "PKR",
+    "en": "Pakistani rupee",
+    "bg": "Пакистанска рупия"
+  },
+  {
+    "value": "PLN",
+    "en": "Zloty",
+    "bg": "Злота"
+  },
+  {
+    "value": "PYG",
+    "en": "Guaraní",
+    "bg": "Гуарани"
+  },
+  {
+    "value": "QAR",
+    "en": "Qatari rial",
+    "bg": "Катарски риал"
+  },
+  {
+    "value": "RON",
+    "en": "Romanian leu",
+    "bg": "Румънска лея"
+  },
+  {
+    "value": "RSD",
+    "en": "Serbian dinar",
+    "bg": "Сръбски динар"
+  },
+  {
+    "value": "RUB",
+    "en": "Russian rouble",
+    "bg": "Руска рубла"
+  },
+  {
+    "value": "RWF",
+    "en": "Rwandese franc",
+    "bg": "Руандски франк"
+  },
+  {
+    "value": "SAR",
+    "en": "Saudi riyal",
+    "bg": "Саудитски риал"
+  },
+  {
+    "value": "SBD",
+    "en": "Solomon Islands dollar",
+    "bg": "Долар на Соломоновите острови"
+  },
+  {
+    "value": "SCR",
+    "en": "Seychelles rupee",
+    "bg": "Сейшелска рупия"
+  },
+  {
+    "value": "SDG",
+    "en": "Sudanese pound",
+    "bg": "Суданска лира"
+  },
+  {
+    "value": "SEK",
+    "en": "Swedish krona",
+    "bg": "Шведска крона"
+  },
+  {
+    "value": "SGD",
+    "en": "Singapore dollar",
+    "bg": "Сингапурски долар"
+  },
+  {
+    "value": "SHP",
+    "en": "Saint Helena pound",
+    "bg": "Лира на Света Елена"
+  },
+  {
+    "value": "SLE",
+    "en": "Leone",
+    "bg": "Леоне"
+  },
+  {
+    "value": "SOS",
+    "en": "Somali shilling",
+    "bg": "Сомалийски шилинг"
+  },
+  {
+    "value": "SRD",
+    "en": "Surinamese dollar",
+    "bg": "Суринамски долар"
+  },
+  {
+    "value": "SSP",
+    "en": "South Sudanese pound",
+    "bg": "Южносуданска лира"
+  },
+  {
+    "value": "STN",
+    "en": "Dobra",
+    "bg": "Добра"
+  },
+  {
+    "value": "SVC",
+    "en": "Salvadorian colón",
+    "bg": "Салвадорски колон"
+  },
+  {
+    "value": "SYP",
+    "en": "Syrian pound",
+    "bg": "Сирийска лира"
+  },
+  {
+    "value": "SZL",
+    "en": "Lilangeni",
+    "bg": "Лилангени"
+  },
+  {
+    "value": "THB",
+    "en": "Baht",
+    "bg": "Бат"
+  },
+  {
+    "value": "TJS",
+    "en": "Somoni",
+    "bg": "Сомони"
+  },
+  {
+    "value": "TMT",
+    "en": "Turkmen manat",
+    "bg": "Туркмески манат"
+  },
+  {
+    "value": "TND",
+    "en": "Tunisian dinar",
+    "bg": "Тунизийски динар"
+  },
+  {
+    "value": "TOP",
+    "en": "Pa’anga",
+    "bg": "Паянга"
+  },
+  {
+    "value": "TRY",
+    "en": "Turkish lira",
+    "bg": "Турска лира"
+  },
+  {
+    "value": "TTD",
+    "en": "Trinidad and Tobago dollar",
+    "bg": "Долар на Тринидад и Тобаго"
+  },
+  {
+    "value": "TWD",
+    "en": "New Taiwan dollar",
+    "bg": "Нов тайвански долар"
+  },
+  {
+    "value": "TZS",
+    "en": "Tanzanian shilling",
+    "bg": "Танзанийски шилинг"
+  },
+  {
+    "value": "UAH",
+    "en": "Hryvnia",
+    "bg": "Гривня"
+  },
+  {
+    "value": "UGX",
+    "en": "Uganda shilling",
+    "bg": "Угандски шилинг"
+  },
+  {
+    "value": "USD",
+    "en": "US dollar",
+    "bg": "Щатски долар"
+  },
+  {
+    "value": "USN",
+    "en": "US dollar",
+    "bg": "Щатски долар"
+  },
+  {
+    "value": "UYU",
+    "en": "Uruguayan peso",
+    "bg": "Уругвайско песо"
+  },
+  {
+    "value": "UZS",
+    "en": "Sum",
+    "bg": "Сум"
+  },
+  {
+    "value": "VES",
+    "en": "Bolívar soberano",
+    "bg": "Суверенен боливар"
+  },
+  {
+    "value": "VND",
+    "en": "Dong",
+    "bg": "Донг"
+  },
+  {
+    "value": "VUV",
+    "en": "Vatu",
+    "bg": "Вату"
+  },
+  {
+    "value": "WST",
+    "en": "Tala",
+    "bg": "Тала"
+  },
+  {
+    "value": "XAF",
+    "en": "CFA franc (BEAC)",
+    "bg": "CFA франк (BEAC)"
+  },
+  {
+    "value": "XCD",
+    "en": "East Caribbean dollar",
+    "bg": "Източнокарибски долар"
+  },
+  {
+    "value": "XCG",
+    "en": "Caribbean guilder",
+    "bg": "Карибски гулден"
+  },
+  {
+    "value": "XOF",
+    "en": "CFA Franc (BCEAO)",
+    "bg": "CFA франк (BCEAO)"
+  },
+  {
+    "value": "XPF",
+    "en": "CFP franc",
+    "bg": "CFP франк"
+  },
+  {
+    "value": "YER",
+    "en": "Yemeni rial",
+    "bg": "Йеменски риал"
+  },
+  {
+    "value": "ZAR",
+    "en": "Rand",
+    "bg": "Ранд"
+  },
+  {
+    "value": "ZMW",
+    "en": "Zambian kwacha",
+    "bg": "Замбийска куача"
+  }
+]

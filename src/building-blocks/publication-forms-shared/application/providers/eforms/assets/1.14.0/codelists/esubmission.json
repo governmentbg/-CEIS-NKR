@@ -1,0 +1,17 @@
+[
+  {
+    "value": "allowed",
+    "en": "Allowed",
+    "bg": "Разрешено"
+  },
+  {
+    "value": "not-allowed",
+    "en": "Not allowed",
+    "bg": "Забранено"
+  },
+  {
+    "value": "required",
+    "en": "Required",
+    "bg": "Задължително"
+  }
+]

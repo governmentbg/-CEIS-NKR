@@ -1,0 +1,162 @@
+[
+  {
+    "value": "air-cond",
+    "en": "Air conditioners including air-to-air heat pumps",
+    "bg": "Климатизатори, включително термопомпи въздух—въздух"
+  },
+  {
+    "value": "building",
+    "en": "Buildings",
+    "bg": "Сгради"
+  },
+  {
+    "value": "circul",
+    "en": "Circulators",
+    "bg": "Циркулационни помпи"
+  },
+  {
+    "value": "computer",
+    "en": "Computers",
+    "bg": "Компютри"
+  },
+  {
+    "value": "cook-appl",
+    "en": "Domestic cooking appliances - ovens, range hoods, hobs",
+    "bg": "Битови уреди за готвене — фурни, абсорбатори, котлони"
+  },
+  {
+    "value": "dishwas",
+    "en": "Dishwashers",
+    "bg": "Съдомиялни машини"
+  },
+  {
+    "value": "el-mo-vsd",
+    "en": "Electric motors and variable speed drives",
+    "bg": "Електродвигатели и регулатори на честотата на въртене"
+  },
+  {
+    "value": "fuel-boil",
+    "en": "Solid fuel boilers",
+    "bg": "Котли на твърдо гориво"
+  },
+  {
+    "value": "hea-cool",
+    "en": "Air heating/cooling products",
+    "bg": "Въздухоотоплителни/охладителни продукти"
+  },
+  {
+    "value": "hous-freez",
+    "en": "Household fridges and freezers",
+    "bg": "Битови хладилници и фризери"
+  },
+  {
+    "value": "indus-fan",
+    "en": "Industrial fans",
+    "bg": "Промишлени вентилатори"
+  },
+  {
+    "value": "ligh-gea",
+    "en": "Light sources and control gears",
+    "bg": "Светлинни източници и пусково-регулираща апаратура"
+  },
+  {
+    "value": "lo-spa-hea",
+    "en": "Local Space Heaters",
+    "bg": "Локални отоплителни топлоизточници"
+  },
+  {
+    "value": "mob-pho-ta",
+    "en": "Mobile phones and tablets",
+    "bg": "Мобилни телефони и таблети"
+  },
+  {
+    "value": "pow-suppl",
+    "en": "External power supplies",
+    "bg": "Външни електрозахранващи устройства"
+  },
+  {
+    "value": "pow-tra",
+    "en": "Power transformers",
+    "bg": "Силови трансформатори"
+  },
+  {
+    "value": "pro-refrig",
+    "en": "Professional refrigeration equipment",
+    "bg": "Професионално хладилно оборудване"
+  },
+  {
+    "value": "products",
+    "en": "Products",
+    "bg": "Продукти"
+  },
+  {
+    "value": "refri-appl",
+    "en": "Refrigerating appliances with a direct sales function",
+    "bg": "Хладилни уреди с функция за директна продажба"
+  },
+  {
+    "value": "ser-da-sto",
+    "en": "Servers and data storage products",
+    "bg": "Сървъри и продукти за съхранение на данни"
+  },
+  {
+    "value": "services",
+    "en": "Services",
+    "bg": "Услуги"
+  },
+  {
+    "value": "spa-com-hea",
+    "en": "Space and combination heaters",
+    "bg": "Отоплителни и комбинирани топлоизточници"
+  },
+  {
+    "value": "tum-dry",
+    "en": "Tumble driers",
+    "bg": "Барабанни сушилни машини"
+  },
+  {
+    "value": "tv-nat-law",
+    "en": "TVs - electronic displays national law",
+    "bg": "Телевизори — национално законодателство за електронните екрани"
+  },
+  {
+    "value": "tyres",
+    "en": "Tyres",
+    "bg": "Гуми"
+  },
+  {
+    "value": "vac-clea",
+    "en": "Vacuum cleaners",
+    "bg": "Прахосмукачки"
+  },
+  {
+    "value": "ventila",
+    "en": "Ventilation units",
+    "bg": "Вентилационни агрегати"
+  },
+  {
+    "value": "wa-hea-tan",
+    "en": "Water heaters - storage tanks and solar devices",
+    "bg": "Водоподгреватели — резервоари за вода и слънчеви съоръжения"
+  },
+  {
+    "value": "wa-pu",
+    "en": "Water pumps",
+    "bg": "Водни помпи"
+  },
+  {
+    "value": "was-ma-dry",
+    "en": "Washing machines and washer-dryers",
+    "bg": "Перални машини и перални машини със сушилня"
+  },
+  {
+    "value": "weld-eq",
+    "en": "Welding equipment",
+    "bg": "Оборудване за заваряване"
+  },
+  {
+    "value": "works",
+    "en": "Works",
+    "bg": "Строителство"
+  }
+]

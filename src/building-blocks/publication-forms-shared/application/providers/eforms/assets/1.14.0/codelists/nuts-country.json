@@ -1,0 +1,187 @@
+[
+  {
+    "value": "ALB",
+    "en": "Albania",
+    "bg": "Албания"
+  },
+  {
+    "value": "AUT",
+    "en": "Austria",
+    "bg": "Aвcтpия"
+  },
+  {
+    "value": "BEL",
+    "en": "Belgium",
+    "bg": "Бeлгия"
+  },
+  {
+    "value": "BGR",
+    "en": "Bulgaria",
+    "bg": "България"
+  },
+  {
+    "value": "CHE",
+    "en": "Switzerland",
+    "bg": "Швейцария"
+  },
+  {
+    "value": "CYP",
+    "en": "Cyprus",
+    "bg": "Кипъp"
+  },
+  {
+    "value": "CZE",
+    "en": "Czechia",
+    "bg": "Чехия"
+  },
+  {
+    "value": "DEU",
+    "en": "Germany",
+    "bg": "Гepмaния"
+  },
+  {
+    "value": "DNK",
+    "en": "Denmark",
+    "bg": "Дaния"
+  },
+  {
+    "value": "ESP",
+    "en": "Spain",
+    "bg": "Иcпaния"
+  },
+  {
+    "value": "EST",
+    "en": "Estonia",
+    "bg": "Ecтoния"
+  },
+  {
+    "value": "FIN",
+    "en": "Finland",
+    "bg": "Финлaндия"
+  },
+  {
+    "value": "FRA",
+    "en": "France",
+    "bg": "Фpaнция"
+  },
+  {
+    "value": "GRC",
+    "en": "Greece",
+    "bg": "Гъpция"
+  },
+  {
+    "value": "HRV",
+    "en": "Croatia",
+    "bg": "Хърватия"
+  },
+  {
+    "value": "HUN",
+    "en": "Hungary",
+    "bg": "Унгapия"
+  },
+  {
+    "value": "IRL",
+    "en": "Ireland",
+    "bg": "Иpлaндия"
+  },
+  {
+    "value": "ISL",
+    "en": "Iceland",
+    "bg": "Исландия"
+  },
+  {
+    "value": "ITA",
+    "en": "Italy",
+    "bg": "Итaлия"
+  },
+  {
+    "value": "LIE",
+    "en": "Liechtenstein",
+    "bg": "Лихтенщайн"
+  },
+  {
+    "value": "LTU",
+    "en": "Lithuania",
+    "bg": "Литвa"
+  },
+  {
+    "value": "LUX",
+    "en": "Luxembourg",
+    "bg": "Люксембург"
+  },
+  {
+    "value": "LVA",
+    "en": "Latvia",
+    "bg": "Лaтвия"
+  },
+  {
+    "value": "MKD",
+    "en": "North Macedonia",
+    "bg": "Северна Македония"
+  },
+  {
+    "value": "MLT",
+    "en": "Malta",
+    "bg": "Малта"
+  },
+  {
+    "value": "MNE",
+    "en": "Montenegro",
+    "bg": "Черна гора"
+  },
+  {
+    "value": "NLD",
+    "en": "Netherlands",
+    "bg": "Нидерландия"
+  },
+  {
+    "value": "NOR",
+    "en": "Norway",
+    "bg": "Норвегия"
+  },
+  {
+    "value": "POL",
+    "en": "Poland",
+    "bg": "Полша"
+  },
+  {
+    "value": "PRT",
+    "en": "Portugal",
+    "bg": "Пopтyгaлия"
+  },
+  {
+    "value": "ROU",
+    "en": "Romania",
+    "bg": "Pyмъния"
+  },
+  {
+    "value": "SRB",
+    "en": "Serbia",
+    "bg": "Сърбия"
+  },
+  {
+    "value": "SVK",
+    "en": "Slovakia",
+    "bg": "Словакия"
+  },
+  {
+    "value": "SVN",
+    "en": "Slovenia",
+    "bg": "Cлoвeния"
+  },
+  {
+    "value": "SWE",
+    "en": "Sweden",
+    "bg": "Швeция"
+  },
+  {
+    "value": "TUR",
+    "en": "Türkiye",
+    "bg": "Typция"
+  },
+  {
+    "value": "XKX",
+    "en": "Kosovo",
+    "bg": "Косово"
+  }
+]

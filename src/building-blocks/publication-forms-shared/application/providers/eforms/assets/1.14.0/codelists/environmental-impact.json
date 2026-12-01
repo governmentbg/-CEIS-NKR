@@ -1,0 +1,37 @@
+[
+  {
+    "value": "biodiv-eco",
+    "en": "The protection and restoration of biodiversity and ecosystems",
+    "bg": "Защита и възстановяване на водното биоразнообразие и на водните екосистеми"
+  },
+  {
+    "value": "circ-econ",
+    "en": "The transition to a circular economy",
+    "bg": "Преход към кръгова икономика"
+  },
+  {
+    "value": "clim-adapt",
+    "en": "Climate change adaptation",
+    "bg": "Адаптиране към изменението на климата"
+  },
+  {
+    "value": "clim-mitig",
+    "en": "Climate change mitigation",
+    "bg": "Смекчаване на изменението на климата"
+  },
+  {
+    "value": "other",
+    "en": "Other",
+    "bg": "Друго"
+  },
+  {
+    "value": "pollu-prev",
+    "en": "Pollution prevention and control",
+    "bg": "Предотвратяване и контрол на замърсяването"
+  },
+  {
+    "value": "water-mar",
+    "en": "The sustainable use and protection of water and marine resources",
+    "bg": "Устойчиво използване и опазване на водните и морските ресурси"
+  }
+]

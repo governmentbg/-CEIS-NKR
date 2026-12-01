@@ -1,0 +1,162 @@
+[
+  {
+    "value": "slc-abil-facil-res",
+    "en": "Study, technical and research facilities",
+    "bg": "Учебни, технически и изследователски съоръжения"
+  },
+  {
+    "value": "slc-abil-facil-tools",
+    "en": "Tools, plant, or technical equipment",
+    "bg": "Инструменти, заводи или техническа оборудване"
+  },
+  {
+    "value": "slc-abil-mgmt-env",
+    "en": "Environmental management measures",
+    "bg": "Мерки за управление на околната среда"
+  },
+  {
+    "value": "slc-abil-mgmt-qual",
+    "en": "Measures for ensuring quality",
+    "bg": "Мерки за гарантиране на качеството"
+  },
+  {
+    "value": "slc-abil-mgmt-supply",
+    "en": "Supply chain management",
+    "bg": "Управление на веригата на доставки"
+  },
+  {
+    "value": "slc-abil-qual-inst",
+    "en": "Certificates by quality control institutes",
+    "bg": "Сертификати от институти за контрол на качеството"
+  },
+  {
+    "value": "slc-abil-qual-smp-w-autent",
+    "en": "Samples, descriptions, or photographs with certification of authenticity for supply contracts",
+    "bg": "Проби, описания или снимки със сертификат за автентичност за договори за доставки"
+  },
+  {
+    "value": "slc-abil-qual-smp-wo-autent",
+    "en": "Samples, descriptions, or photographs without certification of authenticity",
+    "bg": "Проби, описания или снимки без сертификат за автентичност"
+  },
+  {
+    "value": "slc-abil-ref-services",
+    "en": "References on specified services",
+    "bg": "Референции за определени услуги"
+  },
+  {
+    "value": "slc-abil-ref-supply",
+    "en": "References on specified deliveries",
+    "bg": "Референции за определени доставки"
+  },
+  {
+    "value": "slc-abil-ref-work",
+    "en": "References on specified works",
+    "bg": "Референции за определени работи"
+  },
+  {
+    "value": "slc-abil-staff-qual",
+    "en": "Relevant educational and professional qualifications",
+    "bg": "Съответните образователни и професионални квалификации"
+  },
+  {
+    "value": "slc-abil-staff-tech-ctrl",
+    "en": "Technicians or technical bodies for quality control",
+    "bg": "Техници или технически органи за контрол на качеството"
+  },
+  {
+    "value": "slc-abil-staff-tech-work",
+    "en": "Technicians or technical bodies to carry out the work",
+    "bg": "Техници или технически органи за извършване на работата"
+  },
+  {
+    "value": "slc-abil-staff-yrly-avg-mp",
+    "en": "Average yearly manpower",
+    "bg": "Среден годишен персонал"
+  },
+  {
+    "value": "slc-abil-staff-yrly-no-mgmt",
+    "en": "Number of managerial staff",
+    "bg": "Брой на управленския персонал"
+  },
+  {
+    "value": "slc-abil-subc",
+    "en": "Subcontracting proportion",
+    "bg": "Дял на субдоговорите"
+  },
+  {
+    "value": "slc-sche-env-cert-indep",
+    "en": "Certificates by independent bodies about environmental management systems or standards",
+    "bg": "Сертификати от независими органи за системи или стандарти за управление на околната среда"
+  },
+  {
+    "value": "slc-sche-qu-cert-indep",
+    "en": "Certificates by independent bodies about quality assurance standards",
+    "bg": "Сертификати от независими органи за стандарти за уверяване на качеството"
+  },
+  {
+    "value": "slc-sec-inf",
+    "en": "Security of information",
+    "bg": "Защита на информацията"
+  },
+  {
+    "value": "slc-sec-proc",
+    "en": "Security to process, store and transmit classified information",
+    "bg": "Сигурност при обработка, съхранение и предаване на класифицирана информация"
+  },
+  {
+    "value": "slc-sec-supply",
+    "en": "Security of supply",
+    "bg": "Сигурност на доставките"
+  },
+  {
+    "value": "slc-stand-ins",
+    "en": "Professional risk indemnity insurance",
+    "bg": "Професионална застраховка за индемнизация на риска"
+  },
+  {
+    "value": "slc-stand-other",
+    "en": "Other economic or financial requirements",
+    "bg": "Други икономически или финансови изисквания"
+  },
+  {
+    "value": "slc-stand-ratio",
+    "en": "Financial ratio",
+    "bg": "Финансови коефициенти"
+  },
+  {
+    "value": "slc-stand-to-avg",
+    "en": "Average yearly turnover",
+    "bg": "Среден годишен оборот"
+  },
+  {
+    "value": "slc-stand-to-gen",
+    "en": "General yearly turnover",
+    "bg": "Общ годишен оборот"
+  },
+  {
+    "value": "slc-stand-to-spec",
+    "en": "Specific yearly turnover",
+    "bg": "Специфичен годишен оборот"
+  },
+  {
+    "value": "slc-stand-to-spec-avg",
+    "en": "Specific average yearly turnover",
+    "bg": "Специфичен среден годишен оборот"
+  },
+  {
+    "value": "slc-suit-auth-mbrshp",
+    "en": "Authorisation or membership of a particular organisation needed for service contracts",
+    "bg": "Необходимост от разрешение или членство в конкретна организация за договори за услуги"
+  },
+  {
+    "value": "slc-suit-reg-prof",
+    "en": "Enrolment in a relevant professional register",
+    "bg": "Регистрация в съответен професионален регистър"
+  },
+  {
+    "value": "slc-suit-reg-trade",
+    "en": "Enrolment in a trade register",
+    "bg": "Регистрация в търговски регистър"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "value": "comp-dial",
+    "en": "Competitive dialogue",
+    "bg": "Състезателен диалог"
+  },
+  {
+    "value": "comp-tend",
+    "en": "Competitive tendering (article 5(3) of Regulation 1370/2007)",
+    "bg": "Конкурентна тръжна процедура (член 5, параграф 3 от Регламент 1370/2007)"
+  },
+  {
+    "value": "exp-int-rail",
+    "en": "Request for expression of interest – only for rail (article 5(3b) of Regulation 1370/2007)",
+    "bg": "Искане за изразяване на интерес — само за железопътен транспорт (член 5, параграф 3б от Регламент 1370/2007)"
+  },
+  {
+    "value": "innovation",
+    "en": "Innovation partnership",
+    "bg": "Партньорство за иновации"
+  },
+  {
+    "value": "neg-w-call",
+    "en": "Negotiated with prior publication of a call for competition / competitive with negotiation",
+    "bg": "Договаряне с предварително публикуване на покана за участие в състезателна процедура / състезателна с договаряне"
+  },
+  {
+    "value": "neg-wo-call",
+    "en": "Negotiated without prior call for competition",
+    "bg": "Договаряне без предварително обявление"
+  },
+  {
+    "value": "open",
+    "en": "Open",
+    "bg": "Открита"
+  },
+  {
+    "value": "oth-mult",
+    "en": "Other multiple stage procedure",
+    "bg": "Друга многоетапна процедура"
+  },
+  {
+    "value": "oth-single",
+    "en": "Other single stage procedure",
+    "bg": "Друга едноетапна процедура"
+  },
+  {
+    "value": "restricted",
+    "en": "Restricted",
+    "bg": "Ограничена"
+  }
+]

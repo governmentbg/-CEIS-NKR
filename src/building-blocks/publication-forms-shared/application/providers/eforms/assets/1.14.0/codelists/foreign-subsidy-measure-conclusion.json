@@ -1,0 +1,37 @@
+[
+  {
+    "value": "fsr-adm-clos",
+    "en": "Notification submitted, administrative closure of FSR preliminary review procedure",
+    "bg": "Подадено уведомление, административно прекратяване на процедурата по предварителен преглед по Регламента за чуждестранните субсидии"
+  },
+  {
+    "value": "fsr-commit",
+    "en": "Notification submitted, decision with commitments",
+    "bg": "Подадено уведомление, решение с поемане на ангажименти"
+  },
+  {
+    "value": "fsr-irregul",
+    "en": "Notification submitted, decision on irregular tender or request to participate",
+    "bg": "Представено уведомление, решение за нередовна оферта или заявление за участие"
+  },
+  {
+    "value": "fsr-meat",
+    "en": "Declaration submitted, standard MEAT award",
+    "bg": "Подадена декларация, стандартно възлагане въз основа на икономически най-изгодната оферта"
+  },
+  {
+    "value": "fsr-no-obj",
+    "en": "Notification submitted, decision with no objection",
+    "bg": "Подадено уведомление, решение без повдигане на възражения"
+  },
+  {
+    "value": "fsr-proh",
+    "en": "Notification submitted, decision prohibiting the award",
+    "bg": "Подадено уведомление, решение за забрана на възлагането на поръчката"
+  },
+  {
+    "value": "fsr-stand",
+    "en": "Declaration submitted, standard award procedure",
+    "bg": "Подадена декларация, стандартна процедура за възлагане"
+  }
+]

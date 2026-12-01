@@ -1,0 +1,737 @@
+[
+  {
+    "value": "AFR",
+    "en": "Afrikaans",
+    "bg": "африкаанс"
+  },
+  {
+    "value": "AKA",
+    "en": "Akan",
+    "bg": "акан"
+  },
+  {
+    "value": "AMH",
+    "en": "Amharic",
+    "bg": "амхарски"
+  },
+  {
+    "value": "ARA",
+    "en": "Arabic",
+    "bg": "арабски"
+  },
+  {
+    "value": "AYM",
+    "en": "Aymara",
+    "bg": "аймара"
+  },
+  {
+    "value": "AZE",
+    "en": "Azerbaijani",
+    "bg": "азербайджански"
+  },
+  {
+    "value": "BEL",
+    "en": "Belarusian",
+    "bg": "белоруски"
+  },
+  {
+    "value": "BEN",
+    "en": "Bengali",
+    "bg": "бенгали"
+  },
+  {
+    "value": "BIS",
+    "en": "Bislama",
+    "bg": "бислама"
+  },
+  {
+    "value": "BOD",
+    "en": "Tibetan",
+    "bg": "тибетски"
+  },
+  {
+    "value": "BOS",
+    "en": "Bosnian",
+    "bg": "босненски"
+  },
+  {
+    "value": "BRE",
+    "en": "Breton",
+    "bg": "бретонски"
+  },
+  {
+    "value": "BUL",
+    "en": "Bulgarian",
+    "bg": "български"
+  },
+  {
+    "value": "CAT",
+    "en": "Catalan",
+    "bg": "каталонски"
+  },
+  {
+    "value": "CES",
+    "en": "Czech",
+    "bg": "чешки"
+  },
+  {
+    "value": "CHA",
+    "en": "Chamorro",
+    "bg": "чаморо"
+  },
+  {
+    "value": "CNR",
+    "en": "Montenegrin",
+    "bg": "черногорски"
+  },
+  {
+    "value": "COR",
+    "en": "Cornish",
+    "bg": "корнуолски"
+  },
+  {
+    "value": "COS",
+    "en": "Corsican",
+    "bg": "корсикански"
+  },
+  {
+    "value": "CYM",
+    "en": "Welsh",
+    "bg": "уелски"
+  },
+  {
+    "value": "DAN",
+    "en": "Danish",
+    "bg": "датски"
+  },
+  {
+    "value": "DEU",
+    "en": "German",
+    "bg": "немски"
+  },
+  {
+    "value": "DIV",
+    "en": "Dhivehi",
+    "bg": "дхивехи"
+  },
+  {
+    "value": "DZO",
+    "en": "Dzongkha",
+    "bg": "дзонгкха"
+  },
+  {
+    "value": "ELL",
+    "en": "Greek",
+    "bg": "гръцки"
+  },
+  {
+    "value": "ENG",
+    "en": "English",
+    "bg": "английски"
+  },
+  {
+    "value": "EST",
+    "en": "Estonian",
+    "bg": "естонски"
+  },
+  {
+    "value": "EUS",
+    "en": "Basque",
+    "bg": "баскски"
+  },
+  {
+    "value": "EWE",
+    "en": "Ewe",
+    "bg": "еве"
+  },
+  {
+    "value": "FAO",
+    "en": "Faroese",
+    "bg": "фарьорски"
+  },
+  {
+    "value": "FAS",
+    "en": "Persian",
+    "bg": "персийски"
+  },
+  {
+    "value": "FIJ",
+    "en": "Fijian",
+    "bg": "фиджийски"
+  },
+  {
+    "value": "FIL",
+    "en": "Filipino",
+    "bg": "филипински"
+  },
+  {
+    "value": "FIN",
+    "en": "Finnish",
+    "bg": "фински"
+  },
+  {
+    "value": "FRA",
+    "en": "French",
+    "bg": "френски"
+  },
+  {
+    "value": "FRY",
+    "en": "Frisian",
+    "bg": "фризийски"
+  },
+  {
+    "value": "FUL",
+    "en": "Fula",
+    "bg": "фула"
+  },
+  {
+    "value": "GLA",
+    "en": "Scottish Gaelic",
+    "bg": "шотландски"
+  },
+  {
+    "value": "GLE",
+    "en": "Irish",
+    "bg": "ирландски"
+  },
+  {
+    "value": "GLG",
+    "en": "Galician",
+    "bg": "галисийски"
+  },
+  {
+    "value": "GLV",
+    "en": "Manx",
+    "bg": "манкс"
+  },
+  {
+    "value": "GRN",
+    "en": "Guarani",
+    "bg": "гуарани"
+  },
+  {
+    "value": "HAT",
+    "en": "Haitian",
+    "bg": "хаитянски"
+  },
+  {
+    "value": "HAU",
+    "en": "Hausa",
+    "bg": "хауса"
+  },
+  {
+    "value": "HEB",
+    "en": "Hebrew",
+    "bg": "иврит"
+  },
+  {
+    "value": "HIN",
+    "en": "Hindi",
+    "bg": "хинди"
+  },
+  {
+    "value": "HMO",
+    "en": "Hiri Motu",
+    "bg": "хири моту"
+  },
+  {
+    "value": "HRV",
+    "en": "Croatian",
+    "bg": "хърватски"
+  },
+  {
+    "value": "HSB",
+    "en": "Upper Sorbian",
+    "bg": "горнолужишки"
+  },
+  {
+    "value": "HUN",
+    "en": "Hungarian",
+    "bg": "унгарски"
+  },
+  {
+    "value": "HYE",
+    "en": "Armenian",
+    "bg": "арменски"
+  },
+  {
+    "value": "IBO",
+    "en": "Igbo",
+    "bg": "игбо"
+  },
+  {
+    "value": "IND",
+    "en": "Indonesian",
+    "bg": "индонезийски"
+  },
+  {
+    "value": "ISL",
+    "en": "Icelandic",
+    "bg": "исландски"
+  },
+  {
+    "value": "ITA",
+    "en": "Italian",
+    "bg": "италиански"
+  },
+  {
+    "value": "JPN",
+    "en": "Japanese",
+    "bg": "японски"
+  },
+  {
+    "value": "KAL",
+    "en": "Greenlandic",
+    "bg": "гренландски"
+  },
+  {
+    "value": "KAT",
+    "en": "Georgian",
+    "bg": "грузински"
+  },
+  {
+    "value": "KAZ",
+    "en": "Kazakh",
+    "bg": "казахски"
+  },
+  {
+    "value": "KHM",
+    "en": "Khmer",
+    "bg": "кхмерски"
+  },
+  {
+    "value": "KIN",
+    "en": "Kinyarwanda",
+    "bg": "киняруанда"
+  },
+  {
+    "value": "KIR",
+    "en": "Kyrgyz",
+    "bg": "киргизки"
+  },
+  {
+    "value": "KON",
+    "en": "Kikongo",
+    "bg": "киконго"
+  },
+  {
+    "value": "KOR",
+    "en": "Korean",
+    "bg": "корейски"
+  },
+  {
+    "value": "KUR",
+    "en": "Kurdish",
+    "bg": "кюрдски"
+  },
+  {
+    "value": "LAO",
+    "en": "Lao",
+    "bg": "лаоски"
+  },
+  {
+    "value": "LAT",
+    "en": "Latin",
+    "bg": "латински"
+  },
+  {
+    "value": "LAV",
+    "en": "Latvian",
+    "bg": "латвийски"
+  },
+  {
+    "value": "LIN",
+    "en": "Lingala",
+    "bg": "лингала"
+  },
+  {
+    "value": "LIT",
+    "en": "Lithuanian",
+    "bg": "литовски"
+  },
+  {
+    "value": "LTZ",
+    "en": "Luxembourgish",
+    "bg": "люксембургски"
+  },
+  {
+    "value": "LUA",
+    "en": "Luba-Lulua",
+    "bg": "луба-лулуа"
+  },
+  {
+    "value": "MAH",
+    "en": "Marshallese",
+    "bg": "маршалски"
+  },
+  {
+    "value": "MAN",
+    "en": "Manding",
+    "bg": "мандинг"
+  },
+  {
+    "value": "MIN",
+    "en": "Minangkabau",
+    "bg": "минангкабау"
+  },
+  {
+    "value": "MKD",
+    "en": "Macedonian",
+    "bg": "македонски"
+  },
+  {
+    "value": "MLG",
+    "en": "Malagasy",
+    "bg": "малгашки"
+  },
+  {
+    "value": "MLT",
+    "en": "Maltese",
+    "bg": "малтийски"
+  },
+  {
+    "value": "MON",
+    "en": "Mongolian",
+    "bg": "монголски"
+  },
+  {
+    "value": "MRI",
+    "en": "Māori",
+    "bg": "маорски"
+  },
+  {
+    "value": "MSA",
+    "en": "Malaysian",
+    "bg": "малайски"
+  },
+  {
+    "value": "MYA",
+    "en": "Burmese",
+    "bg": "бирмански"
+  },
+  {
+    "value": "NAU",
+    "en": "Nauruan",
+    "bg": "науруански"
+  },
+  {
+    "value": "NBL",
+    "en": "Southern Ndebele",
+    "bg": "южен ндебеле"
+  },
+  {
+    "value": "NEP",
+    "en": "Nepali",
+    "bg": "непалски"
+  },
+  {
+    "value": "NIU",
+    "en": "Niuean",
+    "bg": "ниуеански"
+  },
+  {
+    "value": "NLD",
+    "en": "Dutch",
+    "bg": "нидерландски"
+  },
+  {
+    "value": "NNO",
+    "en": "Norwegian Nynorsk",
+    "bg": "норвежки съвременен"
+  },
+  {
+    "value": "NOB",
+    "en": "Norwegian Bokmål",
+    "bg": "норвежки книжовен"
+  },
+  {
+    "value": "NOR",
+    "en": "Norwegian",
+    "bg": "норвежки"
+  },
+  {
+    "value": "NSO",
+    "en": "Northern Sotho",
+    "bg": "северен сото"
+  },
+  {
+    "value": "NYA",
+    "en": "Chewa",
+    "bg": "нянджа"
+  },
+  {
+    "value": "OCI",
+    "en": "Occitan",
+    "bg": "окситан"
+  },
+  {
+    "value": "OSS",
+    "en": "Ossetic",
+    "bg": "осетински"
+  },
+  {
+    "value": "PAN",
+    "en": "Punjabi",
+    "bg": "панджаби"
+  },
+  {
+    "value": "PAP",
+    "en": "Papiamento",
+    "bg": "папиаменто"
+  },
+  {
+    "value": "PAU",
+    "en": "Palauan",
+    "bg": "палауански"
+  },
+  {
+    "value": "POL",
+    "en": "Polish",
+    "bg": "полски"
+  },
+  {
+    "value": "POR",
+    "en": "Portuguese",
+    "bg": "португалски"
+  },
+  {
+    "value": "PUS",
+    "en": "Pashto",
+    "bg": "пущу"
+  },
+  {
+    "value": "QUE",
+    "en": "Quechua",
+    "bg": "кечуа"
+  },
+  {
+    "value": "RAR",
+    "en": "Rarotongan",
+    "bg": "раротонгански"
+  },
+  {
+    "value": "ROH",
+    "en": "Romansh",
+    "bg": "романшки"
+  },
+  {
+    "value": "ROM",
+    "en": "Romani",
+    "bg": "ромски"
+  },
+  {
+    "value": "RON",
+    "en": "Romanian",
+    "bg": "румънски"
+  },
+  {
+    "value": "RUN",
+    "en": "Kirundi",
+    "bg": "кирунди"
+  },
+  {
+    "value": "RUS",
+    "en": "Russian",
+    "bg": "руски"
+  },
+  {
+    "value": "SAG",
+    "en": "Sango",
+    "bg": "санго"
+  },
+  {
+    "value": "SCO",
+    "en": "Scots",
+    "bg": "шотландски"
+  },
+  {
+    "value": "SIN",
+    "en": "Sinhala",
+    "bg": "сингхалски"
+  },
+  {
+    "value": "SLK",
+    "en": "Slovak",
+    "bg": "словашки"
+  },
+  {
+    "value": "SLV",
+    "en": "Slovenian",
+    "bg": "словенски"
+  },
+  {
+    "value": "SME",
+    "en": "Northern Sami",
+    "bg": "северносамоански"
+  },
+  {
+    "value": "SMO",
+    "en": "Samoan",
+    "bg": "самоански"
+  },
+  {
+    "value": "SOM",
+    "en": "Somali",
+    "bg": "сомалийски"
+  },
+  {
+    "value": "SOT",
+    "en": "Southern Sotho",
+    "bg": "южен сото"
+  },
+  {
+    "value": "SPA",
+    "en": "Spanish",
+    "bg": "испански"
+  },
+  {
+    "value": "SQI",
+    "en": "Albanian",
+    "bg": "албански"
+  },
+  {
+    "value": "SRP",
+    "en": "Serbian",
+    "bg": "сръбски"
+  },
+  {
+    "value": "SSW",
+    "en": "Swazi",
+    "bg": "свази"
+  },
+  {
+    "value": "SWA",
+    "en": "Swahili",
+    "bg": "суахили"
+  },
+  {
+    "value": "SWE",
+    "en": "Swedish",
+    "bg": "шведски"
+  },
+  {
+    "value": "TAM",
+    "en": "Tamil",
+    "bg": "тамилски"
+  },
+  {
+    "value": "TET",
+    "en": "Tetum",
+    "bg": "тетун"
+  },
+  {
+    "value": "TGK",
+    "en": "Tajik",
+    "bg": "таджикски"
+  },
+  {
+    "value": "THA",
+    "en": "Thai",
+    "bg": "таи"
+  },
+  {
+    "value": "TIR",
+    "en": "Tigrinya",
+    "bg": "тигриня"
+  },
+  {
+    "value": "TKL",
+    "en": "Tokelauan",
+    "bg": "токелауски"
+  },
+  {
+    "value": "TON",
+    "en": "Tongan",
+    "bg": "тонгански"
+  },
+  {
+    "value": "TPI",
+    "en": "Tok Pisin",
+    "bg": "ток писин"
+  },
+  {
+    "value": "TSN",
+    "en": "Tswana",
+    "bg": "тсвана"
+  },
+  {
+    "value": "TSO",
+    "en": "Tsonga",
+    "bg": "цонга"
+  },
+  {
+    "value": "TUK",
+    "en": "Turkmen",
+    "bg": "туркменски"
+  },
+  {
+    "value": "TUR",
+    "en": "Turkish",
+    "bg": "турски"
+  },
+  {
+    "value": "TVL",
+    "en": "Tuvaluan",
+    "bg": "тувалуански"
+  },
+  {
+    "value": "UKR",
+    "en": "Ukrainian",
+    "bg": "украински"
+  },
+  {
+    "value": "URD",
+    "en": "Urdu",
+    "bg": "урду"
+  },
+  {
+    "value": "UZB",
+    "en": "Uzbek",
+    "bg": "узбекски"
+  },
+  {
+    "value": "VEN",
+    "en": "Venda",
+    "bg": "венда"
+  },
+  {
+    "value": "VIE",
+    "en": "Vietnamese",
+    "bg": "виетнамски"
+  },
+  {
+    "value": "WLN",
+    "en": "Walloon",
+    "bg": "валонски"
+  },
+  {
+    "value": "WOL",
+    "en": "Wolof",
+    "bg": "волоф"
+  },
+  {
+    "value": "XHO",
+    "en": "Xhosa",
+    "bg": "кхоса"
+  },
+  {
+    "value": "YID",
+    "en": "Yiddish",
+    "bg": "идиш"
+  },
+  {
+    "value": "YOR",
+    "en": "Yoruba",
+    "bg": "йоруба"
+  },
+  {
+    "value": "ZHO",
+    "en": "Chinese",
+    "bg": "китайски"
+  },
+  {
+    "value": "ZUL",
+    "en": "Zulu",
+    "bg": "зулу"
+  }
+]

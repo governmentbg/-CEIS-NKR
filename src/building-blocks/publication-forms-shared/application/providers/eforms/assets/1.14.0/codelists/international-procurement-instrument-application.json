@@ -1,0 +1,17 @@
+[
+  {
+    "value": "no-exc",
+    "en": "No exception",
+    "bg": "Без изключение"
+  },
+  {
+    "value": "one-tend",
+    "en": "Exception only one tender",
+    "bg": "Изключение — само една оферта"
+  },
+  {
+    "value": "pub-int",
+    "en": "Exception public interest",
+    "bg": "Изключение — обществен интерес"
+  }
+]

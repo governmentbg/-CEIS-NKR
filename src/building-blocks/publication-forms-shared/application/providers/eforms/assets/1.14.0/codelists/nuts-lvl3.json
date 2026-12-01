@@ -1,0 +1,6912 @@
+[
+  {
+    "value": "AL011",
+    "en": "Dibër",
+    "bg": "Dibër"
+  },
+  {
+    "value": "AL012",
+    "en": "Durrës",
+    "bg": "Durrës"
+  },
+  {
+    "value": "AL013",
+    "en": "Kukës",
+    "bg": "Kukës"
+  },
+  {
+    "value": "AL014",
+    "en": "Lezhë",
+    "bg": "Lezhë"
+  },
+  {
+    "value": "AL015",
+    "en": "Shkodër",
+    "bg": "Shkodër"
+  },
+  {
+    "value": "AL021",
+    "en": "Elbasan",
+    "bg": "Elbasan"
+  },
+  {
+    "value": "AL022",
+    "en": "Tiranë",
+    "bg": "Tiranë"
+  },
+  {
+    "value": "AL031",
+    "en": "Berat",
+    "bg": "Berat"
+  },
+  {
+    "value": "AL032",
+    "en": "Fier",
+    "bg": "Fier"
+  },
+  {
+    "value": "AL033",
+    "en": "Gjirokastër",
+    "bg": "Gjirokastër"
+  },
+  {
+    "value": "AL034",
+    "en": "Korcë",
+    "bg": "Korcë"
+  },
+  {
+    "value": "AL035",
+    "en": "Vlorë",
+    "bg": "Vlorë"
+  },
+  {
+    "value": "ALZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "AT111",
+    "en": "Mittelburgenland",
+    "bg": "Mittelburgenland"
+  },
+  {
+    "value": "AT112",
+    "en": "Nordburgenland",
+    "bg": "Nordburgenland"
+  },
+  {
+    "value": "AT113",
+    "en": "Südburgenland",
+    "bg": "Südburgenland"
+  },
+  {
+    "value": "AT121",
+    "en": "Mostviertel-Eisenwurzen",
+    "bg": "Mostviertel-Eisenwurzen"
+  },
+  {
+    "value": "AT122",
+    "en": "Niederösterreich-Süd",
+    "bg": "Niederösterreich-Süd"
+  },
+  {
+    "value": "AT123",
+    "en": "Sankt Pölten",
+    "bg": "Sankt Pölten"
+  },
+  {
+    "value": "AT124",
+    "en": "Waldviertel",
+    "bg": "Waldviertel"
+  },
+  {
+    "value": "AT125",
+    "en": "Weinviertel",
+    "bg": "Weinviertel"
+  },
+  {
+    "value": "AT126",
+    "en": "Wiener Umland/Nordteil",
+    "bg": "Wiener Umland/Nordteil"
+  },
+  {
+    "value": "AT127",
+    "en": "Wiener Umland/Südteil",
+    "bg": "Wiener Umland/Südteil"
+  },
+  {
+    "value": "AT130",
+    "en": "Wien",
+    "bg": "Wien"
+  },
+  {
+    "value": "AT211",
+    "en": "Klagenfurt-Villach",
+    "bg": "Klagenfurt-Villach"
+  },
+  {
+    "value": "AT212",
+    "en": "Oberkärnten",
+    "bg": "Oberkärnten"
+  },
+  {
+    "value": "AT213",
+    "en": "Unterkärnten",
+    "bg": "Unterkärnten"
+  },
+  {
+    "value": "AT221",
+    "en": "Graz",
+    "bg": "Graz"
+  },
+  {
+    "value": "AT222",
+    "en": "Liezen",
+    "bg": "Liezen"
+  },
+  {
+    "value": "AT223",
+    "en": "Östliche Obersteiermark",
+    "bg": "Östliche Obersteiermark"
+  },
+  {
+    "value": "AT224",
+    "en": "Oststeiermark",
+    "bg": "Oststeiermark"
+  },
+  {
+    "value": "AT225",
+    "en": "West- und Südsteiermark",
+    "bg": "West- und Südsteiermark"
+  },
+  {
+    "value": "AT226",
+    "en": "Westliche Obersteiermark",
+    "bg": "Westliche Obersteiermark"
+  },
+  {
+    "value": "AT311",
+    "en": "Innviertel",
+    "bg": "Innviertel"
+  },
+  {
+    "value": "AT312",
+    "en": "Linz-Wels",
+    "bg": "Linz-Wels"
+  },
+  {
+    "value": "AT313",
+    "en": "Mühlviertel",
+    "bg": "Mühlviertel"
+  },
+  {
+    "value": "AT314",
+    "en": "Steyr-Kirchdorf",
+    "bg": "Steyr-Kirchdorf"
+  },
+  {
+    "value": "AT315",
+    "en": "Traunviertel",
+    "bg": "Traunviertel"
+  },
+  {
+    "value": "AT321",
+    "en": "Lungau",
+    "bg": "Lungau"
+  },
+  {
+    "value": "AT322",
+    "en": "Pinzgau-Pongau",
+    "bg": "Pinzgau-Pongau"
+  },
+  {
+    "value": "AT323",
+    "en": "Salzburg und Umgebung",
+    "bg": "Salzburg und Umgebung"
+  },
+  {
+    "value": "AT331",
+    "en": "Außerfern",
+    "bg": "Außerfern"
+  },
+  {
+    "value": "AT332",
+    "en": "Innsbruck",
+    "bg": "Innsbruck"
+  },
+  {
+    "value": "AT333",
+    "en": "Osttirol",
+    "bg": "Osttirol"
+  },
+  {
+    "value": "AT334",
+    "en": "Tiroler Oberland",
+    "bg": "Tiroler Oberland"
+  },
+  {
+    "value": "AT335",
+    "en": "Tiroler Unterland",
+    "bg": "Tiroler Unterland"
+  },
+  {
+    "value": "AT341",
+    "en": "Bludenz-Bregenzer Wald",
+    "bg": "Bludenz-Bregenzer Wald"
+  },
+  {
+    "value": "AT342",
+    "en": "Rheintal-Bodenseegebiet",
+    "bg": "Rheintal-Bodenseegebiet"
+  },
+  {
+    "value": "ATZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "BE100",
+    "en": "Arr. de Bruxelles-Capitale/Arr. Brussel-Hoofdstad",
+    "bg": "Arr. de Bruxelles-Capitale/Arr. Brussel-Hoofdstad"
+  },
+  {
+    "value": "BE211",
+    "en": "Arr. Antwerpen",
+    "bg": "Arr. Antwerpen"
+  },
+  {
+    "value": "BE212",
+    "en": "Arr. Mechelen",
+    "bg": "Arr. Mechelen"
+  },
+  {
+    "value": "BE213",
+    "en": "Arr. Turnhout",
+    "bg": "Arr. Turnhout"
+  },
+  {
+    "value": "BE223",
+    "en": "Arr. Tongeren",
+    "bg": "Arr. Tongeren"
+  },
+  {
+    "value": "BE224",
+    "en": "Arr. Hasselt",
+    "bg": "Arr. Hasselt"
+  },
+  {
+    "value": "BE225",
+    "en": "Arr. Maaseik",
+    "bg": "Arr. Maaseik"
+  },
+  {
+    "value": "BE231",
+    "en": "Arr. Aalst",
+    "bg": "Arr. Aalst"
+  },
+  {
+    "value": "BE232",
+    "en": "Arr. Dendermonde",
+    "bg": "Arr. Dendermonde"
+  },
+  {
+    "value": "BE233",
+    "en": "Arr. Eeklo",
+    "bg": "Arr. Eeklo"
+  },
+  {
+    "value": "BE234",
+    "en": "Arr. Gent",
+    "bg": "Arr. Gent"
+  },
+  {
+    "value": "BE235",
+    "en": "Arr. Oudenaarde",
+    "bg": "Arr. Oudenaarde"
+  },
+  {
+    "value": "BE236",
+    "en": "Arr. Sint-Niklaas",
+    "bg": "Arr. Sint-Niklaas"
+  },
+  {
+    "value": "BE241",
+    "en": "Arr. Halle-Vilvoorde",
+    "bg": "Arr. Halle-Vilvoorde"
+  },
+  {
+    "value": "BE242",
+    "en": "Arr. Leuven",
+    "bg": "Arr. Leuven"
+  },
+  {
+    "value": "BE251",
+    "en": "Arr. Brugge",
+    "bg": "Arr. Brugge"
+  },
+  {
+    "value": "BE252",
+    "en": "Arr. Diksmuide",
+    "bg": "Arr. Diksmuide"
+  },
+  {
+    "value": "BE253",
+    "en": "Arr. Ieper",
+    "bg": "Arr. Ieper"
+  },
+  {
+    "value": "BE254",
+    "en": "Arr. Kortrijk",
+    "bg": "Arr. Kortrijk"
+  },
+  {
+    "value": "BE255",
+    "en": "Arr. Oostende",
+    "bg": "Arr. Oostende"
+  },
+  {
+    "value": "BE256",
+    "en": "Arr. Roeselare",
+    "bg": "Arr. Roeselare"
+  },
+  {
+    "value": "BE257",
+    "en": "Arr. Tielt",
+    "bg": "Arr. Tielt"
+  },
+  {
+    "value": "BE258",
+    "en": "Arr. Veurne",
+    "bg": "Arr. Veurne"
+  },
+  {
+    "value": "BE310",
+    "en": "Arr. Nivelles",
+    "bg": "Arr. Nivelles"
+  },
+  {
+    "value": "BE323",
+    "en": "Arr. Mons",
+    "bg": "Arr. Mons"
+  },
+  {
+    "value": "BE328",
+    "en": "Arr. Tournai-Mouscron",
+    "bg": "Arr. Tournai-Mouscron"
+  },
+  {
+    "value": "BE329",
+    "en": "Arr. La Louvière",
+    "bg": "Arr. La Louvière"
+  },
+  {
+    "value": "BE32A",
+    "en": "Arr. Ath",
+    "bg": "Arr. Ath"
+  },
+  {
+    "value": "BE32B",
+    "en": "Arr. Charleroi",
+    "bg": "Arr. Charleroi"
+  },
+  {
+    "value": "BE32C",
+    "en": "Arr. Soignies",
+    "bg": "Arr. Soignies"
+  },
+  {
+    "value": "BE32D",
+    "en": "Arr. Thuin",
+    "bg": "Arr. Thuin"
+  },
+  {
+    "value": "BE331",
+    "en": "Arr. Huy",
+    "bg": "Arr. Huy"
+  },
+  {
+    "value": "BE332",
+    "en": "Arr. Liège",
+    "bg": "Arr. Liège"
+  },
+  {
+    "value": "BE334",
+    "en": "Arr. Waremme",
+    "bg": "Arr. Waremme"
+  },
+  {
+    "value": "BE335",
+    "en": "Arr. Verviers — communes francophones",
+    "bg": "Arr. Verviers — communes francophones"
+  },
+  {
+    "value": "BE336",
+    "en": "Bezirk Verviers — Deutschsprachige Gemeinschaft",
+    "bg": "Bezirk Verviers — Deutschsprachige Gemeinschaft"
+  },
+  {
+    "value": "BE341",
+    "en": "Arr. Arlon",
+    "bg": "Arr. Arlon"
+  },
+  {
+    "value": "BE342",
+    "en": "Arr. Bastogne",
+    "bg": "Arr. Bastogne"
+  },
+  {
+    "value": "BE343",
+    "en": "Arr. Marche-en-Famenne",
+    "bg": "Arr. Marche-en-Famenne"
+  },
+  {
+    "value": "BE344",
+    "en": "Arr. Neufchâteau",
+    "bg": "Arr. Neufchâteau"
+  },
+  {
+    "value": "BE345",
+    "en": "Arr. Virton",
+    "bg": "Arr. Virton"
+  },
+  {
+    "value": "BE351",
+    "en": "Arr. Dinant",
+    "bg": "Arr. Dinant"
+  },
+  {
+    "value": "BE352",
+    "en": "Arr. Namur",
+    "bg": "Arr. Namur"
+  },
+  {
+    "value": "BE353",
+    "en": "Arr. Philippeville",
+    "bg": "Arr. Philippeville"
+  },
+  {
+    "value": "BEZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "BG311",
+    "en": "Видин",
+    "bg": "Видин"
+  },
+  {
+    "value": "BG312",
+    "en": "Монтана",
+    "bg": "Монтана"
+  },
+  {
+    "value": "BG313",
+    "en": "Враца",
+    "bg": "Враца"
+  },
+  {
+    "value": "BG314",
+    "en": "Плевен",
+    "bg": "Плевен"
+  },
+  {
+    "value": "BG315",
+    "en": "Ловеч",
+    "bg": "Ловеч"
+  },
+  {
+    "value": "BG321",
+    "en": "Велико Търново",
+    "bg": "Велико Търново"
+  },
+  {
+    "value": "BG322",
+    "en": "Габрово",
+    "bg": "Габрово"
+  },
+  {
+    "value": "BG323",
+    "en": "Русе",
+    "bg": "Русе"
+  },
+  {
+    "value": "BG324",
+    "en": "Разград",
+    "bg": "Разград"
+  },
+  {
+    "value": "BG325",
+    "en": "Силистра",
+    "bg": "Силистра"
+  },
+  {
+    "value": "BG331",
+    "en": "Варна",
+    "bg": "Варна"
+  },
+  {
+    "value": "BG332",
+    "en": "Добрич",
+    "bg": "Добрич"
+  },
+  {
+    "value": "BG333",
+    "en": "Шумен",
+    "bg": "Шумен"
+  },
+  {
+    "value": "BG334",
+    "en": "Търговище",
+    "bg": "Търговище"
+  },
+  {
+    "value": "BG341",
+    "en": "Бургас",
+    "bg": "Бургас"
+  },
+  {
+    "value": "BG342",
+    "en": "Сливен",
+    "bg": "Сливен"
+  },
+  {
+    "value": "BG343",
+    "en": "Ямбол",
+    "bg": "Ямбол"
+  },
+  {
+    "value": "BG344",
+    "en": "Стара Загора",
+    "bg": "Стара Загора"
+  },
+  {
+    "value": "BG411",
+    "en": "София (столица)",
+    "bg": "София (столица)"
+  },
+  {
+    "value": "BG412",
+    "en": "София",
+    "bg": "София"
+  },
+  {
+    "value": "BG413",
+    "en": "Благоевград",
+    "bg": "Благоевград"
+  },
+  {
+    "value": "BG414",
+    "en": "Перник",
+    "bg": "Перник"
+  },
+  {
+    "value": "BG415",
+    "en": "Кюстендил",
+    "bg": "Кюстендил"
+  },
+  {
+    "value": "BG421",
+    "en": "Пловдив",
+    "bg": "Пловдив"
+  },
+  {
+    "value": "BG422",
+    "en": "Хасково",
+    "bg": "Хасково"
+  },
+  {
+    "value": "BG423",
+    "en": "Пазарджик",
+    "bg": "Пазарджик"
+  },
+  {
+    "value": "BG424",
+    "en": "Смолян",
+    "bg": "Смолян"
+  },
+  {
+    "value": "BG425",
+    "en": "Кърджали",
+    "bg": "Кърджали"
+  },
+  {
+    "value": "BGZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "CH011",
+    "en": "Vaud",
+    "bg": "Vaud"
+  },
+  {
+    "value": "CH012",
+    "en": "Valais / Wallis",
+    "bg": "Valais / Wallis"
+  },
+  {
+    "value": "CH013",
+    "en": "Genève",
+    "bg": "Genève"
+  },
+  {
+    "value": "CH021",
+    "en": "Bern / Berne",
+    "bg": "Bern / Berne"
+  },
+  {
+    "value": "CH022",
+    "en": "Fribourg / Freiburg",
+    "bg": "Fribourg / Freiburg"
+  },
+  {
+    "value": "CH023",
+    "en": "Solothurn",
+    "bg": "Solothurn"
+  },
+  {
+    "value": "CH024",
+    "en": "Neuchâtel",
+    "bg": "Neuchâtel"
+  },
+  {
+    "value": "CH025",
+    "en": "Jura",
+    "bg": "Jura"
+  },
+  {
+    "value": "CH031",
+    "en": "Basel-Stadt",
+    "bg": "Basel-Stadt"
+  },
+  {
+    "value": "CH032",
+    "en": "Basel-Landschaft",
+    "bg": "Basel-Landschaft"
+  },
+  {
+    "value": "CH033",
+    "en": "Aargau",
+    "bg": "Aargau"
+  },
+  {
+    "value": "CH040",
+    "en": "Zürich",
+    "bg": "Zürich"
+  },
+  {
+    "value": "CH051",
+    "en": "Glarus",
+    "bg": "Glarus"
+  },
+  {
+    "value": "CH052",
+    "en": "Schaffhausen",
+    "bg": "Schaffhausen"
+  },
+  {
+    "value": "CH053",
+    "en": "Appenzell Ausserrhoden",
+    "bg": "Appenzell Ausserrhoden"
+  },
+  {
+    "value": "CH054",
+    "en": "Appenzell Innerrhoden",
+    "bg": "Appenzell Innerrhoden"
+  },
+  {
+    "value": "CH055",
+    "en": "St. Gallen",
+    "bg": "St. Gallen"
+  },
+  {
+    "value": "CH056",
+    "en": "Graubünden / Grigioni / Grischun",
+    "bg": "Graubünden / Grigioni / Grischun"
+  },
+  {
+    "value": "CH057",
+    "en": "Thurgau",
+    "bg": "Thurgau"
+  },
+  {
+    "value": "CH061",
+    "en": "Luzern",
+    "bg": "Luzern"
+  },
+  {
+    "value": "CH062",
+    "en": "Uri",
+    "bg": "Uri"
+  },
+  {
+    "value": "CH063",
+    "en": "Schwyz",
+    "bg": "Schwyz"
+  },
+  {
+    "value": "CH064",
+    "en": "Obwalden",
+    "bg": "Obwalden"
+  },
+  {
+    "value": "CH065",
+    "en": "Nidwalden",
+    "bg": "Nidwalden"
+  },
+  {
+    "value": "CH066",
+    "en": "Zug",
+    "bg": "Zug"
+  },
+  {
+    "value": "CH070",
+    "en": "Ticino",
+    "bg": "Ticino"
+  },
+  {
+    "value": "CHZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "CY000",
+    "en": "Κύπρος",
+    "bg": "Κύπρος"
+  },
+  {
+    "value": "CYZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "CZ010",
+    "en": "Hlavní město Praha",
+    "bg": "Hlavní město Praha"
+  },
+  {
+    "value": "CZ020",
+    "en": "Středočeský kraj",
+    "bg": "Středočeský kraj"
+  },
+  {
+    "value": "CZ031",
+    "en": "Jihočeský kraj",
+    "bg": "Jihočeský kraj"
+  },
+  {
+    "value": "CZ032",
+    "en": "Plzeňský kraj",
+    "bg": "Plzeňský kraj"
+  },
+  {
+    "value": "CZ041",
+    "en": "Karlovarský kraj",
+    "bg": "Karlovarský kraj"
+  },
+  {
+    "value": "CZ042",
+    "en": "Ústecký kraj",
+    "bg": "Ústecký kraj"
+  },
+  {
+    "value": "CZ051",
+    "en": "Liberecký kraj",
+    "bg": "Liberecký kraj"
+  },
+  {
+    "value": "CZ052",
+    "en": "Královéhradecký kraj",
+    "bg": "Královéhradecký kraj"
+  },
+  {
+    "value": "CZ053",
+    "en": "Pardubický kraj",
+    "bg": "Pardubický kraj"
+  },
+  {
+    "value": "CZ063",
+    "en": "Kraj Vysočina",
+    "bg": "Kraj Vysočina"
+  },
+  {
+    "value": "CZ064",
+    "en": "Jihomoravský kraj",
+    "bg": "Jihomoravský kraj"
+  },
+  {
+    "value": "CZ071",
+    "en": "Olomoucký kraj",
+    "bg": "Olomoucký kraj"
+  },
+  {
+    "value": "CZ072",
+    "en": "Zlínský kraj",
+    "bg": "Zlínský kraj"
+  },
+  {
+    "value": "CZ080",
+    "en": "Moravskoslezský kraj",
+    "bg": "Moravskoslezský kraj"
+  },
+  {
+    "value": "CZZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "DE111",
+    "en": "Stuttgart, Stadtkreis",
+    "bg": "Stuttgart, Stadtkreis"
+  },
+  {
+    "value": "DE112",
+    "en": "Böblingen",
+    "bg": "Böblingen"
+  },
+  {
+    "value": "DE113",
+    "en": "Esslingen",
+    "bg": "Esslingen"
+  },
+  {
+    "value": "DE114",
+    "en": "Göppingen",
+    "bg": "Göppingen"
+  },
+  {
+    "value": "DE115",
+    "en": "Ludwigsburg",
+    "bg": "Ludwigsburg"
+  },
+  {
+    "value": "DE116",
+    "en": "Rems-Murr-Kreis",
+    "bg": "Rems-Murr-Kreis"
+  },
+  {
+    "value": "DE117",
+    "en": "Heilbronn, Stadtkreis",
+    "bg": "Heilbronn, Stadtkreis"
+  },
+  {
+    "value": "DE118",
+    "en": "Heilbronn, Landkreis",
+    "bg": "Heilbronn, Landkreis"
+  },
+  {
+    "value": "DE119",
+    "en": "Hohenlohekreis",
+    "bg": "Hohenlohekreis"
+  },
+  {
+    "value": "DE11A",
+    "en": "Schwäbisch Hall",
+    "bg": "Schwäbisch Hall"
+  },
+  {
+    "value": "DE11B",
+    "en": "Main-Tauber-Kreis",
+    "bg": "Main-Tauber-Kreis"
+  },
+  {
+    "value": "DE11C",
+    "en": "Heidenheim",
+    "bg": "Heidenheim"
+  },
+  {
+    "value": "DE11D",
+    "en": "Ostalbkreis",
+    "bg": "Ostalbkreis"
+  },
+  {
+    "value": "DE121",
+    "en": "Baden-Baden, Stadtkreis",
+    "bg": "Baden-Baden, Stadtkreis"
+  },
+  {
+    "value": "DE122",
+    "en": "Karlsruhe, Stadtkreis",
+    "bg": "Karlsruhe, Stadtkreis"
+  },
+  {
+    "value": "DE123",
+    "en": "Karlsruhe, Landkreis",
+    "bg": "Karlsruhe, Landkreis"
+  },
+  {
+    "value": "DE124",
+    "en": "Rastatt",
+    "bg": "Rastatt"
+  },
+  {
+    "value": "DE125",
+    "en": "Heidelberg, Stadtkreis",
+    "bg": "Heidelberg, Stadtkreis"
+  },
+  {
+    "value": "DE126",
+    "en": "Mannheim, Stadtkreis",
+    "bg": "Mannheim, Stadtkreis"
+  },
+  {
+    "value": "DE127",
+    "en": "Neckar-Odenwald-Kreis",
+    "bg": "Neckar-Odenwald-Kreis"
+  },
+  {
+    "value": "DE128",
+    "en": "Rhein-Neckar-Kreis",
+    "bg": "Rhein-Neckar-Kreis"
+  },
+  {
+    "value": "DE129",
+    "en": "Pforzheim, Stadtkreis",
+    "bg": "Pforzheim, Stadtkreis"
+  },
+  {
+    "value": "DE12A",
+    "en": "Calw",
+    "bg": "Calw"
+  },
+  {
+    "value": "DE12B",
+    "en": "Enzkreis",
+    "bg": "Enzkreis"
+  },
+  {
+    "value": "DE12C",
+    "en": "Freudenstadt",
+    "bg": "Freudenstadt"
+  },
+  {
+    "value": "DE131",
+    "en": "Freiburg im Breisgau, Stadtkreis",
+    "bg": "Freiburg im Breisgau, Stadtkreis"
+  },
+  {
+    "value": "DE132",
+    "en": "Breisgau-Hochschwarzwald",
+    "bg": "Breisgau-Hochschwarzwald"
+  },
+  {
+    "value": "DE133",
+    "en": "Emmendingen",
+    "bg": "Emmendingen"
+  },
+  {
+    "value": "DE134",
+    "en": "Ortenaukreis",
+    "bg": "Ortenaukreis"
+  },
+  {
+    "value": "DE135",
+    "en": "Rottweil",
+    "bg": "Rottweil"
+  },
+  {
+    "value": "DE136",
+    "en": "Schwarzwald-Baar-Kreis",
+    "bg": "Schwarzwald-Baar-Kreis"
+  },
+  {
+    "value": "DE137",
+    "en": "Tuttlingen",
+    "bg": "Tuttlingen"
+  },
+  {
+    "value": "DE138",
+    "en": "Konstanz",
+    "bg": "Konstanz"
+  },
+  {
+    "value": "DE139",
+    "en": "Lörrach",
+    "bg": "Lörrach"
+  },
+  {
+    "value": "DE13A",
+    "en": "Waldshut",
+    "bg": "Waldshut"
+  },
+  {
+    "value": "DE141",
+    "en": "Reutlingen",
+    "bg": "Reutlingen"
+  },
+  {
+    "value": "DE142",
+    "en": "Tübingen, Landkreis",
+    "bg": "Tübingen, Landkreis"
+  },
+  {
+    "value": "DE143",
+    "en": "Zollernalbkreis",
+    "bg": "Zollernalbkreis"
+  },
+  {
+    "value": "DE144",
+    "en": "Ulm, Stadtkreis",
+    "bg": "Ulm, Stadtkreis"
+  },
+  {
+    "value": "DE145",
+    "en": "Alb-Donau-Kreis",
+    "bg": "Alb-Donau-Kreis"
+  },
+  {
+    "value": "DE146",
+    "en": "Biberach",
+    "bg": "Biberach"
+  },
+  {
+    "value": "DE147",
+    "en": "Bodenseekreis",
+    "bg": "Bodenseekreis"
+  },
+  {
+    "value": "DE148",
+    "en": "Ravensburg",
+    "bg": "Ravensburg"
+  },
+  {
+    "value": "DE149",
+    "en": "Sigmaringen",
+    "bg": "Sigmaringen"
+  },
+  {
+    "value": "DE211",
+    "en": "Ingolstadt, Kreisfreie Stadt",
+    "bg": "Ingolstadt, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE212",
+    "en": "München, Kreisfreie Stadt",
+    "bg": "München, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE213",
+    "en": "Rosenheim, Kreisfreie Stadt",
+    "bg": "Rosenheim, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE214",
+    "en": "Altötting",
+    "bg": "Altötting"
+  },
+  {
+    "value": "DE215",
+    "en": "Berchtesgadener Land",
+    "bg": "Berchtesgadener Land"
+  },
+  {
+    "value": "DE216",
+    "en": "Bad Tölz-Wolfratshausen",
+    "bg": "Bad Tölz-Wolfratshausen"
+  },
+  {
+    "value": "DE217",
+    "en": "Dachau",
+    "bg": "Dachau"
+  },
+  {
+    "value": "DE218",
+    "en": "Ebersberg",
+    "bg": "Ebersberg"
+  },
+  {
+    "value": "DE219",
+    "en": "Eichstätt",
+    "bg": "Eichstätt"
+  },
+  {
+    "value": "DE21A",
+    "en": "Erding",
+    "bg": "Erding"
+  },
+  {
+    "value": "DE21B",
+    "en": "Freising",
+    "bg": "Freising"
+  },
+  {
+    "value": "DE21C",
+    "en": "Fürstenfeldbruck",
+    "bg": "Fürstenfeldbruck"
+  },
+  {
+    "value": "DE21D",
+    "en": "Garmisch-Partenkirchen",
+    "bg": "Garmisch-Partenkirchen"
+  },
+  {
+    "value": "DE21E",
+    "en": "Landsberg am Lech",
+    "bg": "Landsberg am Lech"
+  },
+  {
+    "value": "DE21F",
+    "en": "Miesbach",
+    "bg": "Miesbach"
+  },
+  {
+    "value": "DE21G",
+    "en": "Mühldorf a. Inn",
+    "bg": "Mühldorf a. Inn"
+  },
+  {
+    "value": "DE21H",
+    "en": "München, Landkreis",
+    "bg": "München, Landkreis"
+  },
+  {
+    "value": "DE21I",
+    "en": "Neuburg-Schrobenhausen",
+    "bg": "Neuburg-Schrobenhausen"
+  },
+  {
+    "value": "DE21J",
+    "en": "Pfaffenhofen a. d. Ilm",
+    "bg": "Pfaffenhofen a. d. Ilm"
+  },
+  {
+    "value": "DE21K",
+    "en": "Rosenheim, Landkreis",
+    "bg": "Rosenheim, Landkreis"
+  },
+  {
+    "value": "DE21L",
+    "en": "Starnberg",
+    "bg": "Starnberg"
+  },
+  {
+    "value": "DE21M",
+    "en": "Traunstein",
+    "bg": "Traunstein"
+  },
+  {
+    "value": "DE21N",
+    "en": "Weilheim-Schongau",
+    "bg": "Weilheim-Schongau"
+  },
+  {
+    "value": "DE221",
+    "en": "Landshut, Kreisfreie Stadt",
+    "bg": "Landshut, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE222",
+    "en": "Passau, Kreisfreie Stadt",
+    "bg": "Passau, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE223",
+    "en": "Straubing, Kreisfreie Stadt",
+    "bg": "Straubing, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE224",
+    "en": "Deggendorf",
+    "bg": "Deggendorf"
+  },
+  {
+    "value": "DE225",
+    "en": "Freyung-Grafenau",
+    "bg": "Freyung-Grafenau"
+  },
+  {
+    "value": "DE226",
+    "en": "Kelheim",
+    "bg": "Kelheim"
+  },
+  {
+    "value": "DE227",
+    "en": "Landshut, Landkreis",
+    "bg": "Landshut, Landkreis"
+  },
+  {
+    "value": "DE228",
+    "en": "Passau, Landkreis",
+    "bg": "Passau, Landkreis"
+  },
+  {
+    "value": "DE229",
+    "en": "Regen",
+    "bg": "Regen"
+  },
+  {
+    "value": "DE22A",
+    "en": "Rottal-Inn",
+    "bg": "Rottal-Inn"
+  },
+  {
+    "value": "DE22B",
+    "en": "Straubing-Bogen",
+    "bg": "Straubing-Bogen"
+  },
+  {
+    "value": "DE22C",
+    "en": "Dingolfing-Landau",
+    "bg": "Dingolfing-Landau"
+  },
+  {
+    "value": "DE231",
+    "en": "Amberg, Kreisfreie Stadt",
+    "bg": "Amberg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE232",
+    "en": "Regensburg, Kreisfreie Stadt",
+    "bg": "Regensburg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE233",
+    "en": "Weiden i. d. Opf, Kreisfreie Stadt",
+    "bg": "Weiden i. d. Opf, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE234",
+    "en": "Amberg-Sulzbach",
+    "bg": "Amberg-Sulzbach"
+  },
+  {
+    "value": "DE235",
+    "en": "Cham",
+    "bg": "Cham"
+  },
+  {
+    "value": "DE236",
+    "en": "Neumarkt i. d. OPf.",
+    "bg": "Neumarkt i. d. OPf."
+  },
+  {
+    "value": "DE237",
+    "en": "Neustadt a. d. Waldnaab",
+    "bg": "Neustadt a. d. Waldnaab"
+  },
+  {
+    "value": "DE238",
+    "en": "Regensburg, Landkreis",
+    "bg": "Regensburg, Landkreis"
+  },
+  {
+    "value": "DE239",
+    "en": "Schwandorf",
+    "bg": "Schwandorf"
+  },
+  {
+    "value": "DE23A",
+    "en": "Tirschenreuth",
+    "bg": "Tirschenreuth"
+  },
+  {
+    "value": "DE241",
+    "en": "Bamberg, Kreisfreie Stadt",
+    "bg": "Bamberg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE242",
+    "en": "Bayreuth, Kreisfreie Stadt",
+    "bg": "Bayreuth, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE243",
+    "en": "Coburg, Kreisfreie Stadt",
+    "bg": "Coburg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE244",
+    "en": "Hof, Kreisfreie Stadt",
+    "bg": "Hof, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE245",
+    "en": "Bamberg, Landkreis",
+    "bg": "Bamberg, Landkreis"
+  },
+  {
+    "value": "DE246",
+    "en": "Bayreuth, Landkreis",
+    "bg": "Bayreuth, Landkreis"
+  },
+  {
+    "value": "DE247",
+    "en": "Coburg, Landkreis",
+    "bg": "Coburg, Landkreis"
+  },
+  {
+    "value": "DE248",
+    "en": "Forchheim",
+    "bg": "Forchheim"
+  },
+  {
+    "value": "DE249",
+    "en": "Hof, Landkreis",
+    "bg": "Hof, Landkreis"
+  },
+  {
+    "value": "DE24A",
+    "en": "Kronach",
+    "bg": "Kronach"
+  },
+  {
+    "value": "DE24B",
+    "en": "Kulmbach",
+    "bg": "Kulmbach"
+  },
+  {
+    "value": "DE24C",
+    "en": "Lichtenfels",
+    "bg": "Lichtenfels"
+  },
+  {
+    "value": "DE24D",
+    "en": "Wunsiedel i. Fichtelgebirge",
+    "bg": "Wunsiedel i. Fichtelgebirge"
+  },
+  {
+    "value": "DE251",
+    "en": "Ansbach, Kreisfreie Stadt",
+    "bg": "Ansbach, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE252",
+    "en": "Erlangen, Kreisfreie Stadt",
+    "bg": "Erlangen, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE253",
+    "en": "Fürth, Kreisfreie Stadt",
+    "bg": "Fürth, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE254",
+    "en": "Nürnberg, Kreisfreie Stadt",
+    "bg": "Nürnberg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE255",
+    "en": "Schwabach, Kreisfreie Stadt",
+    "bg": "Schwabach, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE256",
+    "en": "Ansbach, Landkreis",
+    "bg": "Ansbach, Landkreis"
+  },
+  {
+    "value": "DE257",
+    "en": "Erlangen-Höchstadt",
+    "bg": "Erlangen-Höchstadt"
+  },
+  {
+    "value": "DE258",
+    "en": "Fürth, Landkreis",
+    "bg": "Fürth, Landkreis"
+  },
+  {
+    "value": "DE259",
+    "en": "Nürnberger Land",
+    "bg": "Nürnberger Land"
+  },
+  {
+    "value": "DE25A",
+    "en": "Neustadt a. d. Aisch-Bad Windsheim",
+    "bg": "Neustadt a. d. Aisch-Bad Windsheim"
+  },
+  {
+    "value": "DE25B",
+    "en": "Roth",
+    "bg": "Roth"
+  },
+  {
+    "value": "DE25C",
+    "en": "Weißenburg-Gunzenhausen",
+    "bg": "Weißenburg-Gunzenhausen"
+  },
+  {
+    "value": "DE261",
+    "en": "Aschaffenburg, Kreisfreie Stadt",
+    "bg": "Aschaffenburg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE262",
+    "en": "Schweinfurt, Kreisfreie Stadt",
+    "bg": "Schweinfurt, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE263",
+    "en": "Würzburg, Kreisfreie Stadt",
+    "bg": "Würzburg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE264",
+    "en": "Aschaffenburg, Landkreis",
+    "bg": "Aschaffenburg, Landkreis"
+  },
+  {
+    "value": "DE265",
+    "en": "Bad Kissingen",
+    "bg": "Bad Kissingen"
+  },
+  {
+    "value": "DE266",
+    "en": "Rhön-Grabfeld",
+    "bg": "Rhön-Grabfeld"
+  },
+  {
+    "value": "DE267",
+    "en": "Haßberge",
+    "bg": "Haßberge"
+  },
+  {
+    "value": "DE268",
+    "en": "Kitzingen",
+    "bg": "Kitzingen"
+  },
+  {
+    "value": "DE269",
+    "en": "Miltenberg",
+    "bg": "Miltenberg"
+  },
+  {
+    "value": "DE26A",
+    "en": "Main-Spessart",
+    "bg": "Main-Spessart"
+  },
+  {
+    "value": "DE26B",
+    "en": "Schweinfurt, Landkreis",
+    "bg": "Schweinfurt, Landkreis"
+  },
+  {
+    "value": "DE26C",
+    "en": "Würzburg, Landkreis",
+    "bg": "Würzburg, Landkreis"
+  },
+  {
+    "value": "DE271",
+    "en": "Augsburg, Kreisfreie Stadt",
+    "bg": "Augsburg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE272",
+    "en": "Kaufbeuren, Kreisfreie Stadt",
+    "bg": "Kaufbeuren, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE273",
+    "en": "Kempten (Allgäu), Kreisfreie Stadt",
+    "bg": "Kempten (Allgäu), Kreisfreie Stadt"
+  },
+  {
+    "value": "DE274",
+    "en": "Memmingen, Kreisfreie Stadt",
+    "bg": "Memmingen, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE275",
+    "en": "Aichach-Friedberg",
+    "bg": "Aichach-Friedberg"
+  },
+  {
+    "value": "DE276",
+    "en": "Augsburg, Landkreis",
+    "bg": "Augsburg, Landkreis"
+  },
+  {
+    "value": "DE277",
+    "en": "Dillingen a.d. Donau",
+    "bg": "Dillingen a.d. Donau"
+  },
+  {
+    "value": "DE278",
+    "en": "Günzburg",
+    "bg": "Günzburg"
+  },
+  {
+    "value": "DE279",
+    "en": "Neu-Ulm",
+    "bg": "Neu-Ulm"
+  },
+  {
+    "value": "DE27A",
+    "en": "Lindau (Bodensee)",
+    "bg": "Lindau (Bodensee)"
+  },
+  {
+    "value": "DE27B",
+    "en": "Ostallgäu",
+    "bg": "Ostallgäu"
+  },
+  {
+    "value": "DE27C",
+    "en": "Unterallgäu",
+    "bg": "Unterallgäu"
+  },
+  {
+    "value": "DE27D",
+    "en": "Donau-Ries",
+    "bg": "Donau-Ries"
+  },
+  {
+    "value": "DE27E",
+    "en": "Oberallgäu",
+    "bg": "Oberallgäu"
+  },
+  {
+    "value": "DE300",
+    "en": "Berlin",
+    "bg": "Berlin"
+  },
+  {
+    "value": "DE401",
+    "en": "Brandenburg an der Havel, Kreisfreie Stadt",
+    "bg": "Brandenburg an der Havel, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE402",
+    "en": "Cottbus, Kreisfreie Stadt",
+    "bg": "Cottbus, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE403",
+    "en": "Frankfurt (Oder), Kreisfreie Stadt",
+    "bg": "Frankfurt (Oder), Kreisfreie Stadt"
+  },
+  {
+    "value": "DE404",
+    "en": "Potsdam, Kreisfreie Stadt",
+    "bg": "Potsdam, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE405",
+    "en": "Barnim",
+    "bg": "Barnim"
+  },
+  {
+    "value": "DE406",
+    "en": "Dahme-Spreewald",
+    "bg": "Dahme-Spreewald"
+  },
+  {
+    "value": "DE407",
+    "en": "Elbe-Elster",
+    "bg": "Elbe-Elster"
+  },
+  {
+    "value": "DE408",
+    "en": "Havelland",
+    "bg": "Havelland"
+  },
+  {
+    "value": "DE409",
+    "en": "Märkisch-Oderland",
+    "bg": "Märkisch-Oderland"
+  },
+  {
+    "value": "DE40A",
+    "en": "Oberhavel",
+    "bg": "Oberhavel"
+  },
+  {
+    "value": "DE40B",
+    "en": "Oberspreewald-Lausitz",
+    "bg": "Oberspreewald-Lausitz"
+  },
+  {
+    "value": "DE40C",
+    "en": "Oder-Spree",
+    "bg": "Oder-Spree"
+  },
+  {
+    "value": "DE40D",
+    "en": "Ostprignitz-Ruppin",
+    "bg": "Ostprignitz-Ruppin"
+  },
+  {
+    "value": "DE40E",
+    "en": "Potsdam-Mittelmark",
+    "bg": "Potsdam-Mittelmark"
+  },
+  {
+    "value": "DE40F",
+    "en": "Prignitz",
+    "bg": "Prignitz"
+  },
+  {
+    "value": "DE40G",
+    "en": "Spree-Neiße",
+    "bg": "Spree-Neiße"
+  },
+  {
+    "value": "DE40H",
+    "en": "Teltow-Fläming",
+    "bg": "Teltow-Fläming"
+  },
+  {
+    "value": "DE40I",
+    "en": "Uckermark",
+    "bg": "Uckermark"
+  },
+  {
+    "value": "DE501",
+    "en": "Bremen, Kreisfreie Stadt",
+    "bg": "Bremen, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE502",
+    "en": "Bremerhaven, Kreisfreie Stadt",
+    "bg": "Bremerhaven, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE600",
+    "en": "Hamburg",
+    "bg": "Hamburg"
+  },
+  {
+    "value": "DE711",
+    "en": "Darmstadt, Kreisfreie Stadt",
+    "bg": "Darmstadt, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE712",
+    "en": "Frankfurt am Main, Kreisfreie Stadt",
+    "bg": "Frankfurt am Main, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE713",
+    "en": "Offenbach am Main, Kreisfreie Stadt",
+    "bg": "Offenbach am Main, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE714",
+    "en": "Wiesbaden, Kreisfreie Stadt",
+    "bg": "Wiesbaden, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE715",
+    "en": "Bergstraße",
+    "bg": "Bergstraße"
+  },
+  {
+    "value": "DE716",
+    "en": "Darmstadt-Dieburg",
+    "bg": "Darmstadt-Dieburg"
+  },
+  {
+    "value": "DE717",
+    "en": "Groß-Gerau",
+    "bg": "Groß-Gerau"
+  },
+  {
+    "value": "DE718",
+    "en": "Hochtaunuskreis",
+    "bg": "Hochtaunuskreis"
+  },
+  {
+    "value": "DE719",
+    "en": "Main-Kinzig-Kreis",
+    "bg": "Main-Kinzig-Kreis"
+  },
+  {
+    "value": "DE71A",
+    "en": "Main-Taunus-Kreis",
+    "bg": "Main-Taunus-Kreis"
+  },
+  {
+    "value": "DE71B",
+    "en": "Odenwaldkreis",
+    "bg": "Odenwaldkreis"
+  },
+  {
+    "value": "DE71C",
+    "en": "Offenbach, Landkreis",
+    "bg": "Offenbach, Landkreis"
+  },
+  {
+    "value": "DE71D",
+    "en": "Rheingau-Taunus-Kreis",
+    "bg": "Rheingau-Taunus-Kreis"
+  },
+  {
+    "value": "DE71E",
+    "en": "Wetteraukreis",
+    "bg": "Wetteraukreis"
+  },
+  {
+    "value": "DE721",
+    "en": "Gießen, Landkreis",
+    "bg": "Gießen, Landkreis"
+  },
+  {
+    "value": "DE722",
+    "en": "Lahn-Dill-Kreis",
+    "bg": "Lahn-Dill-Kreis"
+  },
+  {
+    "value": "DE723",
+    "en": "Limburg-Weilburg",
+    "bg": "Limburg-Weilburg"
+  },
+  {
+    "value": "DE724",
+    "en": "Marburg-Biedenkopf",
+    "bg": "Marburg-Biedenkopf"
+  },
+  {
+    "value": "DE725",
+    "en": "Vogelsbergkreis",
+    "bg": "Vogelsbergkreis"
+  },
+  {
+    "value": "DE731",
+    "en": "Kassel, Kreisfreie Stadt",
+    "bg": "Kassel, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE732",
+    "en": "Fulda",
+    "bg": "Fulda"
+  },
+  {
+    "value": "DE733",
+    "en": "Hersfeld-Rotenburg",
+    "bg": "Hersfeld-Rotenburg"
+  },
+  {
+    "value": "DE734",
+    "en": "Kassel, Landkreis",
+    "bg": "Kassel, Landkreis"
+  },
+  {
+    "value": "DE735",
+    "en": "Schwalm-Eder-Kreis",
+    "bg": "Schwalm-Eder-Kreis"
+  },
+  {
+    "value": "DE736",
+    "en": "Waldeck-Frankenberg",
+    "bg": "Waldeck-Frankenberg"
+  },
+  {
+    "value": "DE737",
+    "en": "Werra-Meißner-Kreis",
+    "bg": "Werra-Meißner-Kreis"
+  },
+  {
+    "value": "DE803",
+    "en": "Rostock, Kreisfreie Stadt",
+    "bg": "Rostock, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE804",
+    "en": "Schwerin, Kreisfreie Stadt",
+    "bg": "Schwerin, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE80J",
+    "en": "Mecklenburgische Seenplatte",
+    "bg": "Mecklenburgische Seenplatte"
+  },
+  {
+    "value": "DE80K",
+    "en": "Landkreis Rostock",
+    "bg": "Landkreis Rostock"
+  },
+  {
+    "value": "DE80L",
+    "en": "Vorpommern-Rügen",
+    "bg": "Vorpommern-Rügen"
+  },
+  {
+    "value": "DE80M",
+    "en": "Nordwestmecklenburg",
+    "bg": "Nordwestmecklenburg"
+  },
+  {
+    "value": "DE80N",
+    "en": "Vorpommern-Greifswald",
+    "bg": "Vorpommern-Greifswald"
+  },
+  {
+    "value": "DE80O",
+    "en": "Ludwigslust-Parchim",
+    "bg": "Ludwigslust-Parchim"
+  },
+  {
+    "value": "DE911",
+    "en": "Braunschweig, Kreisfreie Stadt",
+    "bg": "Braunschweig, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE912",
+    "en": "Salzgitter, Kreisfreie Stadt",
+    "bg": "Salzgitter, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE913",
+    "en": "Wolfsburg, Kreisfreie Stadt",
+    "bg": "Wolfsburg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE914",
+    "en": "Gifhorn",
+    "bg": "Gifhorn"
+  },
+  {
+    "value": "DE916",
+    "en": "Goslar",
+    "bg": "Goslar"
+  },
+  {
+    "value": "DE917",
+    "en": "Helmstedt",
+    "bg": "Helmstedt"
+  },
+  {
+    "value": "DE918",
+    "en": "Northeim",
+    "bg": "Northeim"
+  },
+  {
+    "value": "DE91A",
+    "en": "Peine",
+    "bg": "Peine"
+  },
+  {
+    "value": "DE91B",
+    "en": "Wolfenbüttel",
+    "bg": "Wolfenbüttel"
+  },
+  {
+    "value": "DE91C",
+    "en": "Göttingen",
+    "bg": "Göttingen"
+  },
+  {
+    "value": "DE922",
+    "en": "Diepholz",
+    "bg": "Diepholz"
+  },
+  {
+    "value": "DE923",
+    "en": "Hameln-Pyrmont",
+    "bg": "Hameln-Pyrmont"
+  },
+  {
+    "value": "DE925",
+    "en": "Hildesheim",
+    "bg": "Hildesheim"
+  },
+  {
+    "value": "DE926",
+    "en": "Holzminden",
+    "bg": "Holzminden"
+  },
+  {
+    "value": "DE927",
+    "en": "Nienburg (Weser)",
+    "bg": "Nienburg (Weser)"
+  },
+  {
+    "value": "DE928",
+    "en": "Schaumburg",
+    "bg": "Schaumburg"
+  },
+  {
+    "value": "DE929",
+    "en": "Region Hannover",
+    "bg": "Region Hannover"
+  },
+  {
+    "value": "DE931",
+    "en": "Celle",
+    "bg": "Celle"
+  },
+  {
+    "value": "DE932",
+    "en": "Cuxhaven",
+    "bg": "Cuxhaven"
+  },
+  {
+    "value": "DE933",
+    "en": "Harburg",
+    "bg": "Harburg"
+  },
+  {
+    "value": "DE934",
+    "en": "Lüchow-Dannenberg",
+    "bg": "Lüchow-Dannenberg"
+  },
+  {
+    "value": "DE935",
+    "en": "Lüneburg, Landkreis",
+    "bg": "Lüneburg, Landkreis"
+  },
+  {
+    "value": "DE936",
+    "en": "Osterholz",
+    "bg": "Osterholz"
+  },
+  {
+    "value": "DE937",
+    "en": "Rotenburg (Wümme)",
+    "bg": "Rotenburg (Wümme)"
+  },
+  {
+    "value": "DE938",
+    "en": "Heidekreis",
+    "bg": "Heidekreis"
+  },
+  {
+    "value": "DE939",
+    "en": "Stade",
+    "bg": "Stade"
+  },
+  {
+    "value": "DE93A",
+    "en": "Uelzen",
+    "bg": "Uelzen"
+  },
+  {
+    "value": "DE93B",
+    "en": "Verden",
+    "bg": "Verden"
+  },
+  {
+    "value": "DE941",
+    "en": "Delmenhorst, Kreisfreie Stadt",
+    "bg": "Delmenhorst, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE942",
+    "en": "Emden, Kreisfreie Stadt",
+    "bg": "Emden, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE943",
+    "en": "Oldenburg (Oldenburg), Kreisfreie Stadt",
+    "bg": "Oldenburg (Oldenburg), Kreisfreie Stadt"
+  },
+  {
+    "value": "DE944",
+    "en": "Osnabrück, Kreisfreie Stadt",
+    "bg": "Osnabrück, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE945",
+    "en": "Wilhelmshaven, Kreisfreie Stadt",
+    "bg": "Wilhelmshaven, Kreisfreie Stadt"
+  },
+  {
+    "value": "DE946",
+    "en": "Ammerland",
+    "bg": "Ammerland"
+  },
+  {
+    "value": "DE947",
+    "en": "Aurich",
+    "bg": "Aurich"
+  },
+  {
+    "value": "DE948",
+    "en": "Cloppenburg",
+    "bg": "Cloppenburg"
+  },
+  {
+    "value": "DE949",
+    "en": "Emsland",
+    "bg": "Emsland"
+  },
+  {
+    "value": "DE94A",
+    "en": "Friesland (DE)",
+    "bg": "Friesland (DE)"
+  },
+  {
+    "value": "DE94B",
+    "en": "Grafschaft Bentheim",
+    "bg": "Grafschaft Bentheim"
+  },
+  {
+    "value": "DE94C",
+    "en": "Leer",
+    "bg": "Leer"
+  },
+  {
+    "value": "DE94D",
+    "en": "Oldenburg, Landkreis",
+    "bg": "Oldenburg, Landkreis"
+  },
+  {
+    "value": "DE94E",
+    "en": "Osnabrück, Landkreis",
+    "bg": "Osnabrück, Landkreis"
+  },
+  {
+    "value": "DE94F",
+    "en": "Vechta",
+    "bg": "Vechta"
+  },
+  {
+    "value": "DE94G",
+    "en": "Wesermarsch",
+    "bg": "Wesermarsch"
+  },
+  {
+    "value": "DE94H",
+    "en": "Wittmund",
+    "bg": "Wittmund"
+  },
+  {
+    "value": "DEA11",
+    "en": "Düsseldorf, Kreisfreie Stadt",
+    "bg": "Düsseldorf, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA12",
+    "en": "Duisburg, Kreisfreie Stadt",
+    "bg": "Duisburg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA13",
+    "en": "Essen, Kreisfreie Stadt",
+    "bg": "Essen, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA14",
+    "en": "Krefeld, Kreisfreie Stadt",
+    "bg": "Krefeld, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA15",
+    "en": "Mönchengladbach, Kreisfreie Stadt",
+    "bg": "Mönchengladbach, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA16",
+    "en": "Mülheim an der Ruhr, Kreisfreie Stadt",
+    "bg": "Mülheim an der Ruhr, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA17",
+    "en": "Oberhausen, Kreisfreie Stadt",
+    "bg": "Oberhausen, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA18",
+    "en": "Remscheid, Kreisfreie Stadt",
+    "bg": "Remscheid, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA19",
+    "en": "Solingen, Kreisfreie Stadt",
+    "bg": "Solingen, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA1A",
+    "en": "Wuppertal, Kreisfreie Stadt",
+    "bg": "Wuppertal, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA1B",
+    "en": "Kleve",
+    "bg": "Kleve"
+  },
+  {
+    "value": "DEA1C",
+    "en": "Mettmann",
+    "bg": "Mettmann"
+  },
+  {
+    "value": "DEA1D",
+    "en": "Rhein-Kreis Neuss",
+    "bg": "Rhein-Kreis Neuss"
+  },
+  {
+    "value": "DEA1E",
+    "en": "Viersen",
+    "bg": "Viersen"
+  },
+  {
+    "value": "DEA1F",
+    "en": "Wesel",
+    "bg": "Wesel"
+  },
+  {
+    "value": "DEA22",
+    "en": "Bonn, Kreisfreie Stadt",
+    "bg": "Bonn, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA23",
+    "en": "Köln, Kreisfreie Stadt",
+    "bg": "Köln, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA24",
+    "en": "Leverkusen, Kreisfreie Stadt",
+    "bg": "Leverkusen, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA26",
+    "en": "Düren",
+    "bg": "Düren"
+  },
+  {
+    "value": "DEA27",
+    "en": "Rhein-Erft-Kreis",
+    "bg": "Rhein-Erft-Kreis"
+  },
+  {
+    "value": "DEA28",
+    "en": "Euskirchen",
+    "bg": "Euskirchen"
+  },
+  {
+    "value": "DEA29",
+    "en": "Heinsberg",
+    "bg": "Heinsberg"
+  },
+  {
+    "value": "DEA2A",
+    "en": "Oberbergischer Kreis",
+    "bg": "Oberbergischer Kreis"
+  },
+  {
+    "value": "DEA2B",
+    "en": "Rheinisch-Bergischer Kreis",
+    "bg": "Rheinisch-Bergischer Kreis"
+  },
+  {
+    "value": "DEA2C",
+    "en": "Rhein-Sieg-Kreis",
+    "bg": "Rhein-Sieg-Kreis"
+  },
+  {
+    "value": "DEA2D",
+    "en": "Städteregion Aachen",
+    "bg": "Städteregion Aachen"
+  },
+  {
+    "value": "DEA31",
+    "en": "Bottrop, Kreisfreie Stadt",
+    "bg": "Bottrop, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA32",
+    "en": "Gelsenkirchen, Kreisfreie Stadt",
+    "bg": "Gelsenkirchen, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA33",
+    "en": "Münster, Kreisfreie Stadt",
+    "bg": "Münster, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA34",
+    "en": "Borken",
+    "bg": "Borken"
+  },
+  {
+    "value": "DEA35",
+    "en": "Coesfeld",
+    "bg": "Coesfeld"
+  },
+  {
+    "value": "DEA36",
+    "en": "Recklinghausen",
+    "bg": "Recklinghausen"
+  },
+  {
+    "value": "DEA37",
+    "en": "Steinfurt",
+    "bg": "Steinfurt"
+  },
+  {
+    "value": "DEA38",
+    "en": "Warendorf",
+    "bg": "Warendorf"
+  },
+  {
+    "value": "DEA41",
+    "en": "Bielefeld, Kreisfreie Stadt",
+    "bg": "Bielefeld, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA42",
+    "en": "Gütersloh",
+    "bg": "Gütersloh"
+  },
+  {
+    "value": "DEA43",
+    "en": "Herford",
+    "bg": "Herford"
+  },
+  {
+    "value": "DEA44",
+    "en": "Höxter",
+    "bg": "Höxter"
+  },
+  {
+    "value": "DEA45",
+    "en": "Lippe",
+    "bg": "Lippe"
+  },
+  {
+    "value": "DEA46",
+    "en": "Minden-Lübbecke",
+    "bg": "Minden-Lübbecke"
+  },
+  {
+    "value": "DEA47",
+    "en": "Paderborn",
+    "bg": "Paderborn"
+  },
+  {
+    "value": "DEA51",
+    "en": "Bochum, Kreisfreie Stadt",
+    "bg": "Bochum, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA52",
+    "en": "Dortmund, Kreisfreie Stadt",
+    "bg": "Dortmund, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA53",
+    "en": "Hagen, Kreisfreie Stadt",
+    "bg": "Hagen, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA54",
+    "en": "Hamm, Kreisfreie Stadt",
+    "bg": "Hamm, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA55",
+    "en": "Herne, Kreisfreie Stadt",
+    "bg": "Herne, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEA56",
+    "en": "Ennepe-Ruhr-Kreis",
+    "bg": "Ennepe-Ruhr-Kreis"
+  },
+  {
+    "value": "DEA57",
+    "en": "Hochsauerlandkreis",
+    "bg": "Hochsauerlandkreis"
+  },
+  {
+    "value": "DEA58",
+    "en": "Märkischer Kreis",
+    "bg": "Märkischer Kreis"
+  },
+  {
+    "value": "DEA59",
+    "en": "Olpe",
+    "bg": "Olpe"
+  },
+  {
+    "value": "DEA5A",
+    "en": "Siegen-Wittgenstein",
+    "bg": "Siegen-Wittgenstein"
+  },
+  {
+    "value": "DEA5B",
+    "en": "Soest",
+    "bg": "Soest"
+  },
+  {
+    "value": "DEA5C",
+    "en": "Unna",
+    "bg": "Unna"
+  },
+  {
+    "value": "DEB11",
+    "en": "Koblenz, Kreisfreie Stadt",
+    "bg": "Koblenz, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB12",
+    "en": "Ahrweiler",
+    "bg": "Ahrweiler"
+  },
+  {
+    "value": "DEB13",
+    "en": "Altenkirchen (Westerwald)",
+    "bg": "Altenkirchen (Westerwald)"
+  },
+  {
+    "value": "DEB14",
+    "en": "Bad Kreuznach",
+    "bg": "Bad Kreuznach"
+  },
+  {
+    "value": "DEB15",
+    "en": "Birkenfeld",
+    "bg": "Birkenfeld"
+  },
+  {
+    "value": "DEB17",
+    "en": "Mayen-Koblenz",
+    "bg": "Mayen-Koblenz"
+  },
+  {
+    "value": "DEB18",
+    "en": "Neuwied",
+    "bg": "Neuwied"
+  },
+  {
+    "value": "DEB1A",
+    "en": "Rhein-Lahn-Kreis",
+    "bg": "Rhein-Lahn-Kreis"
+  },
+  {
+    "value": "DEB1B",
+    "en": "Westerwaldkreis",
+    "bg": "Westerwaldkreis"
+  },
+  {
+    "value": "DEB1C",
+    "en": "Cochem-Zell",
+    "bg": "Cochem-Zell"
+  },
+  {
+    "value": "DEB1D",
+    "en": "Rhein-Hunsrück-Kreis",
+    "bg": "Rhein-Hunsrück-Kreis"
+  },
+  {
+    "value": "DEB21",
+    "en": "Trier, Kreisfreie Stadt",
+    "bg": "Trier, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB22",
+    "en": "Bernkastel-Wittlich",
+    "bg": "Bernkastel-Wittlich"
+  },
+  {
+    "value": "DEB23",
+    "en": "Eifelkreis Bitburg-Prüm",
+    "bg": "Eifelkreis Bitburg-Prüm"
+  },
+  {
+    "value": "DEB24",
+    "en": "Vulkaneifel",
+    "bg": "Vulkaneifel"
+  },
+  {
+    "value": "DEB25",
+    "en": "Trier-Saarburg",
+    "bg": "Trier-Saarburg"
+  },
+  {
+    "value": "DEB31",
+    "en": "Frankenthal (Pfalz), Kreisfreie Stadt",
+    "bg": "Frankenthal (Pfalz), Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB32",
+    "en": "Kaiserslautern, Kreisfreie Stadt",
+    "bg": "Kaiserslautern, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB33",
+    "en": "Landau in der Pfalz, Kreisfreie Stadt",
+    "bg": "Landau in der Pfalz, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB34",
+    "en": "Ludwigshafen am Rhein, Kreisfreie Stadt",
+    "bg": "Ludwigshafen am Rhein, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB35",
+    "en": "Mainz, Kreisfreie Stadt",
+    "bg": "Mainz, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB36",
+    "en": "Neustadt an der Weinstraße, Kreisfreie Stadt",
+    "bg": "Neustadt an der Weinstraße, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB37",
+    "en": "Pirmasens, Kreisfreie Stadt",
+    "bg": "Pirmasens, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB38",
+    "en": "Speyer, Kreisfreie Stadt",
+    "bg": "Speyer, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB39",
+    "en": "Worms, Kreisfreie Stadt",
+    "bg": "Worms, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB3A",
+    "en": "Zweibrücken, Kreisfreie Stadt",
+    "bg": "Zweibrücken, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEB3B",
+    "en": "Alzey-Worms",
+    "bg": "Alzey-Worms"
+  },
+  {
+    "value": "DEB3C",
+    "en": "Bad Dürkheim",
+    "bg": "Bad Dürkheim"
+  },
+  {
+    "value": "DEB3D",
+    "en": "Donnersbergkreis",
+    "bg": "Donnersbergkreis"
+  },
+  {
+    "value": "DEB3E",
+    "en": "Germersheim",
+    "bg": "Germersheim"
+  },
+  {
+    "value": "DEB3F",
+    "en": "Kaiserslautern, Landkreis",
+    "bg": "Kaiserslautern, Landkreis"
+  },
+  {
+    "value": "DEB3G",
+    "en": "Kusel",
+    "bg": "Kusel"
+  },
+  {
+    "value": "DEB3H",
+    "en": "Südliche Weinstraße",
+    "bg": "Südliche Weinstraße"
+  },
+  {
+    "value": "DEB3I",
+    "en": "Rhein-Pfalz-Kreis",
+    "bg": "Rhein-Pfalz-Kreis"
+  },
+  {
+    "value": "DEB3J",
+    "en": "Mainz-Bingen",
+    "bg": "Mainz-Bingen"
+  },
+  {
+    "value": "DEB3K",
+    "en": "Südwestpfalz",
+    "bg": "Südwestpfalz"
+  },
+  {
+    "value": "DEC01",
+    "en": "Regionalverband Saarbrücken",
+    "bg": "Regionalverband Saarbrücken"
+  },
+  {
+    "value": "DEC02",
+    "en": "Merzig-Wadern",
+    "bg": "Merzig-Wadern"
+  },
+  {
+    "value": "DEC03",
+    "en": "Neunkirchen",
+    "bg": "Neunkirchen"
+  },
+  {
+    "value": "DEC04",
+    "en": "Saarlouis",
+    "bg": "Saarlouis"
+  },
+  {
+    "value": "DEC05",
+    "en": "Saarpfalz-Kreis",
+    "bg": "Saarpfalz-Kreis"
+  },
+  {
+    "value": "DEC06",
+    "en": "St. Wendel",
+    "bg": "St. Wendel"
+  },
+  {
+    "value": "DED21",
+    "en": "Dresden, Kreisfreie Stadt",
+    "bg": "Dresden, Kreisfreie Stadt"
+  },
+  {
+    "value": "DED2C",
+    "en": "Bautzen",
+    "bg": "Bautzen"
+  },
+  {
+    "value": "DED2D",
+    "en": "Görlitz",
+    "bg": "Görlitz"
+  },
+  {
+    "value": "DED2E",
+    "en": "Meißen",
+    "bg": "Meißen"
+  },
+  {
+    "value": "DED2F",
+    "en": "Sächsische Schweiz-Osterzgebirge",
+    "bg": "Sächsische Schweiz-Osterzgebirge"
+  },
+  {
+    "value": "DED41",
+    "en": "Chemnitz, Kreisfreie Stadt",
+    "bg": "Chemnitz, Kreisfreie Stadt"
+  },
+  {
+    "value": "DED42",
+    "en": "Erzgebirgskreis",
+    "bg": "Erzgebirgskreis"
+  },
+  {
+    "value": "DED43",
+    "en": "Mittelsachsen",
+    "bg": "Mittelsachsen"
+  },
+  {
+    "value": "DED44",
+    "en": "Vogtlandkreis",
+    "bg": "Vogtlandkreis"
+  },
+  {
+    "value": "DED45",
+    "en": "Zwickau",
+    "bg": "Zwickau"
+  },
+  {
+    "value": "DED51",
+    "en": "Leipzig, Kreisfreie Stadt",
+    "bg": "Leipzig, Kreisfreie Stadt"
+  },
+  {
+    "value": "DED52",
+    "en": "Leipzig",
+    "bg": "Leipzig"
+  },
+  {
+    "value": "DED53",
+    "en": "Nordsachsen",
+    "bg": "Nordsachsen"
+  },
+  {
+    "value": "DEE01",
+    "en": "Dessau-Roßlau, Kreisfreie Stadt",
+    "bg": "Dessau-Roßlau, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEE02",
+    "en": "Halle (Saale), Kreisfreie Stadt",
+    "bg": "Halle (Saale), Kreisfreie Stadt"
+  },
+  {
+    "value": "DEE03",
+    "en": "Magdeburg, Kreisfreie Stadt",
+    "bg": "Magdeburg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEE04",
+    "en": "Altmarkkreis Salzwedel",
+    "bg": "Altmarkkreis Salzwedel"
+  },
+  {
+    "value": "DEE05",
+    "en": "Anhalt-Bitterfeld",
+    "bg": "Anhalt-Bitterfeld"
+  },
+  {
+    "value": "DEE06",
+    "en": "Jerichower Land",
+    "bg": "Jerichower Land"
+  },
+  {
+    "value": "DEE07",
+    "en": "Börde",
+    "bg": "Börde"
+  },
+  {
+    "value": "DEE08",
+    "en": "Burgenlandkreis",
+    "bg": "Burgenlandkreis"
+  },
+  {
+    "value": "DEE09",
+    "en": "Harz",
+    "bg": "Harz"
+  },
+  {
+    "value": "DEE0A",
+    "en": "Mansfeld-Südharz",
+    "bg": "Mansfeld-Südharz"
+  },
+  {
+    "value": "DEE0B",
+    "en": "Saalekreis",
+    "bg": "Saalekreis"
+  },
+  {
+    "value": "DEE0C",
+    "en": "Salzlandkreis",
+    "bg": "Salzlandkreis"
+  },
+  {
+    "value": "DEE0D",
+    "en": "Stendal",
+    "bg": "Stendal"
+  },
+  {
+    "value": "DEE0E",
+    "en": "Wittenberg",
+    "bg": "Wittenberg"
+  },
+  {
+    "value": "DEF01",
+    "en": "Flensburg, Kreisfreie Stadt",
+    "bg": "Flensburg, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEF02",
+    "en": "Kiel, Kreisfreie Stadt",
+    "bg": "Kiel, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEF03",
+    "en": "Lübeck, Kreisfreie Stadt",
+    "bg": "Lübeck, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEF04",
+    "en": "Neumünster, Kreisfreie Stadt",
+    "bg": "Neumünster, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEF05",
+    "en": "Dithmarschen",
+    "bg": "Dithmarschen"
+  },
+  {
+    "value": "DEF06",
+    "en": "Herzogtum Lauenburg",
+    "bg": "Herzogtum Lauenburg"
+  },
+  {
+    "value": "DEF07",
+    "en": "Nordfriesland",
+    "bg": "Nordfriesland"
+  },
+  {
+    "value": "DEF08",
+    "en": "Ostholstein",
+    "bg": "Ostholstein"
+  },
+  {
+    "value": "DEF09",
+    "en": "Pinneberg",
+    "bg": "Pinneberg"
+  },
+  {
+    "value": "DEF0A",
+    "en": "Plön",
+    "bg": "Plön"
+  },
+  {
+    "value": "DEF0B",
+    "en": "Rendsburg-Eckernförde",
+    "bg": "Rendsburg-Eckernförde"
+  },
+  {
+    "value": "DEF0C",
+    "en": "Schleswig-Flensburg",
+    "bg": "Schleswig-Flensburg"
+  },
+  {
+    "value": "DEF0D",
+    "en": "Segeberg",
+    "bg": "Segeberg"
+  },
+  {
+    "value": "DEF0E",
+    "en": "Steinburg",
+    "bg": "Steinburg"
+  },
+  {
+    "value": "DEF0F",
+    "en": "Stormarn",
+    "bg": "Stormarn"
+  },
+  {
+    "value": "DEG01",
+    "en": "Erfurt, Kreisfreie Stadt",
+    "bg": "Erfurt, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEG02",
+    "en": "Gera, Kreisfreie Stadt",
+    "bg": "Gera, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEG03",
+    "en": "Jena, Kreisfreie Stadt",
+    "bg": "Jena, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEG05",
+    "en": "Weimar, Kreisfreie Stadt",
+    "bg": "Weimar, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEG06",
+    "en": "Eichsfeld",
+    "bg": "Eichsfeld"
+  },
+  {
+    "value": "DEG07",
+    "en": "Nordhausen",
+    "bg": "Nordhausen"
+  },
+  {
+    "value": "DEG09",
+    "en": "Unstrut-Hainich-Kreis",
+    "bg": "Unstrut-Hainich-Kreis"
+  },
+  {
+    "value": "DEG0A",
+    "en": "Kyffhäuserkreis",
+    "bg": "Kyffhäuserkreis"
+  },
+  {
+    "value": "DEG0C",
+    "en": "Gotha",
+    "bg": "Gotha"
+  },
+  {
+    "value": "DEG0D",
+    "en": "Sömmerda",
+    "bg": "Sömmerda"
+  },
+  {
+    "value": "DEG0E",
+    "en": "Hildburghausen",
+    "bg": "Hildburghausen"
+  },
+  {
+    "value": "DEG0G",
+    "en": "Weimarer Land",
+    "bg": "Weimarer Land"
+  },
+  {
+    "value": "DEG0J",
+    "en": "Saale-Holzland-Kreis",
+    "bg": "Saale-Holzland-Kreis"
+  },
+  {
+    "value": "DEG0K",
+    "en": "Saale-Orla-Kreis",
+    "bg": "Saale-Orla-Kreis"
+  },
+  {
+    "value": "DEG0L",
+    "en": "Greiz",
+    "bg": "Greiz"
+  },
+  {
+    "value": "DEG0M",
+    "en": "Altenburger Land",
+    "bg": "Altenburger Land"
+  },
+  {
+    "value": "DEG0Q",
+    "en": "Schmalkalden-Meiningen",
+    "bg": "Schmalkalden-Meiningen"
+  },
+  {
+    "value": "DEG0R",
+    "en": "Wartburgkreis",
+    "bg": "Wartburgkreis"
+  },
+  {
+    "value": "DEG0S",
+    "en": "Suhl, Kreisfreie Stadt",
+    "bg": "Suhl, Kreisfreie Stadt"
+  },
+  {
+    "value": "DEG0T",
+    "en": "Ilm-Kreis",
+    "bg": "Ilm-Kreis"
+  },
+  {
+    "value": "DEG0U",
+    "en": "Saalfeld-Rudolstadt",
+    "bg": "Saalfeld-Rudolstadt"
+  },
+  {
+    "value": "DEG0V",
+    "en": "Sonneberg",
+    "bg": "Sonneberg"
+  },
+  {
+    "value": "DEZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "DK011",
+    "en": "Byen København",
+    "bg": "Byen København"
+  },
+  {
+    "value": "DK012",
+    "en": "Københavns omegn",
+    "bg": "Københavns omegn"
+  },
+  {
+    "value": "DK013",
+    "en": "Nordsjælland",
+    "bg": "Nordsjælland"
+  },
+  {
+    "value": "DK014",
+    "en": "Bornholm",
+    "bg": "Bornholm"
+  },
+  {
+    "value": "DK021",
+    "en": "Østsjælland",
+    "bg": "Østsjælland"
+  },
+  {
+    "value": "DK022",
+    "en": "Vest- og Sydsjælland",
+    "bg": "Vest- og Sydsjælland"
+  },
+  {
+    "value": "DK031",
+    "en": "Fyn",
+    "bg": "Fyn"
+  },
+  {
+    "value": "DK032",
+    "en": "Sydjylland",
+    "bg": "Sydjylland"
+  },
+  {
+    "value": "DK041",
+    "en": "Vestjylland",
+    "bg": "Vestjylland"
+  },
+  {
+    "value": "DK042",
+    "en": "Østjylland",
+    "bg": "Østjylland"
+  },
+  {
+    "value": "DK050",
+    "en": "Nordjylland",
+    "bg": "Nordjylland"
+  },
+  {
+    "value": "DKZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "EE001",
+    "en": "Põhja-Eesti",
+    "bg": "Põhja-Eesti"
+  },
+  {
+    "value": "EE004",
+    "en": "Lääne-Eesti",
+    "bg": "Lääne-Eesti"
+  },
+  {
+    "value": "EE008",
+    "en": "Lõuna-Eesti",
+    "bg": "Lõuna-Eesti"
+  },
+  {
+    "value": "EE009",
+    "en": "Kesk-Eesti",
+    "bg": "Kesk-Eesti"
+  },
+  {
+    "value": "EE00A",
+    "en": "Kirde-Eesti",
+    "bg": "Kirde-Eesti"
+  },
+  {
+    "value": "EEZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "EL301",
+    "en": "Βόρειος Τομέας Αθηνών",
+    "bg": "Βόρειος Τομέας Αθηνών"
+  },
+  {
+    "value": "EL302",
+    "en": "Δυτικός Τομέας Αθηνών",
+    "bg": "Δυτικός Τομέας Αθηνών"
+  },
+  {
+    "value": "EL303",
+    "en": "Κεντρικός Τομέας Αθηνών",
+    "bg": "Κεντρικός Τομέας Αθηνών"
+  },
+  {
+    "value": "EL304",
+    "en": "Νότιος Τομέας Αθηνών",
+    "bg": "Νότιος Τομέας Αθηνών"
+  },
+  {
+    "value": "EL305",
+    "en": "Ανατολική Αττική",
+    "bg": "Ανατολική Αττική"
+  },
+  {
+    "value": "EL306",
+    "en": "Δυτική Αττική",
+    "bg": "Δυτική Αττική"
+  },
+  {
+    "value": "EL307",
+    "en": "Πειραιάς, Νήσοι",
+    "bg": "Πειραιάς, Νήσοι"
+  },
+  {
+    "value": "EL411",
+    "en": "Λέσβος, Λήμνος",
+    "bg": "Λέσβος, Λήμνος"
+  },
+  {
+    "value": "EL412",
+    "en": "Ικαρία, Σάμος",
+    "bg": "Ικαρία, Σάμος"
+  },
+  {
+    "value": "EL413",
+    "en": "Χίος",
+    "bg": "Χίος"
+  },
+  {
+    "value": "EL421",
+    "en": "Κάλυμνος, Κάρπαθος – Ηρωική Νήσος Κάσος, Κως, Ρόδος",
+    "bg": "Κάλυμνος, Κάρπαθος – Ηρωική Νήσος Κάσος, Κως, Ρόδος"
+  },
+  {
+    "value": "EL422",
+    "en": "Άνδρος, Θήρα, Κέα, Μήλος, Μύκονος, Νάξος, Πάρος, Σύρος, Τήνος",
+    "bg": "Άνδρος, Θήρα, Κέα, Μήλος, Μύκονος, Νάξος, Πάρος, Σύρος, Τήνος"
+  },
+  {
+    "value": "EL431",
+    "en": "Ηράκλειο",
+    "bg": "Ηράκλειο"
+  },
+  {
+    "value": "EL432",
+    "en": "Λασίθι",
+    "bg": "Λασίθι"
+  },
+  {
+    "value": "EL433",
+    "en": "Ρέθυμνο",
+    "bg": "Ρέθυμνο"
+  },
+  {
+    "value": "EL434",
+    "en": "Χανιά",
+    "bg": "Χανιά"
+  },
+  {
+    "value": "EL511",
+    "en": "Έβρος",
+    "bg": "Έβρος"
+  },
+  {
+    "value": "EL512",
+    "en": "Ξάνθη",
+    "bg": "Ξάνθη"
+  },
+  {
+    "value": "EL513",
+    "en": "Ροδόπη",
+    "bg": "Ροδόπη"
+  },
+  {
+    "value": "EL514",
+    "en": "Δράμα",
+    "bg": "Δράμα"
+  },
+  {
+    "value": "EL515",
+    "en": "Θάσος, Καβάλα",
+    "bg": "Θάσος, Καβάλα"
+  },
+  {
+    "value": "EL521",
+    "en": "Ημαθία",
+    "bg": "Ημαθία"
+  },
+  {
+    "value": "EL522",
+    "en": "Θεσσαλονίκη",
+    "bg": "Θεσσαλονίκη"
+  },
+  {
+    "value": "EL523",
+    "en": "Κιλκίς",
+    "bg": "Κιλκίς"
+  },
+  {
+    "value": "EL524",
+    "en": "Πέλλα",
+    "bg": "Πέλλα"
+  },
+  {
+    "value": "EL525",
+    "en": "Πιερία",
+    "bg": "Πιερία"
+  },
+  {
+    "value": "EL526",
+    "en": "Σέρρες",
+    "bg": "Σέρρες"
+  },
+  {
+    "value": "EL527",
+    "en": "Χαλκιδική",
+    "bg": "Χαλκιδική"
+  },
+  {
+    "value": "EL531",
+    "en": "Γρεβενά, Κοζάνη",
+    "bg": "Γρεβενά, Κοζάνη"
+  },
+  {
+    "value": "EL532",
+    "en": "Καστοριά",
+    "bg": "Καστοριά"
+  },
+  {
+    "value": "EL533",
+    "en": "Φλώρινα",
+    "bg": "Φλώρινα"
+  },
+  {
+    "value": "EL541",
+    "en": "Άρτα, Πρέβεζα",
+    "bg": "Άρτα, Πρέβεζα"
+  },
+  {
+    "value": "EL542",
+    "en": "Θεσπρωτία",
+    "bg": "Θεσπρωτία"
+  },
+  {
+    "value": "EL543",
+    "en": "Ιωάννινα",
+    "bg": "Ιωάννινα"
+  },
+  {
+    "value": "EL611",
+    "en": "Καρδίτσα, Τρίκαλα",
+    "bg": "Καρδίτσα, Τρίκαλα"
+  },
+  {
+    "value": "EL612",
+    "en": "Λάρισα",
+    "bg": "Λάρισα"
+  },
+  {
+    "value": "EL613",
+    "en": "Μαγνησία, Σποράδες",
+    "bg": "Μαγνησία, Σποράδες"
+  },
+  {
+    "value": "EL621",
+    "en": "Ζάκυνθος",
+    "bg": "Ζάκυνθος"
+  },
+  {
+    "value": "EL622",
+    "en": "Κέρκυρα",
+    "bg": "Κέρκυρα"
+  },
+  {
+    "value": "EL623",
+    "en": "Ιθάκη, Κεφαλληνία",
+    "bg": "Ιθάκη, Κεφαλληνία"
+  },
+  {
+    "value": "EL624",
+    "en": "Λευκάδα",
+    "bg": "Λευκάδα"
+  },
+  {
+    "value": "EL631",
+    "en": "Αιτωλοακαρνανία",
+    "bg": "Αιτωλοακαρνανία"
+  },
+  {
+    "value": "EL632",
+    "en": "Αχαΐα",
+    "bg": "Αχαΐα"
+  },
+  {
+    "value": "EL633",
+    "en": "Ηλεία",
+    "bg": "Ηλεία"
+  },
+  {
+    "value": "EL641",
+    "en": "Βοιωτία",
+    "bg": "Βοιωτία"
+  },
+  {
+    "value": "EL642",
+    "en": "Εύβοια",
+    "bg": "Εύβοια"
+  },
+  {
+    "value": "EL643",
+    "en": "Ευρυτανία",
+    "bg": "Ευρυτανία"
+  },
+  {
+    "value": "EL644",
+    "en": "Φθιώτιδα",
+    "bg": "Φθιώτιδα"
+  },
+  {
+    "value": "EL645",
+    "en": "Φωκίδα",
+    "bg": "Φωκίδα"
+  },
+  {
+    "value": "EL651",
+    "en": "Αργολίδα, Αρκαδία",
+    "bg": "Αργολίδα, Αρκαδία"
+  },
+  {
+    "value": "EL652",
+    "en": "Κορινθία",
+    "bg": "Κορινθία"
+  },
+  {
+    "value": "EL653",
+    "en": "Λακωνία, Μεσσηνία",
+    "bg": "Λακωνία, Μεσσηνία"
+  },
+  {
+    "value": "ELZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "ES111",
+    "en": "A Coruña",
+    "bg": "A Coruña"
+  },
+  {
+    "value": "ES112",
+    "en": "Lugo",
+    "bg": "Lugo"
+  },
+  {
+    "value": "ES113",
+    "en": "Ourense",
+    "bg": "Ourense"
+  },
+  {
+    "value": "ES114",
+    "en": "Pontevedra",
+    "bg": "Pontevedra"
+  },
+  {
+    "value": "ES120",
+    "en": "Asturias",
+    "bg": "Asturias"
+  },
+  {
+    "value": "ES130",
+    "en": "Cantabria",
+    "bg": "Cantabria"
+  },
+  {
+    "value": "ES211",
+    "en": "Araba/Álava",
+    "bg": "Araba/Álava"
+  },
+  {
+    "value": "ES212",
+    "en": "Gipuzkoa",
+    "bg": "Gipuzkoa"
+  },
+  {
+    "value": "ES213",
+    "en": "Bizkaia",
+    "bg": "Bizkaia"
+  },
+  {
+    "value": "ES220",
+    "en": "Navarra",
+    "bg": "Navarra"
+  },
+  {
+    "value": "ES230",
+    "en": "La Rioja",
+    "bg": "La Rioja"
+  },
+  {
+    "value": "ES241",
+    "en": "Huesca",
+    "bg": "Huesca"
+  },
+  {
+    "value": "ES242",
+    "en": "Teruel",
+    "bg": "Teruel"
+  },
+  {
+    "value": "ES243",
+    "en": "Zaragoza",
+    "bg": "Zaragoza"
+  },
+  {
+    "value": "ES300",
+    "en": "Madrid",
+    "bg": "Madrid"
+  },
+  {
+    "value": "ES411",
+    "en": "Ávila",
+    "bg": "Ávila"
+  },
+  {
+    "value": "ES412",
+    "en": "Burgos",
+    "bg": "Burgos"
+  },
+  {
+    "value": "ES413",
+    "en": "León",
+    "bg": "León"
+  },
+  {
+    "value": "ES414",
+    "en": "Palencia",
+    "bg": "Palencia"
+  },
+  {
+    "value": "ES415",
+    "en": "Salamanca",
+    "bg": "Salamanca"
+  },
+  {
+    "value": "ES416",
+    "en": "Segovia",
+    "bg": "Segovia"
+  },
+  {
+    "value": "ES417",
+    "en": "Soria",
+    "bg": "Soria"
+  },
+  {
+    "value": "ES418",
+    "en": "Valladolid",
+    "bg": "Valladolid"
+  },
+  {
+    "value": "ES419",
+    "en": "Zamora",
+    "bg": "Zamora"
+  },
+  {
+    "value": "ES421",
+    "en": "Albacete",
+    "bg": "Albacete"
+  },
+  {
+    "value": "ES422",
+    "en": "Ciudad Real",
+    "bg": "Ciudad Real"
+  },
+  {
+    "value": "ES423",
+    "en": "Cuenca",
+    "bg": "Cuenca"
+  },
+  {
+    "value": "ES424",
+    "en": "Guadalajara",
+    "bg": "Guadalajara"
+  },
+  {
+    "value": "ES425",
+    "en": "Toledo",
+    "bg": "Toledo"
+  },
+  {
+    "value": "ES431",
+    "en": "Badajoz",
+    "bg": "Badajoz"
+  },
+  {
+    "value": "ES432",
+    "en": "Cáceres",
+    "bg": "Cáceres"
+  },
+  {
+    "value": "ES511",
+    "en": "Barcelona",
+    "bg": "Barcelona"
+  },
+  {
+    "value": "ES512",
+    "en": "Girona",
+    "bg": "Girona"
+  },
+  {
+    "value": "ES513",
+    "en": "Lleida",
+    "bg": "Lleida"
+  },
+  {
+    "value": "ES514",
+    "en": "Tarragona",
+    "bg": "Tarragona"
+  },
+  {
+    "value": "ES521",
+    "en": "Alicante / Alacant",
+    "bg": "Alicante / Alacant"
+  },
+  {
+    "value": "ES522",
+    "en": "Castellón / Castelló",
+    "bg": "Castellón / Castelló"
+  },
+  {
+    "value": "ES523",
+    "en": "Valencia / València",
+    "bg": "Valencia / València"
+  },
+  {
+    "value": "ES531",
+    "en": "Eivissa y Formentera",
+    "bg": "Eivissa y Formentera"
+  },
+  {
+    "value": "ES532",
+    "en": "Mallorca",
+    "bg": "Mallorca"
+  },
+  {
+    "value": "ES533",
+    "en": "Menorca",
+    "bg": "Menorca"
+  },
+  {
+    "value": "ES611",
+    "en": "Almería",
+    "bg": "Almería"
+  },
+  {
+    "value": "ES612",
+    "en": "Cádiz",
+    "bg": "Cádiz"
+  },
+  {
+    "value": "ES613",
+    "en": "Córdoba",
+    "bg": "Córdoba"
+  },
+  {
+    "value": "ES614",
+    "en": "Granada",
+    "bg": "Granada"
+  },
+  {
+    "value": "ES615",
+    "en": "Huelva",
+    "bg": "Huelva"
+  },
+  {
+    "value": "ES616",
+    "en": "Jaén",
+    "bg": "Jaén"
+  },
+  {
+    "value": "ES617",
+    "en": "Málaga",
+    "bg": "Málaga"
+  },
+  {
+    "value": "ES618",
+    "en": "Sevilla",
+    "bg": "Sevilla"
+  },
+  {
+    "value": "ES620",
+    "en": "Murcia",
+    "bg": "Murcia"
+  },
+  {
+    "value": "ES630",
+    "en": "Ceuta",
+    "bg": "Ceuta"
+  },
+  {
+    "value": "ES640",
+    "en": "Melilla",
+    "bg": "Melilla"
+  },
+  {
+    "value": "ES703",
+    "en": "El Hierro",
+    "bg": "El Hierro"
+  },
+  {
+    "value": "ES704",
+    "en": "Fuerteventura",
+    "bg": "Fuerteventura"
+  },
+  {
+    "value": "ES705",
+    "en": "Gran Canaria",
+    "bg": "Gran Canaria"
+  },
+  {
+    "value": "ES706",
+    "en": "La Gomera",
+    "bg": "La Gomera"
+  },
+  {
+    "value": "ES707",
+    "en": "La Palma",
+    "bg": "La Palma"
+  },
+  {
+    "value": "ES708",
+    "en": "Lanzarote",
+    "bg": "Lanzarote"
+  },
+  {
+    "value": "ES709",
+    "en": "Tenerife",
+    "bg": "Tenerife"
+  },
+  {
+    "value": "ESZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "FI196",
+    "en": "Satakunta",
+    "bg": "Satakunta"
+  },
+  {
+    "value": "FI198",
+    "en": "Keski-Suomi",
+    "bg": "Keski-Suomi"
+  },
+  {
+    "value": "FI199",
+    "en": "Etelä-Pohjanmaa",
+    "bg": "Etelä-Pohjanmaa"
+  },
+  {
+    "value": "FI19A",
+    "en": "Pohjanmaa",
+    "bg": "Pohjanmaa"
+  },
+  {
+    "value": "FI19B",
+    "en": "Pirkanmaa",
+    "bg": "Pirkanmaa"
+  },
+  {
+    "value": "FI1B1",
+    "en": "Helsinki-Uusimaa",
+    "bg": "Helsinki-Uusimaa"
+  },
+  {
+    "value": "FI1C1",
+    "en": "Varsinais-Suomi",
+    "bg": "Varsinais-Suomi"
+  },
+  {
+    "value": "FI1C2",
+    "en": "Kanta-Häme",
+    "bg": "Kanta-Häme"
+  },
+  {
+    "value": "FI1C5",
+    "en": "Etelä-Karjala",
+    "bg": "Etelä-Karjala"
+  },
+  {
+    "value": "FI1C6",
+    "en": "Päijät-Häme",
+    "bg": "Päijät-Häme"
+  },
+  {
+    "value": "FI1C7",
+    "en": "Kymenlaakso",
+    "bg": "Kymenlaakso"
+  },
+  {
+    "value": "FI1D5",
+    "en": "Keski-Pohjanmaa",
+    "bg": "Keski-Pohjanmaa"
+  },
+  {
+    "value": "FI1D7",
+    "en": "Lappi",
+    "bg": "Lappi"
+  },
+  {
+    "value": "FI1D8",
+    "en": "Kainuu",
+    "bg": "Kainuu"
+  },
+  {
+    "value": "FI1D9",
+    "en": "Pohjois-Pohjanmaa",
+    "bg": "Pohjois-Pohjanmaa"
+  },
+  {
+    "value": "FI1DA",
+    "en": "Etelä-Savo",
+    "bg": "Etelä-Savo"
+  },
+  {
+    "value": "FI1DB",
+    "en": "Pohjois-Savo",
+    "bg": "Pohjois-Savo"
+  },
+  {
+    "value": "FI1DC",
+    "en": "Pohjois-Karjala",
+    "bg": "Pohjois-Karjala"
+  },
+  {
+    "value": "FI200",
+    "en": "Åland",
+    "bg": "Åland"
+  },
+  {
+    "value": "FIZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "FR101",
+    "en": "Paris",
+    "bg": "Paris"
+  },
+  {
+    "value": "FR102",
+    "en": "Seine-et-Marne",
+    "bg": "Seine-et-Marne"
+  },
+  {
+    "value": "FR103",
+    "en": "Yvelines",
+    "bg": "Yvelines"
+  },
+  {
+    "value": "FR104",
+    "en": "Essonne",
+    "bg": "Essonne"
+  },
+  {
+    "value": "FR105",
+    "en": "Hauts-de-Seine",
+    "bg": "Hauts-de-Seine"
+  },
+  {
+    "value": "FR106",
+    "en": "Seine-Saint-Denis",
+    "bg": "Seine-Saint-Denis"
+  },
+  {
+    "value": "FR107",
+    "en": "Val-de-Marne",
+    "bg": "Val-de-Marne"
+  },
+  {
+    "value": "FR108",
+    "en": "Val-d’Oise",
+    "bg": "Val-d’Oise"
+  },
+  {
+    "value": "FRB01",
+    "en": "Cher",
+    "bg": "Cher"
+  },
+  {
+    "value": "FRB02",
+    "en": "Eure-et-Loir",
+    "bg": "Eure-et-Loir"
+  },
+  {
+    "value": "FRB03",
+    "en": "Indre",
+    "bg": "Indre"
+  },
+  {
+    "value": "FRB04",
+    "en": "Indre-et-Loire",
+    "bg": "Indre-et-Loire"
+  },
+  {
+    "value": "FRB05",
+    "en": "Loir-et-Cher",
+    "bg": "Loir-et-Cher"
+  },
+  {
+    "value": "FRB06",
+    "en": "Loiret",
+    "bg": "Loiret"
+  },
+  {
+    "value": "FRC11",
+    "en": "Côte-d’Or",
+    "bg": "Côte-d’Or"
+  },
+  {
+    "value": "FRC12",
+    "en": "Nièvre",
+    "bg": "Nièvre"
+  },
+  {
+    "value": "FRC13",
+    "en": "Saône-et-Loire",
+    "bg": "Saône-et-Loire"
+  },
+  {
+    "value": "FRC14",
+    "en": "Yonne",
+    "bg": "Yonne"
+  },
+  {
+    "value": "FRC21",
+    "en": "Doubs",
+    "bg": "Doubs"
+  },
+  {
+    "value": "FRC22",
+    "en": "Jura",
+    "bg": "Jura"
+  },
+  {
+    "value": "FRC23",
+    "en": "Haute-Saône",
+    "bg": "Haute-Saône"
+  },
+  {
+    "value": "FRC24",
+    "en": "Territoire de Belfort",
+    "bg": "Territoire de Belfort"
+  },
+  {
+    "value": "FRD11",
+    "en": "Calvados",
+    "bg": "Calvados"
+  },
+  {
+    "value": "FRD12",
+    "en": "Manche",
+    "bg": "Manche"
+  },
+  {
+    "value": "FRD13",
+    "en": "Orne",
+    "bg": "Orne"
+  },
+  {
+    "value": "FRD21",
+    "en": "Eure",
+    "bg": "Eure"
+  },
+  {
+    "value": "FRD22",
+    "en": "Seine-Maritime",
+    "bg": "Seine-Maritime"
+  },
+  {
+    "value": "FRE11",
+    "en": "Nord",
+    "bg": "Nord"
+  },
+  {
+    "value": "FRE12",
+    "en": "Pas-de-Calais",
+    "bg": "Pas-de-Calais"
+  },
+  {
+    "value": "FRE21",
+    "en": "Aisne",
+    "bg": "Aisne"
+  },
+  {
+    "value": "FRE22",
+    "en": "Oise",
+    "bg": "Oise"
+  },
+  {
+    "value": "FRE23",
+    "en": "Somme",
+    "bg": "Somme"
+  },
+  {
+    "value": "FRF11",
+    "en": "Bas-Rhin",
+    "bg": "Bas-Rhin"
+  },
+  {
+    "value": "FRF12",
+    "en": "Haut-Rhin",
+    "bg": "Haut-Rhin"
+  },
+  {
+    "value": "FRF21",
+    "en": "Ardennes",
+    "bg": "Ardennes"
+  },
+  {
+    "value": "FRF22",
+    "en": "Aube",
+    "bg": "Aube"
+  },
+  {
+    "value": "FRF23",
+    "en": "Marne",
+    "bg": "Marne"
+  },
+  {
+    "value": "FRF24",
+    "en": "Haute-Marne",
+    "bg": "Haute-Marne"
+  },
+  {
+    "value": "FRF31",
+    "en": "Meurthe-et-Moselle",
+    "bg": "Meurthe-et-Moselle"
+  },
+  {
+    "value": "FRF32",
+    "en": "Meuse",
+    "bg": "Meuse"
+  },
+  {
+    "value": "FRF33",
+    "en": "Moselle",
+    "bg": "Moselle"
+  },
+  {
+    "value": "FRF34",
+    "en": "Vosges",
+    "bg": "Vosges"
+  },
+  {
+    "value": "FRG01",
+    "en": "Loire-Atlantique",
+    "bg": "Loire-Atlantique"
+  },
+  {
+    "value": "FRG02",
+    "en": "Maine-et-Loire",
+    "bg": "Maine-et-Loire"
+  },
+  {
+    "value": "FRG03",
+    "en": "Mayenne",
+    "bg": "Mayenne"
+  },
+  {
+    "value": "FRG04",
+    "en": "Sarthe",
+    "bg": "Sarthe"
+  },
+  {
+    "value": "FRG05",
+    "en": "Vendée",
+    "bg": "Vendée"
+  },
+  {
+    "value": "FRH01",
+    "en": "Côtes-d’Armor",
+    "bg": "Côtes-d’Armor"
+  },
+  {
+    "value": "FRH02",
+    "en": "Finistère",
+    "bg": "Finistère"
+  },
+  {
+    "value": "FRH03",
+    "en": "Ille-et-Vilaine",
+    "bg": "Ille-et-Vilaine"
+  },
+  {
+    "value": "FRH04",
+    "en": "Morbihan",
+    "bg": "Morbihan"
+  },
+  {
+    "value": "FRI11",
+    "en": "Dordogne",
+    "bg": "Dordogne"
+  },
+  {
+    "value": "FRI12",
+    "en": "Gironde",
+    "bg": "Gironde"
+  },
+  {
+    "value": "FRI13",
+    "en": "Landes",
+    "bg": "Landes"
+  },
+  {
+    "value": "FRI14",
+    "en": "Lot-et-Garonne",
+    "bg": "Lot-et-Garonne"
+  },
+  {
+    "value": "FRI15",
+    "en": "Pyrénées-Atlantiques",
+    "bg": "Pyrénées-Atlantiques"
+  },
+  {
+    "value": "FRI21",
+    "en": "Corrèze",
+    "bg": "Corrèze"
+  },
+  {
+    "value": "FRI22",
+    "en": "Creuse",
+    "bg": "Creuse"
+  },
+  {
+    "value": "FRI23",
+    "en": "Haute-Vienne",
+    "bg": "Haute-Vienne"
+  },
+  {
+    "value": "FRI31",
+    "en": "Charente",
+    "bg": "Charente"
+  },
+  {
+    "value": "FRI32",
+    "en": "Charente-Maritime",
+    "bg": "Charente-Maritime"
+  },
+  {
+    "value": "FRI33",
+    "en": "Deux-Sèvres",
+    "bg": "Deux-Sèvres"
+  },
+  {
+    "value": "FRI34",
+    "en": "Vienne",
+    "bg": "Vienne"
+  },
+  {
+    "value": "FRJ11",
+    "en": "Aude",
+    "bg": "Aude"
+  },
+  {
+    "value": "FRJ12",
+    "en": "Gard",
+    "bg": "Gard"
+  },
+  {
+    "value": "FRJ13",
+    "en": "Hérault",
+    "bg": "Hérault"
+  },
+  {
+    "value": "FRJ14",
+    "en": "Lozère",
+    "bg": "Lozère"
+  },
+  {
+    "value": "FRJ15",
+    "en": "Pyrénées-Orientales",
+    "bg": "Pyrénées-Orientales"
+  },
+  {
+    "value": "FRJ21",
+    "en": "Ariège",
+    "bg": "Ariège"
+  },
+  {
+    "value": "FRJ22",
+    "en": "Aveyron",
+    "bg": "Aveyron"
+  },
+  {
+    "value": "FRJ23",
+    "en": "Haute-Garonne",
+    "bg": "Haute-Garonne"
+  },
+  {
+    "value": "FRJ24",
+    "en": "Gers",
+    "bg": "Gers"
+  },
+  {
+    "value": "FRJ25",
+    "en": "Lot",
+    "bg": "Lot"
+  },
+  {
+    "value": "FRJ26",
+    "en": "Hautes-Pyrénées",
+    "bg": "Hautes-Pyrénées"
+  },
+  {
+    "value": "FRJ27",
+    "en": "Tarn",
+    "bg": "Tarn"
+  },
+  {
+    "value": "FRJ28",
+    "en": "Tarn-et-Garonne",
+    "bg": "Tarn-et-Garonne"
+  },
+  {
+    "value": "FRK11",
+    "en": "Allier",
+    "bg": "Allier"
+  },
+  {
+    "value": "FRK12",
+    "en": "Cantal",
+    "bg": "Cantal"
+  },
+  {
+    "value": "FRK13",
+    "en": "Haute-Loire",
+    "bg": "Haute-Loire"
+  },
+  {
+    "value": "FRK14",
+    "en": "Puy-de-Dôme",
+    "bg": "Puy-de-Dôme"
+  },
+  {
+    "value": "FRK21",
+    "en": "Ain",
+    "bg": "Ain"
+  },
+  {
+    "value": "FRK22",
+    "en": "Ardèche",
+    "bg": "Ardèche"
+  },
+  {
+    "value": "FRK23",
+    "en": "Drôme",
+    "bg": "Drôme"
+  },
+  {
+    "value": "FRK24",
+    "en": "Isère",
+    "bg": "Isère"
+  },
+  {
+    "value": "FRK25",
+    "en": "Loire",
+    "bg": "Loire"
+  },
+  {
+    "value": "FRK26",
+    "en": "Rhône",
+    "bg": "Rhône"
+  },
+  {
+    "value": "FRK27",
+    "en": "Savoie",
+    "bg": "Savoie"
+  },
+  {
+    "value": "FRK28",
+    "en": "Haute-Savoie",
+    "bg": "Haute-Savoie"
+  },
+  {
+    "value": "FRL01",
+    "en": "Alpes-de-Haute-Provence",
+    "bg": "Alpes-de-Haute-Provence"
+  },
+  {
+    "value": "FRL02",
+    "en": "Hautes-Alpes",
+    "bg": "Hautes-Alpes"
+  },
+  {
+    "value": "FRL03",
+    "en": "Alpes-Maritimes",
+    "bg": "Alpes-Maritimes"
+  },
+  {
+    "value": "FRL04",
+    "en": "Bouches-du-Rhône",
+    "bg": "Bouches-du-Rhône"
+  },
+  {
+    "value": "FRL05",
+    "en": "Var",
+    "bg": "Var"
+  },
+  {
+    "value": "FRL06",
+    "en": "Vaucluse",
+    "bg": "Vaucluse"
+  },
+  {
+    "value": "FRM01",
+    "en": "Corse-du-Sud",
+    "bg": "Corse-du-Sud"
+  },
+  {
+    "value": "FRM02",
+    "en": "Haute-Corse",
+    "bg": "Haute-Corse"
+  },
+  {
+    "value": "FRY10",
+    "en": "Guadeloupe",
+    "bg": "Guadeloupe"
+  },
+  {
+    "value": "FRY20",
+    "en": "Martinique",
+    "bg": "Martinique"
+  },
+  {
+    "value": "FRY30",
+    "en": "Guyane",
+    "bg": "Guyane"
+  },
+  {
+    "value": "FRY40",
+    "en": "La Réunion",
+    "bg": "La Réunion"
+  },
+  {
+    "value": "FRY50",
+    "en": "Mayotte",
+    "bg": "Mayotte"
+  },
+  {
+    "value": "FRZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "HR021",
+    "en": "Bjelovarsko-bilogorska županija",
+    "bg": "Bjelovarsko-bilogorska županija"
+  },
+  {
+    "value": "HR022",
+    "en": "Virovitičko-podravska županija",
+    "bg": "Virovitičko-podravska županija"
+  },
+  {
+    "value": "HR023",
+    "en": "Požeško-slavonska županija",
+    "bg": "Požeško-slavonska županija"
+  },
+  {
+    "value": "HR024",
+    "en": "Brodsko-posavska županija",
+    "bg": "Brodsko-posavska županija"
+  },
+  {
+    "value": "HR025",
+    "en": "Osječko-baranjska županija",
+    "bg": "Osječko-baranjska županija"
+  },
+  {
+    "value": "HR026",
+    "en": "Vukovarsko-srijemska županija",
+    "bg": "Vukovarsko-srijemska županija"
+  },
+  {
+    "value": "HR027",
+    "en": "Karlovačka županija",
+    "bg": "Karlovačka županija"
+  },
+  {
+    "value": "HR028",
+    "en": "Sisačko-moslavačka županija",
+    "bg": "Sisačko-moslavačka županija"
+  },
+  {
+    "value": "HR031",
+    "en": "Primorsko-goranska županija",
+    "bg": "Primorsko-goranska županija"
+  },
+  {
+    "value": "HR032",
+    "en": "Ličko-senjska županija",
+    "bg": "Ličko-senjska županija"
+  },
+  {
+    "value": "HR033",
+    "en": "Zadarska županija",
+    "bg": "Zadarska županija"
+  },
+  {
+    "value": "HR034",
+    "en": "Šibensko-kninska županija",
+    "bg": "Šibensko-kninska županija"
+  },
+  {
+    "value": "HR035",
+    "en": "Splitsko-dalmatinska županija",
+    "bg": "Splitsko-dalmatinska županija"
+  },
+  {
+    "value": "HR036",
+    "en": "Istarska županija",
+    "bg": "Istarska županija"
+  },
+  {
+    "value": "HR037",
+    "en": "Dubrovačko-neretvanska županija",
+    "bg": "Dubrovačko-neretvanska županija"
+  },
+  {
+    "value": "HR050",
+    "en": "Grad Zagreb",
+    "bg": "Grad Zagreb"
+  },
+  {
+    "value": "HR061",
+    "en": "Međimurska županija",
+    "bg": "Međimurska županija"
+  },
+  {
+    "value": "HR062",
+    "en": "Varaždinska županija",
+    "bg": "Varaždinska županija"
+  },
+  {
+    "value": "HR063",
+    "en": "Koprivničko-križevačka županija",
+    "bg": "Koprivničko-križevačka županija"
+  },
+  {
+    "value": "HR064",
+    "en": "Krapinsko-zagorska županija",
+    "bg": "Krapinsko-zagorska županija"
+  },
+  {
+    "value": "HR065",
+    "en": "Zagrebačka županija",
+    "bg": "Zagrebačka županija"
+  },
+  {
+    "value": "HRZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "HU110",
+    "en": "Budapest",
+    "bg": "Budapest"
+  },
+  {
+    "value": "HU120",
+    "en": "Pest",
+    "bg": "Pest"
+  },
+  {
+    "value": "HU211",
+    "en": "Fejér",
+    "bg": "Fejér"
+  },
+  {
+    "value": "HU212",
+    "en": "Komárom-Esztergom",
+    "bg": "Komárom-Esztergom"
+  },
+  {
+    "value": "HU213",
+    "en": "Veszprém",
+    "bg": "Veszprém"
+  },
+  {
+    "value": "HU221",
+    "en": "Győr-Moson-Sopron",
+    "bg": "Győr-Moson-Sopron"
+  },
+  {
+    "value": "HU222",
+    "en": "Vas",
+    "bg": "Vas"
+  },
+  {
+    "value": "HU223",
+    "en": "Zala",
+    "bg": "Zala"
+  },
+  {
+    "value": "HU231",
+    "en": "Baranya",
+    "bg": "Baranya"
+  },
+  {
+    "value": "HU232",
+    "en": "Somogy",
+    "bg": "Somogy"
+  },
+  {
+    "value": "HU233",
+    "en": "Tolna",
+    "bg": "Tolna"
+  },
+  {
+    "value": "HU311",
+    "en": "Borsod-Abaúj-Zemplén",
+    "bg": "Borsod-Abaúj-Zemplén"
+  },
+  {
+    "value": "HU312",
+    "en": "Heves",
+    "bg": "Heves"
+  },
+  {
+    "value": "HU313",
+    "en": "Nógrád",
+    "bg": "Nógrád"
+  },
+  {
+    "value": "HU321",
+    "en": "Hajdú-Bihar",
+    "bg": "Hajdú-Bihar"
+  },
+  {
+    "value": "HU322",
+    "en": "Jász-Nagykun-Szolnok",
+    "bg": "Jász-Nagykun-Szolnok"
+  },
+  {
+    "value": "HU323",
+    "en": "Szabolcs-Szatmár-Bereg",
+    "bg": "Szabolcs-Szatmár-Bereg"
+  },
+  {
+    "value": "HU331",
+    "en": "Bács-Kiskun",
+    "bg": "Bács-Kiskun"
+  },
+  {
+    "value": "HU332",
+    "en": "Békés",
+    "bg": "Békés"
+  },
+  {
+    "value": "HU333",
+    "en": "Csongrád-Csanád",
+    "bg": "Csongrád-Csanád"
+  },
+  {
+    "value": "HUZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "IE041",
+    "en": "Border",
+    "bg": "Border"
+  },
+  {
+    "value": "IE042",
+    "en": "West",
+    "bg": "West"
+  },
+  {
+    "value": "IE051",
+    "en": "Mid-West",
+    "bg": "Mid-West"
+  },
+  {
+    "value": "IE052",
+    "en": "South-East",
+    "bg": "South-East"
+  },
+  {
+    "value": "IE053",
+    "en": "South-West",
+    "bg": "South-West"
+  },
+  {
+    "value": "IE061",
+    "en": "Dublin",
+    "bg": "Dublin"
+  },
+  {
+    "value": "IE062",
+    "en": "Mid-East",
+    "bg": "Mid-East"
+  },
+  {
+    "value": "IE063",
+    "en": "Midland",
+    "bg": "Midland"
+  },
+  {
+    "value": "IEZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "IS001",
+    "en": "Höfuðborgarsvæði",
+    "bg": "Höfuðborgarsvæði"
+  },
+  {
+    "value": "IS002",
+    "en": "Landsbyggð",
+    "bg": "Landsbyggð"
+  },
+  {
+    "value": "ISZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "ITC11",
+    "en": "Torino",
+    "bg": "Torino"
+  },
+  {
+    "value": "ITC12",
+    "en": "Vercelli",
+    "bg": "Vercelli"
+  },
+  {
+    "value": "ITC13",
+    "en": "Biella",
+    "bg": "Biella"
+  },
+  {
+    "value": "ITC14",
+    "en": "Verbano-Cusio-Ossola",
+    "bg": "Verbano-Cusio-Ossola"
+  },
+  {
+    "value": "ITC15",
+    "en": "Novara",
+    "bg": "Novara"
+  },
+  {
+    "value": "ITC16",
+    "en": "Cuneo",
+    "bg": "Cuneo"
+  },
+  {
+    "value": "ITC17",
+    "en": "Asti",
+    "bg": "Asti"
+  },
+  {
+    "value": "ITC18",
+    "en": "Alessandria",
+    "bg": "Alessandria"
+  },
+  {
+    "value": "ITC20",
+    "en": "Valle d’Aosta/Vallée d’Aoste",
+    "bg": "Valle d’Aosta/Vallée d’Aoste"
+  },
+  {
+    "value": "ITC31",
+    "en": "Imperia",
+    "bg": "Imperia"
+  },
+  {
+    "value": "ITC32",
+    "en": "Savona",
+    "bg": "Savona"
+  },
+  {
+    "value": "ITC33",
+    "en": "Genova",
+    "bg": "Genova"
+  },
+  {
+    "value": "ITC34",
+    "en": "La Spezia",
+    "bg": "La Spezia"
+  },
+  {
+    "value": "ITC41",
+    "en": "Varese",
+    "bg": "Varese"
+  },
+  {
+    "value": "ITC42",
+    "en": "Como",
+    "bg": "Como"
+  },
+  {
+    "value": "ITC43",
+    "en": "Lecco",
+    "bg": "Lecco"
+  },
+  {
+    "value": "ITC44",
+    "en": "Sondrio",
+    "bg": "Sondrio"
+  },
+  {
+    "value": "ITC46",
+    "en": "Bergamo",
+    "bg": "Bergamo"
+  },
+  {
+    "value": "ITC47",
+    "en": "Brescia",
+    "bg": "Brescia"
+  },
+  {
+    "value": "ITC48",
+    "en": "Pavia",
+    "bg": "Pavia"
+  },
+  {
+    "value": "ITC49",
+    "en": "Lodi",
+    "bg": "Lodi"
+  },
+  {
+    "value": "ITC4A",
+    "en": "Cremona",
+    "bg": "Cremona"
+  },
+  {
+    "value": "ITC4B",
+    "en": "Mantova",
+    "bg": "Mantova"
+  },
+  {
+    "value": "ITC4C",
+    "en": "Milano",
+    "bg": "Milano"
+  },
+  {
+    "value": "ITC4D",
+    "en": "Monza e della Brianza",
+    "bg": "Monza e della Brianza"
+  },
+  {
+    "value": "ITF11",
+    "en": "L’Aquila",
+    "bg": "L’Aquila"
+  },
+  {
+    "value": "ITF12",
+    "en": "Teramo",
+    "bg": "Teramo"
+  },
+  {
+    "value": "ITF13",
+    "en": "Pescara",
+    "bg": "Pescara"
+  },
+  {
+    "value": "ITF14",
+    "en": "Chieti",
+    "bg": "Chieti"
+  },
+  {
+    "value": "ITF21",
+    "en": "Isernia",
+    "bg": "Isernia"
+  },
+  {
+    "value": "ITF22",
+    "en": "Campobasso",
+    "bg": "Campobasso"
+  },
+  {
+    "value": "ITF31",
+    "en": "Caserta",
+    "bg": "Caserta"
+  },
+  {
+    "value": "ITF32",
+    "en": "Benevento",
+    "bg": "Benevento"
+  },
+  {
+    "value": "ITF33",
+    "en": "Napoli",
+    "bg": "Napoli"
+  },
+  {
+    "value": "ITF34",
+    "en": "Avellino",
+    "bg": "Avellino"
+  },
+  {
+    "value": "ITF35",
+    "en": "Salerno",
+    "bg": "Salerno"
+  },
+  {
+    "value": "ITF43",
+    "en": "Taranto",
+    "bg": "Taranto"
+  },
+  {
+    "value": "ITF44",
+    "en": "Brindisi",
+    "bg": "Brindisi"
+  },
+  {
+    "value": "ITF45",
+    "en": "Lecce",
+    "bg": "Lecce"
+  },
+  {
+    "value": "ITF46",
+    "en": "Foggia",
+    "bg": "Foggia"
+  },
+  {
+    "value": "ITF47",
+    "en": "Bari",
+    "bg": "Bari"
+  },
+  {
+    "value": "ITF48",
+    "en": "Barletta-Andria-Trani",
+    "bg": "Barletta-Andria-Trani"
+  },
+  {
+    "value": "ITF51",
+    "en": "Potenza",
+    "bg": "Potenza"
+  },
+  {
+    "value": "ITF52",
+    "en": "Matera",
+    "bg": "Matera"
+  },
+  {
+    "value": "ITF61",
+    "en": "Cosenza",
+    "bg": "Cosenza"
+  },
+  {
+    "value": "ITF62",
+    "en": "Crotone",
+    "bg": "Crotone"
+  },
+  {
+    "value": "ITF63",
+    "en": "Catanzaro",
+    "bg": "Catanzaro"
+  },
+  {
+    "value": "ITF64",
+    "en": "Vibo Valentia",
+    "bg": "Vibo Valentia"
+  },
+  {
+    "value": "ITF65",
+    "en": "Reggio Calabria",
+    "bg": "Reggio Calabria"
+  },
+  {
+    "value": "ITG11",
+    "en": "Trapani",
+    "bg": "Trapani"
+  },
+  {
+    "value": "ITG12",
+    "en": "Palermo",
+    "bg": "Palermo"
+  },
+  {
+    "value": "ITG13",
+    "en": "Messina",
+    "bg": "Messina"
+  },
+  {
+    "value": "ITG14",
+    "en": "Agrigento",
+    "bg": "Agrigento"
+  },
+  {
+    "value": "ITG15",
+    "en": "Caltanissetta",
+    "bg": "Caltanissetta"
+  },
+  {
+    "value": "ITG16",
+    "en": "Enna",
+    "bg": "Enna"
+  },
+  {
+    "value": "ITG17",
+    "en": "Catania",
+    "bg": "Catania"
+  },
+  {
+    "value": "ITG18",
+    "en": "Ragusa",
+    "bg": "Ragusa"
+  },
+  {
+    "value": "ITG19",
+    "en": "Siracusa",
+    "bg": "Siracusa"
+  },
+  {
+    "value": "ITG2D",
+    "en": "Sassari",
+    "bg": "Sassari"
+  },
+  {
+    "value": "ITG2E",
+    "en": "Nuoro",
+    "bg": "Nuoro"
+  },
+  {
+    "value": "ITG2F",
+    "en": "Cagliari",
+    "bg": "Cagliari"
+  },
+  {
+    "value": "ITG2G",
+    "en": "Oristano",
+    "bg": "Oristano"
+  },
+  {
+    "value": "ITG2H",
+    "en": "Sud Sardegna",
+    "bg": "Sud Sardegna"
+  },
+  {
+    "value": "ITH10",
+    "en": "Bolzano-Bozen",
+    "bg": "Bolzano-Bozen"
+  },
+  {
+    "value": "ITH20",
+    "en": "Trento",
+    "bg": "Trento"
+  },
+  {
+    "value": "ITH31",
+    "en": "Verona",
+    "bg": "Verona"
+  },
+  {
+    "value": "ITH32",
+    "en": "Vicenza",
+    "bg": "Vicenza"
+  },
+  {
+    "value": "ITH33",
+    "en": "Belluno",
+    "bg": "Belluno"
+  },
+  {
+    "value": "ITH34",
+    "en": "Treviso",
+    "bg": "Treviso"
+  },
+  {
+    "value": "ITH35",
+    "en": "Venezia",
+    "bg": "Venezia"
+  },
+  {
+    "value": "ITH36",
+    "en": "Padova",
+    "bg": "Padova"
+  },
+  {
+    "value": "ITH37",
+    "en": "Rovigo",
+    "bg": "Rovigo"
+  },
+  {
+    "value": "ITH41",
+    "en": "Pordenone",
+    "bg": "Pordenone"
+  },
+  {
+    "value": "ITH42",
+    "en": "Udine",
+    "bg": "Udine"
+  },
+  {
+    "value": "ITH43",
+    "en": "Gorizia",
+    "bg": "Gorizia"
+  },
+  {
+    "value": "ITH44",
+    "en": "Trieste",
+    "bg": "Trieste"
+  },
+  {
+    "value": "ITH51",
+    "en": "Piacenza",
+    "bg": "Piacenza"
+  },
+  {
+    "value": "ITH52",
+    "en": "Parma",
+    "bg": "Parma"
+  },
+  {
+    "value": "ITH53",
+    "en": "Reggio nell’Emilia",
+    "bg": "Reggio nell’Emilia"
+  },
+  {
+    "value": "ITH54",
+    "en": "Modena",
+    "bg": "Modena"
+  },
+  {
+    "value": "ITH55",
+    "en": "Bologna",
+    "bg": "Bologna"
+  },
+  {
+    "value": "ITH56",
+    "en": "Ferrara",
+    "bg": "Ferrara"
+  },
+  {
+    "value": "ITH57",
+    "en": "Ravenna",
+    "bg": "Ravenna"
+  },
+  {
+    "value": "ITH58",
+    "en": "Forlì-Cesena",
+    "bg": "Forlì-Cesena"
+  },
+  {
+    "value": "ITH59",
+    "en": "Rimini",
+    "bg": "Rimini"
+  },
+  {
+    "value": "ITI11",
+    "en": "Massa-Carrara",
+    "bg": "Massa-Carrara"
+  },
+  {
+    "value": "ITI12",
+    "en": "Lucca",
+    "bg": "Lucca"
+  },
+  {
+    "value": "ITI13",
+    "en": "Pistoia",
+    "bg": "Pistoia"
+  },
+  {
+    "value": "ITI14",
+    "en": "Firenze",
+    "bg": "Firenze"
+  },
+  {
+    "value": "ITI15",
+    "en": "Prato",
+    "bg": "Prato"
+  },
+  {
+    "value": "ITI16",
+    "en": "Livorno",
+    "bg": "Livorno"
+  },
+  {
+    "value": "ITI17",
+    "en": "Pisa",
+    "bg": "Pisa"
+  },
+  {
+    "value": "ITI18",
+    "en": "Arezzo",
+    "bg": "Arezzo"
+  },
+  {
+    "value": "ITI19",
+    "en": "Siena",
+    "bg": "Siena"
+  },
+  {
+    "value": "ITI1A",
+    "en": "Grosseto",
+    "bg": "Grosseto"
+  },
+  {
+    "value": "ITI21",
+    "en": "Perugia",
+    "bg": "Perugia"
+  },
+  {
+    "value": "ITI22",
+    "en": "Terni",
+    "bg": "Terni"
+  },
+  {
+    "value": "ITI31",
+    "en": "Pesaro e Urbino",
+    "bg": "Pesaro e Urbino"
+  },
+  {
+    "value": "ITI32",
+    "en": "Ancona",
+    "bg": "Ancona"
+  },
+  {
+    "value": "ITI33",
+    "en": "Macerata",
+    "bg": "Macerata"
+  },
+  {
+    "value": "ITI34",
+    "en": "Ascoli Piceno",
+    "bg": "Ascoli Piceno"
+  },
+  {
+    "value": "ITI35",
+    "en": "Fermo",
+    "bg": "Fermo"
+  },
+  {
+    "value": "ITI41",
+    "en": "Viterbo",
+    "bg": "Viterbo"
+  },
+  {
+    "value": "ITI42",
+    "en": "Rieti",
+    "bg": "Rieti"
+  },
+  {
+    "value": "ITI43",
+    "en": "Roma",
+    "bg": "Roma"
+  },
+  {
+    "value": "ITI44",
+    "en": "Latina",
+    "bg": "Latina"
+  },
+  {
+    "value": "ITI45",
+    "en": "Frosinone",
+    "bg": "Frosinone"
+  },
+  {
+    "value": "ITZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "LI000",
+    "en": "Liechtenstein",
+    "bg": "Liechtenstein"
+  },
+  {
+    "value": "LIZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "LT011",
+    "en": "Vilniaus apskritis",
+    "bg": "Vilniaus apskritis"
+  },
+  {
+    "value": "LT021",
+    "en": "Alytaus apskritis",
+    "bg": "Alytaus apskritis"
+  },
+  {
+    "value": "LT022",
+    "en": "Kauno apskritis",
+    "bg": "Kauno apskritis"
+  },
+  {
+    "value": "LT023",
+    "en": "Klaipėdos apskritis",
+    "bg": "Klaipėdos apskritis"
+  },
+  {
+    "value": "LT024",
+    "en": "Marijampolės apskritis",
+    "bg": "Marijampolės apskritis"
+  },
+  {
+    "value": "LT025",
+    "en": "Panevėžio apskritis",
+    "bg": "Panevėžio apskritis"
+  },
+  {
+    "value": "LT026",
+    "en": "Šiaulių apskritis",
+    "bg": "Šiaulių apskritis"
+  },
+  {
+    "value": "LT027",
+    "en": "Tauragės apskritis",
+    "bg": "Tauragės apskritis"
+  },
+  {
+    "value": "LT028",
+    "en": "Telšių apskritis",
+    "bg": "Telšių apskritis"
+  },
+  {
+    "value": "LT029",
+    "en": "Utenos apskritis",
+    "bg": "Utenos apskritis"
+  },
+  {
+    "value": "LTZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "LU000",
+    "en": "Luxembourg",
+    "bg": "Luxembourg"
+  },
+  {
+    "value": "LUZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "LV005",
+    "en": "Latgale",
+    "bg": "Latgale"
+  },
+  {
+    "value": "LV009",
+    "en": "Zemgale",
+    "bg": "Zemgale"
+  },
+  {
+    "value": "LV00A",
+    "en": "Rīga",
+    "bg": "Rīga"
+  },
+  {
+    "value": "LV00B",
+    "en": "Kurzeme",
+    "bg": "Kurzeme"
+  },
+  {
+    "value": "LV00C",
+    "en": "Vidzeme",
+    "bg": "Vidzeme"
+  },
+  {
+    "value": "LVZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "ME000",
+    "en": "Црна Гора",
+    "bg": "Црна Гора"
+  },
+  {
+    "value": "MEZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "MK001",
+    "en": "Вардарски",
+    "bg": "Вардарски"
+  },
+  {
+    "value": "MK002",
+    "en": "Источен",
+    "bg": "Источен"
+  },
+  {
+    "value": "MK003",
+    "en": "Југозападен",
+    "bg": "Југозападен"
+  },
+  {
+    "value": "MK004",
+    "en": "Југоисточен",
+    "bg": "Југоисточен"
+  },
+  {
+    "value": "MK005",
+    "en": "Пелагониски",
+    "bg": "Пелагониски"
+  },
+  {
+    "value": "MK006",
+    "en": "Полошки",
+    "bg": "Полошки"
+  },
+  {
+    "value": "MK007",
+    "en": "Североисточен",
+    "bg": "Североисточен"
+  },
+  {
+    "value": "MK008",
+    "en": "Скопски",
+    "bg": "Скопски"
+  },
+  {
+    "value": "MKZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "MT001",
+    "en": "Malta",
+    "bg": "Malta"
+  },
+  {
+    "value": "MT002",
+    "en": "Gozo and Comino / Għawdex u Kemmuna",
+    "bg": "Gozo and Comino / Għawdex u Kemmuna"
+  },
+  {
+    "value": "MTZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "NL112",
+    "en": "Delfzijl en omgeving",
+    "bg": "Delfzijl en omgeving"
+  },
+  {
+    "value": "NL114",
+    "en": "Oost-Groningen",
+    "bg": "Oost-Groningen"
+  },
+  {
+    "value": "NL115",
+    "en": "Overig Groningen",
+    "bg": "Overig Groningen"
+  },
+  {
+    "value": "NL126",
+    "en": "Zuidoost-Friesland",
+    "bg": "Zuidoost-Friesland"
+  },
+  {
+    "value": "NL127",
+    "en": "Noord-Friesland",
+    "bg": "Noord-Friesland"
+  },
+  {
+    "value": "NL128",
+    "en": "Zuidwest-Friesland",
+    "bg": "Zuidwest-Friesland"
+  },
+  {
+    "value": "NL131",
+    "en": "Noord-Drenthe",
+    "bg": "Noord-Drenthe"
+  },
+  {
+    "value": "NL132",
+    "en": "Zuidoost-Drenthe",
+    "bg": "Zuidoost-Drenthe"
+  },
+  {
+    "value": "NL133",
+    "en": "Zuidwest-Drenthe",
+    "bg": "Zuidwest-Drenthe"
+  },
+  {
+    "value": "NL211",
+    "en": "Noord-Overijssel",
+    "bg": "Noord-Overijssel"
+  },
+  {
+    "value": "NL212",
+    "en": "Zuidwest-Overijssel",
+    "bg": "Zuidwest-Overijssel"
+  },
+  {
+    "value": "NL213",
+    "en": "Twente",
+    "bg": "Twente"
+  },
+  {
+    "value": "NL221",
+    "en": "Veluwe",
+    "bg": "Veluwe"
+  },
+  {
+    "value": "NL224",
+    "en": "Zuidwest-Gelderland",
+    "bg": "Zuidwest-Gelderland"
+  },
+  {
+    "value": "NL225",
+    "en": "Achterhoek",
+    "bg": "Achterhoek"
+  },
+  {
+    "value": "NL226",
+    "en": "Arnhem/Nijmegen",
+    "bg": "Arnhem/Nijmegen"
+  },
+  {
+    "value": "NL230",
+    "en": "Flevoland",
+    "bg": "Flevoland"
+  },
+  {
+    "value": "NL321",
+    "en": "Kop van Noord-Holland",
+    "bg": "Kop van Noord-Holland"
+  },
+  {
+    "value": "NL323",
+    "en": "IJmond",
+    "bg": "IJmond"
+  },
+  {
+    "value": "NL325",
+    "en": "Zaanstreek",
+    "bg": "Zaanstreek"
+  },
+  {
+    "value": "NL327",
+    "en": "Het Gooi en Vechtstreek",
+    "bg": "Het Gooi en Vechtstreek"
+  },
+  {
+    "value": "NL328",
+    "en": "Alkmaar en omgeving",
+    "bg": "Alkmaar en omgeving"
+  },
+  {
+    "value": "NL32A",
+    "en": "Agglomeratie Haarlem",
+    "bg": "Agglomeratie Haarlem"
+  },
+  {
+    "value": "NL32B",
+    "en": "Groot-Amsterdam",
+    "bg": "Groot-Amsterdam"
+  },
+  {
+    "value": "NL341",
+    "en": "Zeeuwsch-Vlaanderen",
+    "bg": "Zeeuwsch-Vlaanderen"
+  },
+  {
+    "value": "NL342",
+    "en": "Overig Zeeland",
+    "bg": "Overig Zeeland"
+  },
+  {
+    "value": "NL350",
+    "en": "Utrecht",
+    "bg": "Utrecht"
+  },
+  {
+    "value": "NL361",
+    "en": "Agglomeratie ’s-Gravenhage",
+    "bg": "Agglomeratie ’s-Gravenhage"
+  },
+  {
+    "value": "NL362",
+    "en": "Delft en Westland",
+    "bg": "Delft en Westland"
+  },
+  {
+    "value": "NL363",
+    "en": "Agglomeratie Leiden en Bollenstreek",
+    "bg": "Agglomeratie Leiden en Bollenstreek"
+  },
+  {
+    "value": "NL364",
+    "en": "Zuidoost-Zuid-Holland",
+    "bg": "Zuidoost-Zuid-Holland"
+  },
+  {
+    "value": "NL365",
+    "en": "Oost-Zuid-Holland",
+    "bg": "Oost-Zuid-Holland"
+  },
+  {
+    "value": "NL366",
+    "en": "Groot-Rijnmond",
+    "bg": "Groot-Rijnmond"
+  },
+  {
+    "value": "NL411",
+    "en": "West-Noord-Brabant",
+    "bg": "West-Noord-Brabant"
+  },
+  {
+    "value": "NL414",
+    "en": "Zuidoost-Noord-Brabant",
+    "bg": "Zuidoost-Noord-Brabant"
+  },
+  {
+    "value": "NL415",
+    "en": "Midden-Noord-Brabant",
+    "bg": "Midden-Noord-Brabant"
+  },
+  {
+    "value": "NL416",
+    "en": "Noordoost-Noord-Brabant",
+    "bg": "Noordoost-Noord-Brabant"
+  },
+  {
+    "value": "NL421",
+    "en": "Noord-Limburg",
+    "bg": "Noord-Limburg"
+  },
+  {
+    "value": "NL422",
+    "en": "Midden-Limburg",
+    "bg": "Midden-Limburg"
+  },
+  {
+    "value": "NL423",
+    "en": "Zuid-Limburg",
+    "bg": "Zuid-Limburg"
+  },
+  {
+    "value": "NLZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "NO020",
+    "en": "Innlandet",
+    "bg": "Innlandet"
+  },
+  {
+    "value": "NO060",
+    "en": "Trøndelag/Trööndelage",
+    "bg": "Trøndelag/Trööndelage"
+  },
+  {
+    "value": "NO071",
+    "en": "Nordland/Nordlánnda",
+    "bg": "Nordland/Nordlánnda"
+  },
+  {
+    "value": "NO072",
+    "en": "Troms/Romsa/Tromssa",
+    "bg": "Troms/Romsa/Tromssa"
+  },
+  {
+    "value": "NO073",
+    "en": "Finnmark/Finnmárku/Finmarkku",
+    "bg": "Finnmark/Finnmárku/Finmarkku"
+  },
+  {
+    "value": "NO081",
+    "en": "Oslo",
+    "bg": "Oslo"
+  },
+  {
+    "value": "NO083",
+    "en": "Østfold",
+    "bg": "Østfold"
+  },
+  {
+    "value": "NO084",
+    "en": "Akershus",
+    "bg": "Akershus"
+  },
+  {
+    "value": "NO085",
+    "en": "Buskerud",
+    "bg": "Buskerud"
+  },
+  {
+    "value": "NO092",
+    "en": "Agder",
+    "bg": "Agder"
+  },
+  {
+    "value": "NO093",
+    "en": "Vestfold",
+    "bg": "Vestfold"
+  },
+  {
+    "value": "NO094",
+    "en": "Telemark",
+    "bg": "Telemark"
+  },
+  {
+    "value": "NO0A1",
+    "en": "Rogaland",
+    "bg": "Rogaland"
+  },
+  {
+    "value": "NO0A2",
+    "en": "Vestland",
+    "bg": "Vestland"
+  },
+  {
+    "value": "NO0A3",
+    "en": "Møre og Romsdal",
+    "bg": "Møre og Romsdal"
+  },
+  {
+    "value": "NO0B1",
+    "en": "Jan Mayen",
+    "bg": "Jan Mayen"
+  },
+  {
+    "value": "NO0B2",
+    "en": "Svalbard",
+    "bg": "Svalbard"
+  },
+  {
+    "value": "NOZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "PL213",
+    "en": "Miasto Kraków",
+    "bg": "Miasto Kraków"
+  },
+  {
+    "value": "PL214",
+    "en": "Krakowski",
+    "bg": "Krakowski"
+  },
+  {
+    "value": "PL217",
+    "en": "Tarnowski",
+    "bg": "Tarnowski"
+  },
+  {
+    "value": "PL218",
+    "en": "Nowosądecki",
+    "bg": "Nowosądecki"
+  },
+  {
+    "value": "PL219",
+    "en": "Nowotarski",
+    "bg": "Nowotarski"
+  },
+  {
+    "value": "PL21A",
+    "en": "Oświęcimski",
+    "bg": "Oświęcimski"
+  },
+  {
+    "value": "PL224",
+    "en": "Częstochowski",
+    "bg": "Częstochowski"
+  },
+  {
+    "value": "PL225",
+    "en": "Bielski",
+    "bg": "Bielski"
+  },
+  {
+    "value": "PL227",
+    "en": "Rybnicki",
+    "bg": "Rybnicki"
+  },
+  {
+    "value": "PL228",
+    "en": "Bytomski",
+    "bg": "Bytomski"
+  },
+  {
+    "value": "PL229",
+    "en": "Gliwicki",
+    "bg": "Gliwicki"
+  },
+  {
+    "value": "PL22A",
+    "en": "Katowicki",
+    "bg": "Katowicki"
+  },
+  {
+    "value": "PL22B",
+    "en": "Sosnowiecki",
+    "bg": "Sosnowiecki"
+  },
+  {
+    "value": "PL22C",
+    "en": "Tyski",
+    "bg": "Tyski"
+  },
+  {
+    "value": "PL411",
+    "en": "Pilski",
+    "bg": "Pilski"
+  },
+  {
+    "value": "PL414",
+    "en": "Koniński",
+    "bg": "Koniński"
+  },
+  {
+    "value": "PL415",
+    "en": "Miasto Poznań",
+    "bg": "Miasto Poznań"
+  },
+  {
+    "value": "PL416",
+    "en": "Kaliski",
+    "bg": "Kaliski"
+  },
+  {
+    "value": "PL417",
+    "en": "Leszczyński",
+    "bg": "Leszczyński"
+  },
+  {
+    "value": "PL418",
+    "en": "Poznański",
+    "bg": "Poznański"
+  },
+  {
+    "value": "PL424",
+    "en": "Miasto Szczecin",
+    "bg": "Miasto Szczecin"
+  },
+  {
+    "value": "PL426",
+    "en": "Koszaliński",
+    "bg": "Koszaliński"
+  },
+  {
+    "value": "PL427",
+    "en": "Szczecinecko-pyrzycki",
+    "bg": "Szczecinecko-pyrzycki"
+  },
+  {
+    "value": "PL428",
+    "en": "Szczeciński",
+    "bg": "Szczeciński"
+  },
+  {
+    "value": "PL431",
+    "en": "Gorzowski",
+    "bg": "Gorzowski"
+  },
+  {
+    "value": "PL432",
+    "en": "Zielonogórski",
+    "bg": "Zielonogórski"
+  },
+  {
+    "value": "PL514",
+    "en": "Miasto Wrocław",
+    "bg": "Miasto Wrocław"
+  },
+  {
+    "value": "PL515",
+    "en": "Jeleniogórski",
+    "bg": "Jeleniogórski"
+  },
+  {
+    "value": "PL516",
+    "en": "Legnicko-Głogowski",
+    "bg": "Legnicko-Głogowski"
+  },
+  {
+    "value": "PL517",
+    "en": "Wałbrzyski",
+    "bg": "Wałbrzyski"
+  },
+  {
+    "value": "PL518",
+    "en": "Wrocławski",
+    "bg": "Wrocławski"
+  },
+  {
+    "value": "PL523",
+    "en": "Nyski",
+    "bg": "Nyski"
+  },
+  {
+    "value": "PL524",
+    "en": "Opolski",
+    "bg": "Opolski"
+  },
+  {
+    "value": "PL613",
+    "en": "Bydgosko-Toruński",
+    "bg": "Bydgosko-Toruński"
+  },
+  {
+    "value": "PL616",
+    "en": "Grudziądzki",
+    "bg": "Grudziądzki"
+  },
+  {
+    "value": "PL617",
+    "en": "Inowrocławski",
+    "bg": "Inowrocławski"
+  },
+  {
+    "value": "PL618",
+    "en": "Świecki",
+    "bg": "Świecki"
+  },
+  {
+    "value": "PL619",
+    "en": "Włocławski",
+    "bg": "Włocławski"
+  },
+  {
+    "value": "PL621",
+    "en": "Elbląski",
+    "bg": "Elbląski"
+  },
+  {
+    "value": "PL622",
+    "en": "Olsztyński",
+    "bg": "Olsztyński"
+  },
+  {
+    "value": "PL623",
+    "en": "Ełcki",
+    "bg": "Ełcki"
+  },
+  {
+    "value": "PL633",
+    "en": "Trójmiejski",
+    "bg": "Trójmiejski"
+  },
+  {
+    "value": "PL634",
+    "en": "Gdański",
+    "bg": "Gdański"
+  },
+  {
+    "value": "PL636",
+    "en": "Słupski",
+    "bg": "Słupski"
+  },
+  {
+    "value": "PL637",
+    "en": "Chojnicki",
+    "bg": "Chojnicki"
+  },
+  {
+    "value": "PL638",
+    "en": "Starogardzki",
+    "bg": "Starogardzki"
+  },
+  {
+    "value": "PL711",
+    "en": "Miasto Łódź",
+    "bg": "Miasto Łódź"
+  },
+  {
+    "value": "PL712",
+    "en": "Łódzki",
+    "bg": "Łódzki"
+  },
+  {
+    "value": "PL713",
+    "en": "Piotrkowski",
+    "bg": "Piotrkowski"
+  },
+  {
+    "value": "PL714",
+    "en": "Sieradzki",
+    "bg": "Sieradzki"
+  },
+  {
+    "value": "PL715",
+    "en": "Skierniewicki",
+    "bg": "Skierniewicki"
+  },
+  {
+    "value": "PL721",
+    "en": "Kielecki",
+    "bg": "Kielecki"
+  },
+  {
+    "value": "PL722",
+    "en": "Sandomiersko-jędrzejowski",
+    "bg": "Sandomiersko-jędrzejowski"
+  },
+  {
+    "value": "PL811",
+    "en": "Bialski",
+    "bg": "Bialski"
+  },
+  {
+    "value": "PL812",
+    "en": "Chełmsko-zamojski",
+    "bg": "Chełmsko-zamojski"
+  },
+  {
+    "value": "PL814",
+    "en": "Lubelski",
+    "bg": "Lubelski"
+  },
+  {
+    "value": "PL815",
+    "en": "Puławski",
+    "bg": "Puławski"
+  },
+  {
+    "value": "PL821",
+    "en": "Krośnieński",
+    "bg": "Krośnieński"
+  },
+  {
+    "value": "PL822",
+    "en": "Przemyski",
+    "bg": "Przemyski"
+  },
+  {
+    "value": "PL823",
+    "en": "Rzeszowski",
+    "bg": "Rzeszowski"
+  },
+  {
+    "value": "PL824",
+    "en": "Tarnobrzeski",
+    "bg": "Tarnobrzeski"
+  },
+  {
+    "value": "PL841",
+    "en": "Białostocki",
+    "bg": "Białostocki"
+  },
+  {
+    "value": "PL842",
+    "en": "Łomżyński",
+    "bg": "Łomżyński"
+  },
+  {
+    "value": "PL843",
+    "en": "Suwalski",
+    "bg": "Suwalski"
+  },
+  {
+    "value": "PL911",
+    "en": "Miasto Warszawa",
+    "bg": "Miasto Warszawa"
+  },
+  {
+    "value": "PL912",
+    "en": "Warszawski wschodni",
+    "bg": "Warszawski wschodni"
+  },
+  {
+    "value": "PL913",
+    "en": "Warszawski zachodni",
+    "bg": "Warszawski zachodni"
+  },
+  {
+    "value": "PL921",
+    "en": "Radomski",
+    "bg": "Radomski"
+  },
+  {
+    "value": "PL922",
+    "en": "Ciechanowski",
+    "bg": "Ciechanowski"
+  },
+  {
+    "value": "PL923",
+    "en": "Płocki",
+    "bg": "Płocki"
+  },
+  {
+    "value": "PL924",
+    "en": "Ostrołęcki",
+    "bg": "Ostrołęcki"
+  },
+  {
+    "value": "PL925",
+    "en": "Siedlecki",
+    "bg": "Siedlecki"
+  },
+  {
+    "value": "PL926",
+    "en": "Żyrardowski",
+    "bg": "Żyrardowski"
+  },
+  {
+    "value": "PLZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "PT111",
+    "en": "Alto Minho",
+    "bg": "Alto Minho"
+  },
+  {
+    "value": "PT112",
+    "en": "Cávado",
+    "bg": "Cávado"
+  },
+  {
+    "value": "PT119",
+    "en": "Ave",
+    "bg": "Ave"
+  },
+  {
+    "value": "PT11A",
+    "en": "Área Metropolitana do Porto",
+    "bg": "Área Metropolitana do Porto"
+  },
+  {
+    "value": "PT11B",
+    "en": "Alto Tâmega e Barroso",
+    "bg": "Alto Tâmega e Barroso"
+  },
+  {
+    "value": "PT11C",
+    "en": "Tâmega e Sousa",
+    "bg": "Tâmega e Sousa"
+  },
+  {
+    "value": "PT11D",
+    "en": "Douro",
+    "bg": "Douro"
+  },
+  {
+    "value": "PT11E",
+    "en": "Terras de Trás-os-Montes",
+    "bg": "Terras de Trás-os-Montes"
+  },
+  {
+    "value": "PT150",
+    "en": "Algarve",
+    "bg": "Algarve"
+  },
+  {
+    "value": "PT191",
+    "en": "Região de Aveiro",
+    "bg": "Região de Aveiro"
+  },
+  {
+    "value": "PT192",
+    "en": "Região de Coimbra",
+    "bg": "Região de Coimbra"
+  },
+  {
+    "value": "PT193",
+    "en": "Região de Leiria",
+    "bg": "Região de Leiria"
+  },
+  {
+    "value": "PT194",
+    "en": "Viseu Dão Lafões",
+    "bg": "Viseu Dão Lafões"
+  },
+  {
+    "value": "PT195",
+    "en": "Beira Baixa",
+    "bg": "Beira Baixa"
+  },
+  {
+    "value": "PT196",
+    "en": "Beiras e Serra da Estrela",
+    "bg": "Beiras e Serra da Estrela"
+  },
+  {
+    "value": "PT1A0",
+    "en": "Grande Lisboa",
+    "bg": "Grande Lisboa"
+  },
+  {
+    "value": "PT1B0",
+    "en": "Península de Setúbal",
+    "bg": "Península de Setúbal"
+  },
+  {
+    "value": "PT1C1",
+    "en": "Alentejo Litoral",
+    "bg": "Alentejo Litoral"
+  },
+  {
+    "value": "PT1C2",
+    "en": "Baixo Alentejo",
+    "bg": "Baixo Alentejo"
+  },
+  {
+    "value": "PT1C3",
+    "en": "Alto Alentejo",
+    "bg": "Alto Alentejo"
+  },
+  {
+    "value": "PT1C4",
+    "en": "Alentejo Central",
+    "bg": "Alentejo Central"
+  },
+  {
+    "value": "PT1D1",
+    "en": "Oeste",
+    "bg": "Oeste"
+  },
+  {
+    "value": "PT1D2",
+    "en": "Médio Tejo",
+    "bg": "Médio Tejo"
+  },
+  {
+    "value": "PT1D3",
+    "en": "Lezíria do Tejo",
+    "bg": "Lezíria do Tejo"
+  },
+  {
+    "value": "PT200",
+    "en": "Região Autónoma dos Açores",
+    "bg": "Região Autónoma dos Açores"
+  },
+  {
+    "value": "PT300",
+    "en": "Região Autónoma da Madeira",
+    "bg": "Região Autónoma da Madeira"
+  },
+  {
+    "value": "PTZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "RO111",
+    "en": "Bihor",
+    "bg": "Bihor"
+  },
+  {
+    "value": "RO112",
+    "en": "Bistriţa-Năsăud",
+    "bg": "Bistriţa-Năsăud"
+  },
+  {
+    "value": "RO113",
+    "en": "Cluj",
+    "bg": "Cluj"
+  },
+  {
+    "value": "RO114",
+    "en": "Maramureş",
+    "bg": "Maramureş"
+  },
+  {
+    "value": "RO115",
+    "en": "Satu Mare",
+    "bg": "Satu Mare"
+  },
+  {
+    "value": "RO116",
+    "en": "Sălaj",
+    "bg": "Sălaj"
+  },
+  {
+    "value": "RO121",
+    "en": "Alba",
+    "bg": "Alba"
+  },
+  {
+    "value": "RO122",
+    "en": "Braşov",
+    "bg": "Braşov"
+  },
+  {
+    "value": "RO123",
+    "en": "Covasna",
+    "bg": "Covasna"
+  },
+  {
+    "value": "RO124",
+    "en": "Harghita",
+    "bg": "Harghita"
+  },
+  {
+    "value": "RO125",
+    "en": "Mureş",
+    "bg": "Mureş"
+  },
+  {
+    "value": "RO126",
+    "en": "Sibiu",
+    "bg": "Sibiu"
+  },
+  {
+    "value": "RO211",
+    "en": "Bacău",
+    "bg": "Bacău"
+  },
+  {
+    "value": "RO212",
+    "en": "Botoşani",
+    "bg": "Botoşani"
+  },
+  {
+    "value": "RO213",
+    "en": "Iaşi",
+    "bg": "Iaşi"
+  },
+  {
+    "value": "RO214",
+    "en": "Neamţ",
+    "bg": "Neamţ"
+  },
+  {
+    "value": "RO215",
+    "en": "Suceava",
+    "bg": "Suceava"
+  },
+  {
+    "value": "RO216",
+    "en": "Vaslui",
+    "bg": "Vaslui"
+  },
+  {
+    "value": "RO221",
+    "en": "Brăila",
+    "bg": "Brăila"
+  },
+  {
+    "value": "RO222",
+    "en": "Buzău",
+    "bg": "Buzău"
+  },
+  {
+    "value": "RO223",
+    "en": "Constanţa",
+    "bg": "Constanţa"
+  },
+  {
+    "value": "RO224",
+    "en": "Galaţi",
+    "bg": "Galaţi"
+  },
+  {
+    "value": "RO225",
+    "en": "Tulcea",
+    "bg": "Tulcea"
+  },
+  {
+    "value": "RO226",
+    "en": "Vrancea",
+    "bg": "Vrancea"
+  },
+  {
+    "value": "RO311",
+    "en": "Argeş",
+    "bg": "Argeş"
+  },
+  {
+    "value": "RO312",
+    "en": "Călăraşi",
+    "bg": "Călăraşi"
+  },
+  {
+    "value": "RO313",
+    "en": "Dâmboviţa",
+    "bg": "Dâmboviţa"
+  },
+  {
+    "value": "RO314",
+    "en": "Giurgiu",
+    "bg": "Giurgiu"
+  },
+  {
+    "value": "RO315",
+    "en": "Ialomiţa",
+    "bg": "Ialomiţa"
+  },
+  {
+    "value": "RO316",
+    "en": "Prahova",
+    "bg": "Prahova"
+  },
+  {
+    "value": "RO317",
+    "en": "Teleorman",
+    "bg": "Teleorman"
+  },
+  {
+    "value": "RO321",
+    "en": "Bucureşti",
+    "bg": "Bucureşti"
+  },
+  {
+    "value": "RO322",
+    "en": "Ilfov",
+    "bg": "Ilfov"
+  },
+  {
+    "value": "RO411",
+    "en": "Dolj",
+    "bg": "Dolj"
+  },
+  {
+    "value": "RO412",
+    "en": "Gorj",
+    "bg": "Gorj"
+  },
+  {
+    "value": "RO413",
+    "en": "Mehedinţi",
+    "bg": "Mehedinţi"
+  },
+  {
+    "value": "RO414",
+    "en": "Olt",
+    "bg": "Olt"
+  },
+  {
+    "value": "RO415",
+    "en": "Vâlcea",
+    "bg": "Vâlcea"
+  },
+  {
+    "value": "RO421",
+    "en": "Arad",
+    "bg": "Arad"
+  },
+  {
+    "value": "RO422",
+    "en": "Caraş-Severin",
+    "bg": "Caraş-Severin"
+  },
+  {
+    "value": "RO423",
+    "en": "Hunedoara",
+    "bg": "Hunedoara"
+  },
+  {
+    "value": "RO424",
+    "en": "Timiş",
+    "bg": "Timiş"
+  },
+  {
+    "value": "ROZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "RS110",
+    "en": "Београдска област",
+    "bg": "Београдска област"
+  },
+  {
+    "value": "RS121",
+    "en": "Западнобачка област",
+    "bg": "Западнобачка област"
+  },
+  {
+    "value": "RS122",
+    "en": "Јужнобанатска област",
+    "bg": "Јужнобанатска област"
+  },
+  {
+    "value": "RS123",
+    "en": "Јужнобачка област",
+    "bg": "Јужнобачка област"
+  },
+  {
+    "value": "RS124",
+    "en": "Севернобанатска област",
+    "bg": "Севернобанатска област"
+  },
+  {
+    "value": "RS125",
+    "en": "Севернобачка област",
+    "bg": "Севернобачка област"
+  },
+  {
+    "value": "RS126",
+    "en": "Средњобанатска област",
+    "bg": "Средњобанатска област"
+  },
+  {
+    "value": "RS127",
+    "en": "Сремска област",
+    "bg": "Сремска област"
+  },
+  {
+    "value": "RS211",
+    "en": "Златиборска област",
+    "bg": "Златиборска област"
+  },
+  {
+    "value": "RS212",
+    "en": "Колубарска област",
+    "bg": "Колубарска област"
+  },
+  {
+    "value": "RS213",
+    "en": "Мачванска област",
+    "bg": "Мачванска област"
+  },
+  {
+    "value": "RS214",
+    "en": "Моравичка област",
+    "bg": "Моравичка област"
+  },
+  {
+    "value": "RS215",
+    "en": "Поморавска област",
+    "bg": "Поморавска област"
+  },
+  {
+    "value": "RS216",
+    "en": "Расинска област",
+    "bg": "Расинска област"
+  },
+  {
+    "value": "RS217",
+    "en": "Рашка област",
+    "bg": "Рашка област"
+  },
+  {
+    "value": "RS218",
+    "en": "Шумадијска област",
+    "bg": "Шумадијска област"
+  },
+  {
+    "value": "RS221",
+    "en": "Борска област",
+    "bg": "Борска област"
+  },
+  {
+    "value": "RS222",
+    "en": "Браничевска област",
+    "bg": "Браничевска област"
+  },
+  {
+    "value": "RS223",
+    "en": "Зајечарска област",
+    "bg": "Зајечарска област"
+  },
+  {
+    "value": "RS224",
+    "en": "Јабланичка област",
+    "bg": "Јабланичка област"
+  },
+  {
+    "value": "RS225",
+    "en": "Нишавска област",
+    "bg": "Нишавска област"
+  },
+  {
+    "value": "RS226",
+    "en": "Пиротска област",
+    "bg": "Пиротска област"
+  },
+  {
+    "value": "RS227",
+    "en": "Подунавска област",
+    "bg": "Подунавска област"
+  },
+  {
+    "value": "RS228",
+    "en": "Пчињска област",
+    "bg": "Пчињска област"
+  },
+  {
+    "value": "RS229",
+    "en": "Топличка област",
+    "bg": "Топличка област"
+  },
+  {
+    "value": "RSZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "SE110",
+    "en": "Stockholms län",
+    "bg": "Stockholms län"
+  },
+  {
+    "value": "SE121",
+    "en": "Uppsala län",
+    "bg": "Uppsala län"
+  },
+  {
+    "value": "SE122",
+    "en": "Södermanlands län",
+    "bg": "Södermanlands län"
+  },
+  {
+    "value": "SE123",
+    "en": "Östergötlands län",
+    "bg": "Östergötlands län"
+  },
+  {
+    "value": "SE124",
+    "en": "Örebro län",
+    "bg": "Örebro län"
+  },
+  {
+    "value": "SE125",
+    "en": "Västmanlands län",
+    "bg": "Västmanlands län"
+  },
+  {
+    "value": "SE211",
+    "en": "Jönköpings län",
+    "bg": "Jönköpings län"
+  },
+  {
+    "value": "SE212",
+    "en": "Kronobergs län",
+    "bg": "Kronobergs län"
+  },
+  {
+    "value": "SE213",
+    "en": "Kalmar län",
+    "bg": "Kalmar län"
+  },
+  {
+    "value": "SE214",
+    "en": "Gotlands län",
+    "bg": "Gotlands län"
+  },
+  {
+    "value": "SE221",
+    "en": "Blekinge län",
+    "bg": "Blekinge län"
+  },
+  {
+    "value": "SE224",
+    "en": "Skåne län",
+    "bg": "Skåne län"
+  },
+  {
+    "value": "SE231",
+    "en": "Hallands län",
+    "bg": "Hallands län"
+  },
+  {
+    "value": "SE232",
+    "en": "Västra Götalands län",
+    "bg": "Västra Götalands län"
+  },
+  {
+    "value": "SE311",
+    "en": "Värmlands län",
+    "bg": "Värmlands län"
+  },
+  {
+    "value": "SE312",
+    "en": "Dalarnas län",
+    "bg": "Dalarnas län"
+  },
+  {
+    "value": "SE313",
+    "en": "Gävleborgs län",
+    "bg": "Gävleborgs län"
+  },
+  {
+    "value": "SE321",
+    "en": "Västernorrlands län",
+    "bg": "Västernorrlands län"
+  },
+  {
+    "value": "SE322",
+    "en": "Jämtlands län",
+    "bg": "Jämtlands län"
+  },
+  {
+    "value": "SE331",
+    "en": "Västerbottens län",
+    "bg": "Västerbottens län"
+  },
+  {
+    "value": "SE332",
+    "en": "Norrbottens län",
+    "bg": "Norrbottens län"
+  },
+  {
+    "value": "SEZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "SI031",
+    "en": "Pomurska",
+    "bg": "Pomurska"
+  },
+  {
+    "value": "SI032",
+    "en": "Podravska",
+    "bg": "Podravska"
+  },
+  {
+    "value": "SI033",
+    "en": "Koroška",
+    "bg": "Koroška"
+  },
+  {
+    "value": "SI034",
+    "en": "Savinjska",
+    "bg": "Savinjska"
+  },
+  {
+    "value": "SI035",
+    "en": "Zasavska",
+    "bg": "Zasavska"
+  },
+  {
+    "value": "SI036",
+    "en": "Posavska",
+    "bg": "Posavska"
+  },
+  {
+    "value": "SI037",
+    "en": "Jugovzhodna Slovenija",
+    "bg": "Jugovzhodna Slovenija"
+  },
+  {
+    "value": "SI038",
+    "en": "Primorsko-notranjska",
+    "bg": "Primorsko-notranjska"
+  },
+  {
+    "value": "SI041",
+    "en": "Osrednjeslovenska",
+    "bg": "Osrednjeslovenska"
+  },
+  {
+    "value": "SI042",
+    "en": "Gorenjska",
+    "bg": "Gorenjska"
+  },
+  {
+    "value": "SI043",
+    "en": "Goriška",
+    "bg": "Goriška"
+  },
+  {
+    "value": "SI044",
+    "en": "Obalno-kraška",
+    "bg": "Obalno-kraška"
+  },
+  {
+    "value": "SIZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "SK010",
+    "en": "Bratislavský kraj",
+    "bg": "Bratislavský kraj"
+  },
+  {
+    "value": "SK021",
+    "en": "Trnavský kraj",
+    "bg": "Trnavský kraj"
+  },
+  {
+    "value": "SK022",
+    "en": "Trenčiansky kraj",
+    "bg": "Trenčiansky kraj"
+  },
+  {
+    "value": "SK023",
+    "en": "Nitriansky kraj",
+    "bg": "Nitriansky kraj"
+  },
+  {
+    "value": "SK031",
+    "en": "Žilinský kraj",
+    "bg": "Žilinský kraj"
+  },
+  {
+    "value": "SK032",
+    "en": "Banskobystrický kraj",
+    "bg": "Banskobystrický kraj"
+  },
+  {
+    "value": "SK041",
+    "en": "Prešovský kraj",
+    "bg": "Prešovský kraj"
+  },
+  {
+    "value": "SK042",
+    "en": "Košický kraj",
+    "bg": "Košický kraj"
+  },
+  {
+    "value": "SKZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "TR100",
+    "en": "İstanbul",
+    "bg": "İstanbul"
+  },
+  {
+    "value": "TR211",
+    "en": "Tekirdağ",
+    "bg": "Tekirdağ"
+  },
+  {
+    "value": "TR212",
+    "en": "Edirne",
+    "bg": "Edirne"
+  },
+  {
+    "value": "TR213",
+    "en": "Kırklareli",
+    "bg": "Kırklareli"
+  },
+  {
+    "value": "TR221",
+    "en": "Balıkesir",
+    "bg": "Balıkesir"
+  },
+  {
+    "value": "TR222",
+    "en": "Çanakkale",
+    "bg": "Çanakkale"
+  },
+  {
+    "value": "TR310",
+    "en": "İzmir",
+    "bg": "İzmir"
+  },
+  {
+    "value": "TR321",
+    "en": "Aydın",
+    "bg": "Aydın"
+  },
+  {
+    "value": "TR322",
+    "en": "Denizli",
+    "bg": "Denizli"
+  },
+  {
+    "value": "TR323",
+    "en": "Muğla",
+    "bg": "Muğla"
+  },
+  {
+    "value": "TR331",
+    "en": "Manisa",
+    "bg": "Manisa"
+  },
+  {
+    "value": "TR332",
+    "en": "Afyonkarahisar",
+    "bg": "Afyonkarahisar"
+  },
+  {
+    "value": "TR333",
+    "en": "Kütahya",
+    "bg": "Kütahya"
+  },
+  {
+    "value": "TR334",
+    "en": "Uşak",
+    "bg": "Uşak"
+  },
+  {
+    "value": "TR411",
+    "en": "Bursa",
+    "bg": "Bursa"
+  },
+  {
+    "value": "TR412",
+    "en": "Eskişehir",
+    "bg": "Eskişehir"
+  },
+  {
+    "value": "TR413",
+    "en": "Bilecik",
+    "bg": "Bilecik"
+  },
+  {
+    "value": "TR421",
+    "en": "Kocaeli",
+    "bg": "Kocaeli"
+  },
+  {
+    "value": "TR422",
+    "en": "Sakarya",
+    "bg": "Sakarya"
+  },
+  {
+    "value": "TR423",
+    "en": "Düzce",
+    "bg": "Düzce"
+  },
+  {
+    "value": "TR424",
+    "en": "Bolu",
+    "bg": "Bolu"
+  },
+  {
+    "value": "TR425",
+    "en": "Yalova",
+    "bg": "Yalova"
+  },
+  {
+    "value": "TR510",
+    "en": "Ankara",
+    "bg": "Ankara"
+  },
+  {
+    "value": "TR521",
+    "en": "Konya",
+    "bg": "Konya"
+  },
+  {
+    "value": "TR522",
+    "en": "Karaman",
+    "bg": "Karaman"
+  },
+  {
+    "value": "TR611",
+    "en": "Antalya",
+    "bg": "Antalya"
+  },
+  {
+    "value": "TR612",
+    "en": "Isparta",
+    "bg": "Isparta"
+  },
+  {
+    "value": "TR613",
+    "en": "Burdur",
+    "bg": "Burdur"
+  },
+  {
+    "value": "TR621",
+    "en": "Adana",
+    "bg": "Adana"
+  },
+  {
+    "value": "TR622",
+    "en": "Mersin",
+    "bg": "Mersin"
+  },
+  {
+    "value": "TR631",
+    "en": "Hatay",
+    "bg": "Hatay"
+  },
+  {
+    "value": "TR632",
+    "en": "Kahramanmaraş",
+    "bg": "Kahramanmaraş"
+  },
+  {
+    "value": "TR633",
+    "en": "Osmaniye",
+    "bg": "Osmaniye"
+  },
+  {
+    "value": "TR711",
+    "en": "Kırıkkale",
+    "bg": "Kırıkkale"
+  },
+  {
+    "value": "TR712",
+    "en": "Aksaray",
+    "bg": "Aksaray"
+  },
+  {
+    "value": "TR713",
+    "en": "Niğde",
+    "bg": "Niğde"
+  },
+  {
+    "value": "TR714",
+    "en": "Nevşehir",
+    "bg": "Nevşehir"
+  },
+  {
+    "value": "TR715",
+    "en": "Kırşehir",
+    "bg": "Kırşehir"
+  },
+  {
+    "value": "TR721",
+    "en": "Kayseri",
+    "bg": "Kayseri"
+  },
+  {
+    "value": "TR722",
+    "en": "Sivas",
+    "bg": "Sivas"
+  },
+  {
+    "value": "TR723",
+    "en": "Yozgat",
+    "bg": "Yozgat"
+  },
+  {
+    "value": "TR811",
+    "en": "Zonguldak",
+    "bg": "Zonguldak"
+  },
+  {
+    "value": "TR812",
+    "en": "Karabük",
+    "bg": "Karabük"
+  },
+  {
+    "value": "TR813",
+    "en": "Bartın",
+    "bg": "Bartın"
+  },
+  {
+    "value": "TR821",
+    "en": "Kastamonu",
+    "bg": "Kastamonu"
+  },
+  {
+    "value": "TR822",
+    "en": "Çankırı",
+    "bg": "Çankırı"
+  },
+  {
+    "value": "TR823",
+    "en": "Sinop",
+    "bg": "Sinop"
+  },
+  {
+    "value": "TR831",
+    "en": "Samsun",
+    "bg": "Samsun"
+  },
+  {
+    "value": "TR832",
+    "en": "Tokat",
+    "bg": "Tokat"
+  },
+  {
+    "value": "TR833",
+    "en": "Çorum",
+    "bg": "Çorum"
+  },
+  {
+    "value": "TR834",
+    "en": "Amasya",
+    "bg": "Amasya"
+  },
+  {
+    "value": "TR901",
+    "en": "Trabzon",
+    "bg": "Trabzon"
+  },
+  {
+    "value": "TR902",
+    "en": "Ordu",
+    "bg": "Ordu"
+  },
+  {
+    "value": "TR903",
+    "en": "Giresun",
+    "bg": "Giresun"
+  },
+  {
+    "value": "TR904",
+    "en": "Rize",
+    "bg": "Rize"
+  },
+  {
+    "value": "TR905",
+    "en": "Artvin",
+    "bg": "Artvin"
+  },
+  {
+    "value": "TR906",
+    "en": "Gümüşhane",
+    "bg": "Gümüşhane"
+  },
+  {
+    "value": "TRA11",
+    "en": "Erzurum",
+    "bg": "Erzurum"
+  },
+  {
+    "value": "TRA12",
+    "en": "Erzincan",
+    "bg": "Erzincan"
+  },
+  {
+    "value": "TRA13",
+    "en": "Bayburt",
+    "bg": "Bayburt"
+  },
+  {
+    "value": "TRA21",
+    "en": "Ağrı",
+    "bg": "Ağrı"
+  },
+  {
+    "value": "TRA22",
+    "en": "Kars",
+    "bg": "Kars"
+  },
+  {
+    "value": "TRA23",
+    "en": "Iğdır",
+    "bg": "Iğdır"
+  },
+  {
+    "value": "TRA24",
+    "en": "Ardahan",
+    "bg": "Ardahan"
+  },
+  {
+    "value": "TRB11",
+    "en": "Malatya",
+    "bg": "Malatya"
+  },
+  {
+    "value": "TRB12",
+    "en": "Elazığ",
+    "bg": "Elazığ"
+  },
+  {
+    "value": "TRB13",
+    "en": "Bingöl",
+    "bg": "Bingöl"
+  },
+  {
+    "value": "TRB14",
+    "en": "Tunceli",
+    "bg": "Tunceli"
+  },
+  {
+    "value": "TRB21",
+    "en": "Van",
+    "bg": "Van"
+  },
+  {
+    "value": "TRB22",
+    "en": "Muş",
+    "bg": "Muş"
+  },
+  {
+    "value": "TRB23",
+    "en": "Bitlis",
+    "bg": "Bitlis"
+  },
+  {
+    "value": "TRB24",
+    "en": "Hakkari",
+    "bg": "Hakkari"
+  },
+  {
+    "value": "TRC11",
+    "en": "Gaziantep",
+    "bg": "Gaziantep"
+  },
+  {
+    "value": "TRC12",
+    "en": "Adıyaman",
+    "bg": "Adıyaman"
+  },
+  {
+    "value": "TRC13",
+    "en": "Kilis",
+    "bg": "Kilis"
+  },
+  {
+    "value": "TRC21",
+    "en": "Şanlıurfa",
+    "bg": "Şanlıurfa"
+  },
+  {
+    "value": "TRC22",
+    "en": "Diyarbakır",
+    "bg": "Diyarbakır"
+  },
+  {
+    "value": "TRC31",
+    "en": "Mardin",
+    "bg": "Mardin"
+  },
+  {
+    "value": "TRC32",
+    "en": "Batman",
+    "bg": "Batman"
+  },
+  {
+    "value": "TRC33",
+    "en": "Şırnak",
+    "bg": "Şırnak"
+  },
+  {
+    "value": "TRC34",
+    "en": "Siirt",
+    "bg": "Siirt"
+  },
+  {
+    "value": "TRZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  },
+  {
+    "value": "XK001",
+    "en": "Prishtinë/Priština",
+    "bg": "Prishtinë/Priština"
+  },
+  {
+    "value": "XK002",
+    "en": "Mitrovicë/Mitrovica",
+    "bg": "Mitrovicë/Mitrovica"
+  },
+  {
+    "value": "XK003",
+    "en": "Pejë/Peć",
+    "bg": "Pejë/Peć"
+  },
+  {
+    "value": "XK004",
+    "en": "Prizren/Prizren",
+    "bg": "Prizren/Prizren"
+  },
+  {
+    "value": "XK005",
+    "en": "Ferizaj/Uroševac",
+    "bg": "Ferizaj/Uroševac"
+  },
+  {
+    "value": "XK006",
+    "en": "Gjilan/Gnjilane",
+    "bg": "Gjilan/Gnjilane"
+  },
+  {
+    "value": "XK007",
+    "en": "Gjakovë/Đakovica",
+    "bg": "Gjakovë/Đakovica"
+  },
+  {
+    "value": "XKZZZ",
+    "en": "Extra-Regio NUTS 3",
+    "bg": "Extra-Regio NUTS 3"
+  }
+]

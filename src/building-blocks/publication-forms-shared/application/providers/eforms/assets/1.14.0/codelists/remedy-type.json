@@ -1,0 +1,27 @@
+[
+  {
+    "value": "alt-penalty",
+    "en": "Alternative penalty",
+    "bg": "Алтернативна санкция"
+  },
+  {
+    "value": "damage",
+    "en": "Damages",
+    "bg": "Обезщетение"
+  },
+  {
+    "value": "ineffectiveness",
+    "en": "Ineffectiveness",
+    "bg": "Недействителност"
+  },
+  {
+    "value": "interim",
+    "en": "Interim measure",
+    "bg": "Временна мярка"
+  },
+  {
+    "value": "set-aside",
+    "en": "Set aside",
+    "bg": "Отмяна"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "value": "ipr-iss",
+    "en": "Intellectual property right issues",
+    "bg": "Въпроси, свързани с права върху интелектуална собственост"
+  },
+  {
+    "value": "phy-mod",
+    "en": "Inclusion of a physical model",
+    "bg": "Включване на физически модел"
+  },
+  {
+    "value": "sen-info",
+    "en": "Protection of particularly sensitive information",
+    "bg": "Закрила на особено чувствителна информация"
+  },
+  {
+    "value": "sp-of-eq",
+    "en": "Buyer would need specialised office equipment",
+    "bg": "Купувачът има нужда от специализирано канцеларско оборудване"
+  },
+  {
+    "value": "tdf-non-av",
+    "en": "Tools, devices, or file formats not generally available",
+    "bg": "Средства, устройства или формати на файлове, които не са общодостъпни"
+  }
+]

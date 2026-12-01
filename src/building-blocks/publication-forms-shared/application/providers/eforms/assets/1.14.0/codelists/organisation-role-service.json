@@ -1,0 +1,12 @@
+[
+  {
+    "value": "serv-prov",
+    "en": "Procurement service provider",
+    "bg": "Доставчик на услуги в областта на обществените поръчки"
+  },
+  {
+    "value": "ted-esen",
+    "en": "TED eSender",
+    "bg": "Електронен подател в платформата eSender към Електронния ежедневник за поръчките (TED)"
+  }
+]

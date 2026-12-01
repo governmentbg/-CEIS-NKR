@@ -1,0 +1,12 @@
+[
+  {
+    "value": "non-restricted-document",
+    "en": "No restrictions to access documents",
+    "bg": "Няма ограничения за достъп до документи"
+  },
+  {
+    "value": "restricted-document",
+    "en": "Access to certain procurement documents is restricted",
+    "bg": "Достъпът до някои документи за поръчката е ограничен"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "value": "max-pass",
+    "en": "Maximum number of tenders passing",
+    "bg": "Максимален брой на минаващите оферти"
+  },
+  {
+    "value": "min-score",
+    "en": "Minimum score",
+    "bg": "Минимална оценка"
+  }
+]

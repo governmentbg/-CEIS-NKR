@@ -1,0 +1,22 @@
+[
+  {
+    "value": "DAY",
+    "en": "Day",
+    "bg": "Ден"
+  },
+  {
+    "value": "MONTH",
+    "en": "Month",
+    "bg": "Месец"
+  },
+  {
+    "value": "WEEK",
+    "en": "Week",
+    "bg": "Седмица"
+  },
+  {
+    "value": "YEAR",
+    "en": "Year",
+    "bg": "Година"
+  }
+]

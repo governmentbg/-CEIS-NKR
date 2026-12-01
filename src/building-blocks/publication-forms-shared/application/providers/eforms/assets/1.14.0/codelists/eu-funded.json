@@ -1,0 +1,12 @@
+[
+  {
+    "value": "eu-funds",
+    "en": "Procurement Project fully or partially financed with EU Funds.",
+    "bg": "Проект за възлагане на обществена поръчка, финансиран изцяло или частично със средства от ЕС"
+  },
+  {
+    "value": "no-eu-funds",
+    "en": "Procurement Project not financed with EU Funds.",
+    "bg": "Проект за възлагане на обществена поръчка, който не е финансиран със средства от ЕС"
+  }
+]
