@@ -1,0 +1,130 @@
+enum ApplicationLogModuleType {
+  User
+  Concedent
+  Organization
+  Procedure
+  Concession
+  FileAndFolder
+  PublicContent
+  News
+  SystemPage
+  ProcedureBatchPreliminaryControl
+}
+
+enum ApplicationLogOperationType {
+  LogIn
+  LogOut
+  Register
+  UpdateUserStatus
+  CreateConcedent
+  UpdateConcedent
+  UpdateConcedentAsAdmin
+  UpdateEmployeeRoles
+  UpdateEmployeeStatus
+  CreateOrganizationInvitation
+  CancelOrganizationInvitation
+  AcceptOrganizationInvitation
+  UpdateOrganizationStatus
+  CreateProcedure
+  SubmitProcedureForPublication
+  ConfirmProcedureGazettePublication
+  PublishProcedureWithoutGazetteIssue
+  RecordProcedureGazetteIssue
+  CreateProcedureAmendment
+  SubmitProcedureAmendmentForPublication
+  DiscardProcedureAmendment
+  DeleteProcedure
+  DeleteProcedureOpeningNotice
+  CreateProcedureComplaint
+  RecordProcedureComplaintDecision
+  AddProcedureComplaintDecisionRulings
+  DeleteProcedureComplaint
+  PublishProcedureComplaint
+  SuspendProcedure
+  ResumeProcedureFromSuspension
+  GenerateOpeningDecisionDocument
+  SignOpeningDecision
+  GenerateAmendmentDecisionDocument
+  SignAmendmentDecision
+  CreateTerminationDecision
+  GenerateTerminationDecisionDocument
+  SignTerminationDecision
+  DeleteTerminationDecision
+  CreateSelectionDecision
+  GenerateSelectionDecisionDocument
+  SignSelectionDecision
+  DeleteSelectionDecision
+  CreateSecondRankSelectionDecision
+  GenerateSecondRankSelectionDecisionDocument
+  SignSecondRankSelectionDecision
+  DeleteSecondRankSelectionDecision
+  TerminateProcedure
+  CompleteProcedure
+  AttachProcedureBatchClosingDocument
+  SaveProcedureBatchClosingReport
+  CloseProcedureBatch
+  MigratedProcedureBasicDataEnriched
+  CreateConcession
+  SubmitConcessionForPublication
+  ConfirmConcessionGazettePublication
+  PublishConcessionWithoutGazetteIssue
+  RecordConcessionGazetteIssue
+  WithdrawConcessionPublication
+  TerminateConcession
+  CreateConcessionAmendment
+  DiscardConcessionAmendment
+  DeleteConcession
+  SubmitConcessionAmendmentForPublication
+  ApplyConcessionAmendment
+  CreateConcessionAmendmentNotice
+  DeleteConcessionAmendmentNotice
+  CreateConcessionLotFormAmendment
+  DeleteConcessionLotFormAmendment
+  CreateConcessionEnrichmentWorkingCopy
+  DeleteConcessionAwardNotice
+  WithdrawHeldConcessionPublications
+  CreateConcessionTerminationInfo
+  GenerateConcessionTerminationInfoDocument
+  AttachConcessionTerminationInfoSignedDocument
+  RemoveConcessionTerminationInfoSignedDocument
+  PublishConcessionTerminationInfo
+  DeleteConcessionTerminationInfo
+  MigratedConcessionBasicDataEnriched
+  CreateFolder
+  RenameFolder
+  DeleteFolder
+  ChangeFolderVisibility
+  UpdateFolderAccess
+  CreateFileEntry
+  RenameFileEntry
+  DeleteFileEntry
+  ChangeFileVisibility
+  CreatePublicContentItem
+  UpdatePublicContentItem
+  DeletePublicContentItem
+  UpdatePublicContentItemVisibility
+  CreateNewsArticle
+  UpdateNewsArticle
+  DeleteNewsArticle
+  ChangeNewsArticleVisibility
+  UpdateSystemPage
+  CreateProcedureBatchPreliminaryControl
+  RenameProcedureBatchPreliminaryControl
+  DeleteProcedureBatchPreliminaryControl
+  GenerateProcedureBatchPreliminaryControlDocument
+}
+
+model ApplicationLogEntry {
+  id              String                      @id @db.Uuid
+  moduleType      ApplicationLogModuleType
+  operationType   ApplicationLogOperationType
+  createdByUserId String                      @db.Uuid
+  context         Json?
+  ipAddress       String?
+  createdAt       DateTime                    @default(now()) @db.Timestamptz(3)
+
+  @@index([createdAt])
+  @@index([createdByUserId])
+  @@index([moduleType, operationType])
+  @@map("application_log_entry")
+}

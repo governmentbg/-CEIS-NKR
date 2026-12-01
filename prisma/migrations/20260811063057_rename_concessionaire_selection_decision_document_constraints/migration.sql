@@ -1,0 +1,5 @@
+-- RenameForeignKey
+ALTER TABLE "concessionaire_selection_decision_document" RENAME CONSTRAINT "concessionaire_selection_decision_document_decisionId_fkey" TO "concessionaire_selection_decision_document_concessionaireS_fkey";
+
+-- RenameIndex
+ALTER INDEX "concessionaire_selection_decision_document_decisionId_idx" RENAME TO "concessionaire_selection_decision_document_concessionaireSe_idx";

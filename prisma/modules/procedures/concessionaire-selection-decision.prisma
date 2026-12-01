@@ -1,0 +1,98 @@
+enum ConcessionaireSelectionDecisionKind {
+  FIRST_RANKED
+  SECOND_RANKED
+}
+
+enum SecondRankAwardReason {
+  MISSING_EVIDENCE
+  REFUSED_CONTRACT
+}
+
+enum ConcessionaireSelectionDecisionStatus {
+  DRAFT
+  READY_FOR_DOWNLOAD
+  READY_FOR_SIGN
+  SIGNED
+}
+
+enum ConcessionaireSelectionDecisionDocumentStatus {
+  ACTIVE
+  ARCHIVED
+}
+
+enum ContractSigningSubject {
+  AWARDED_PARTICIPANT
+  PROJECT_COMPANY_ART21
+  PUBLIC_PRIVATE_COMPANY_ART22
+}
+
+model ConcessionaireSelectionDecision {
+  id                                 String                                  @id @db.Uuid
+  procedureId                        String                                  @db.Uuid
+  procedure                          Procedure                               @relation(fields: [procedureId], references: [id], onDelete: Restrict)
+  kind                               ConcessionaireSelectionDecisionKind     @default(FIRST_RANKED)
+  status                             ConcessionaireSelectionDecisionStatus    @default(DRAFT)
+
+  additionalLegalBasis               String?
+  commissionProtocolNumber           String?
+  commissionProtocolDate             DateTime?                               @db.Timestamptz(3)
+  commissionAppointmentAct           String?
+  otherFactualCircumstances          String?
+
+  awardedParticipantName             String?
+  awardedParticipantRegistrationData String?
+  awardedParticipantNationality      String?
+  awardedParticipantIsGroup          Boolean?
+  awardedParticipantGroupMembers     Json?
+  awardedParticipantGroupRepresentative String?
+
+  technicalFunctionalRequirements    String[]
+  concessionValue                    Decimal?                                @db.Decimal(15, 2)
+  otherFinancialEconomicRequirements String[]
+  legalRequirements                  String[]
+
+  secondRankAwardReason              SecondRankAwardReason?
+  improvementConditionRequired       Boolean?
+  improvementConditions              String?
+
+  contractSigningSubject             ContractSigningSubject?
+  contractSigningTermDays            Int?
+  additionalDispositiveItems         String[]
+  motives                            String?
+  signatoryName                      String?
+
+  signedDocumentId                   String?                                 @unique @db.Uuid
+  signedDocument                     Document?                               @relation("SignedConcessionaireSelectionDecisionDocument", fields: [signedDocumentId], references: [id], onDelete: Restrict)
+  decisionNumber                     String?
+  decisionDate                       DateTime?                               @db.Timestamptz(3)
+
+  createdAt                          DateTime                                @default(now()) @db.Timestamptz(3)
+  createdByUserId                    String                                  @db.Uuid
+  updatedAt                          DateTime                                @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId                    String                                  @db.Uuid
+
+  documents                          ConcessionaireSelectionDecisionDocument[]
+
+  @@unique([procedureId, kind])
+  @@map("concessionaire_selection_decision")
+}
+
+model ConcessionaireSelectionDecisionDocument {
+  id                                String                                       @id @db.Uuid
+  concessionaireSelectionDecisionId String                                       @db.Uuid
+  concessionaireSelectionDecision   ConcessionaireSelectionDecision              @relation(fields: [concessionaireSelectionDecisionId], references: [id], onDelete: Restrict)
+  status                            ConcessionaireSelectionDecisionDocumentStatus @default(ACTIVE)
+  documentId                        String                                       @db.Uuid
+  document                          Document                                     @relation(fields: [documentId], references: [id], onDelete: Restrict)
+
+  createdAt                         DateTime                                     @default(now()) @db.Timestamptz(3)
+  createdByUserId                   String                                       @db.Uuid
+  updatedAt                         DateTime                                     @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId                   String                                       @db.Uuid
+
+  // At most one ACTIVE document per decision is enforced by a partial unique
+  // index (concessionaireSelectionDecisionId WHERE status = 'ACTIVE') created in
+  // the migration — Prisma cannot express a WHERE-filtered unique in the schema.
+  @@index([concessionaireSelectionDecisionId])
+  @@map("concessionaire_selection_decision_document")
+}

@@ -1,0 +1,220 @@
+{
+    "$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+    "vcs": {
+        "enabled": true,
+        "clientKind": "git",
+        "useIgnoreFile": true
+    },
+    "files": {
+        "ignoreUnknown": true,
+        "includes": [
+            "**",
+            "!node_modules",
+            "!.next",
+            "!dist",
+            "!build",
+            "!src/building-blocks/application/localization/publication-form-keywords.generated.ts",
+            "!src/building-blocks/application/localization/bg-form-keywords.generated.ts",
+            "!**/src/building-blocks/domain/nomenclatures/data",
+            "!src/building-blocks/publication-forms-shared/application/providers/eforms/assets",
+            "!src/building-blocks/publication-forms-shared/application/providers/eforms/sdk/generated",
+            "!src/building-blocks/publication-forms-shared/application/providers/bg/definitions/generated",
+            "!src/building-blocks/publication-forms-shared/application/providers/bg/layouts/generated",
+            "!docs",
+            "!.claude",
+            "!docker",
+            "!.pnpm-store"
+        ]
+    },
+    "formatter": {
+        "enabled": true,
+        "indentStyle": "space",
+        "indentWidth": 4,
+        "lineEnding": "lf"
+    },
+    "linter": {
+        "enabled": true,
+        "rules": {
+            "preset": "recommended",
+            "suspicious": {
+                "noUnknownAtRules": "off"
+            },
+            "style": {
+                "noRestrictedImports": {
+                    "level": "error",
+                    "options": {
+                        "patterns": [
+                            {
+                                "group": ["@/modules/*/**"],
+                                "message": "Import only from a module's public API: '@/modules/{name}'."
+                            },
+                            {
+                                "group": [
+                                    "@/building-blocks/**",
+                                    "!@/building-blocks/*",
+                                    "!@/building-blocks/*/*"
+                                ],
+                                "message": "Import only from a building-blocks package's public API (e.g. '@/building-blocks/infrastructure/authentication'), not from inner implementation files."
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "domains": {
+            "next": "recommended",
+            "react": "recommended"
+        }
+    },
+    "overrides": [
+        {
+            "includes": [
+                "src/building-blocks/**/*.ts",
+                "src/building-blocks/**/*.tsx"
+            ],
+            "linter": {
+                "rules": {
+                    "style": {
+                        "noRestrictedImports": {
+                            "level": "error",
+                            "options": {
+                                "patterns": [
+                                    {
+                                        "group": ["@/modules/**"],
+                                        "message": "building-blocks must not import from modules."
+                                    },
+                                    {
+                                        "group": [
+                                            "@/components",
+                                            "@/components/**"
+                                        ],
+                                        "message": "building-blocks must not import from shared components."
+                                    },
+                                    {
+                                        "group": ["@/building-blocks/**"],
+                                        "message": "Use relative imports when referencing other building-blocks subsystems."
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "includes": ["src/modules/**/*.ts", "src/modules/**/*.tsx"],
+            "linter": {
+                "rules": {
+                    "style": {
+                        "noRestrictedImports": {
+                            "level": "error",
+                            "options": {
+                                "patterns": [
+                                    {
+                                        "group": [
+                                            "@/modules/**",
+                                            "!@/modules/*/contract"
+                                        ],
+                                        "message": "A module must not import another module's internals or root index. Cross-module imports are allowed only through a contract entry point ('@/modules/{name}/contract') — see docs/modular-monolith.md."
+                                    },
+                                    {
+                                        "group": [
+                                            "@/building-blocks/**",
+                                            "!@/building-blocks/*",
+                                            "!@/building-blocks/*/*"
+                                        ],
+                                        "message": "Import only from a building-blocks package's public API (e.g. '@/building-blocks/infrastructure/authentication'), not from inner implementation files."
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "includes": [
+                "src/modules/core/**/*.ts",
+                "src/modules/core/**/*.tsx"
+            ],
+            "linter": {
+                "rules": {
+                    "style": {
+                        "noRestrictedImports": {
+                            "level": "error",
+                            "options": {
+                                "patterns": [
+                                    {
+                                        "group": ["@/modules/**"],
+                                        "message": "core must not import from any module."
+                                    },
+                                    {
+                                        "group": [
+                                            "@/building-blocks/**",
+                                            "!@/building-blocks/*",
+                                            "!@/building-blocks/*/*"
+                                        ],
+                                        "message": "Import only from a building-blocks package's public API (e.g. '@/building-blocks/infrastructure/authentication'), not from inner implementation files."
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "includes": [
+                "src/modules/**/domain/**/*.ts",
+                "src/modules/**/domain/**/*.tsx"
+            ],
+            "linter": {
+                "rules": {
+                    "style": {
+                        "noRestrictedImports": {
+                            "level": "error",
+                            "options": {
+                                "patterns": [
+                                    {
+                                        "group": [
+                                            "**",
+                                            "*",
+                                            "@/**",
+                                            "../**",
+                                            "!./**",
+                                            "!@/building-blocks/domain",
+                                            "!@/building-blocks/domain/**"
+                                        ],
+                                        "message": "Domain files may import only local domain files and '@/building-blocks/domain'."
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "includes": ["public/**/*.svg"],
+            "linter": {
+                "rules": {
+                    "a11y": {
+                        "noSvgWithoutTitle": "off"
+                    }
+                }
+            }
+        }
+    ],
+    "css": {
+        "parser": {
+            "tailwindDirectives": true
+        }
+    },
+    "assist": {
+        "actions": {
+            "source": {
+                "organizeImports": "on"
+            }
+        }
+    }
+}

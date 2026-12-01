@@ -1,0 +1,83 @@
+enum FolderType {
+  system
+  dynamic
+}
+
+model Folder {
+  id                         String                     @id @db.Uuid
+  name                       String
+  parentFolderId             String?                    @db.Uuid
+  type                       FolderType
+  isPublic                   Boolean
+  createdAt                  DateTime                   @default(now()) @db.Timestamptz(3)
+  createdByUserId            String                     @db.Uuid
+  updatedAt                  DateTime                   @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId            String                     @db.Uuid
+  parentFolder               Folder?                    @relation("FolderHierarchy", fields: [parentFolderId], references: [id], onDelete: Restrict)
+  childFolders               Folder[]                   @relation("FolderHierarchy")
+  fileEntries                FileEntry[]
+  concedentRootFolderEntries ConcedentRootFolderEntry[]
+  folderAccesses             FolderAccess[]
+  publicContentItems         PublicContentItem[]        @ignore
+
+  @@index([parentFolderId])
+  @@map("folder")
+}
+
+model FileEntry {
+  id                 String              @id @db.Uuid
+  documentId         String              @unique @db.Uuid
+  document           Document            @relation(fields: [documentId], references: [id], onDelete: Restrict)
+  name               String
+  parentFolderId     String              @db.Uuid
+  parentFolder       Folder              @relation(fields: [parentFolderId], references: [id], onDelete: Restrict)
+  isPublic           Boolean
+  createdAt          DateTime            @default(now()) @db.Timestamptz(3)
+  createdByUserId    String              @db.Uuid
+  updatedAt          DateTime            @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId    String              @db.Uuid
+  publicContentItems PublicContentItem[] @ignore
+
+  @@index([parentFolderId])
+  @@map("file")
+}
+
+model ConcedentRootFolders {
+  id                      String                     @id @db.Uuid
+  concedentOrganizationId String                     @unique @db.Uuid
+  concedentOrganization   Organization               @relation(fields: [concedentOrganizationId], references: [id], onDelete: Restrict)
+  createdAt               DateTime                   @default(now()) @db.Timestamptz(3)
+  createdByUserId         String                     @db.Uuid
+  updatedAt               DateTime                   @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId         String                     @db.Uuid
+  folderEntries           ConcedentRootFolderEntry[]
+
+  @@map("concedent_root_folders")
+}
+
+model ConcedentRootFolderEntry {
+  id                     String               @id @db.Uuid
+  concedentRootFoldersId String               @db.Uuid
+  concedentRootFolders   ConcedentRootFolders @relation(fields: [concedentRootFoldersId], references: [id], onDelete: Restrict)
+  folderId               String               @db.Uuid
+  folder                 Folder               @relation(fields: [folderId], references: [id], onDelete: Restrict)
+
+  @@unique([concedentRootFoldersId, folderId])
+  @@index([concedentRootFoldersId])
+  @@map("concedent_root_folder_entry")
+}
+
+model FolderAccess {
+  id             String       @id @db.Uuid
+  folderId       String       @db.Uuid
+  organizationId String       @db.Uuid
+  accessGivenBy  String?      @db.Uuid
+  accessGivenAt  DateTime     @default(now()) @db.Timestamptz(3)
+  folder         Folder       @relation(fields: [folderId], references: [id], onDelete: Restrict)
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+
+  @@unique([folderId, organizationId])
+  @@index([folderId])
+  @@index([organizationId])
+  @@map("folder_access")
+}

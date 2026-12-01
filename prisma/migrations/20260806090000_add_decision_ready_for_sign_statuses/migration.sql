@@ -1,0 +1,8 @@
+-- AlterEnum
+ALTER TYPE "OpeningDecisionStatus" ADD VALUE 'READY_FOR_SIGN' AFTER 'APPROVED';
+
+-- AlterEnum
+ALTER TYPE "TerminationDecisionStatus" ADD VALUE 'READY_FOR_SIGN' AFTER 'APPROVED';
+
+-- AlterEnum
+ALTER TYPE "AmendmentDecisionStatus" ADD VALUE 'READY_FOR_DOWNLOAD' BEFORE 'READY_FOR_SIGN';

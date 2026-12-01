@@ -1,0 +1,111 @@
+// Section 1 ("Обща информация"): one row per concession, plus its freeform
+// activity list. Editable at any concession status, with zero amendment
+// participation (docs/adr/0025-concession-subcontractors.md).
+model ConcessionSubcontracting {
+    id           String @id @db.Uuid
+    concessionId String @unique @db.Uuid
+
+    conditionsOnSubcontracting                     String?
+    participantDeclaredSubcontractorsInApplication Boolean?
+    applicationSpecifiesNamedSubcontractors        Boolean?
+    subcontractedSharePercentage                   Decimal? @db.Decimal(5, 2)
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    concession Concession @relation(fields: [concessionId], references: [id], onDelete: Restrict)
+
+    activities ConcessionSubcontractingActivity[]
+
+    @@map("concession_subcontracting")
+}
+
+// "Видове дейности от предмета на концесията, които ще се изпълняват от
+// подизпълнители" — a freeform tag, selectable on any number of contracts
+// through the join table below.
+model ConcessionSubcontractingActivity {
+    id                          String @id @db.Uuid
+    concessionSubcontractingId  String @db.Uuid
+    value                       String
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    concessionSubcontracting ConcessionSubcontracting @relation(fields: [concessionSubcontractingId], references: [id], onDelete: Restrict)
+
+    contracts ConcessionSubcontractingContractActivity[]
+
+    @@index([concessionSubcontractingId])
+    @@map("concession_subcontracting_activity")
+}
+
+enum ConcessionSubcontractingContractStatus {
+    PENDING_EFFECTIVE
+    ACTIVE
+    ACTIVE_PENDING_TERMINATION
+    FULFILLED
+    EXPIRED
+    TERMINATED
+}
+
+// Section 2 ("Списък на договорите за подизпълнение"): a legally significant
+// record, added and corrected but never deleted. Its own top-level entity —
+// not a child of ConcessionSubcontracting — with its own FK straight to
+// Concession, the same relationship ConcessionDocument itself has
+// (docs/adr/0025-concession-subcontractors.md, "Two aggregates, not one").
+model ConcessionSubcontractingContract {
+    id           String                                  @id @db.Uuid
+    concessionId String                                  @db.Uuid
+    status       ConcessionSubcontractingContractStatus
+
+    contractNumber          String
+    signedDate              DateTime @db.Date
+    providedToConcedentDate DateTime @db.Date
+    effectiveDate           DateTime @db.Date
+    termInMonths            Int
+
+    // Embedded subcontractor info: only ever meaningful in the context of this
+    // one contract, so plain fields rather than a child entity of its own.
+    subcontractorName                String
+    subcontractorCountryCode         String?
+    subcontractorRegister            String?
+    subcontractorRegistrationNumber  String?
+    subcontractorNamedInApplication  Boolean?
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    concession Concession @relation(fields: [concessionId], references: [id], onDelete: Restrict)
+
+    activities ConcessionSubcontractingContractActivity[]
+
+    @@index([concessionId])
+    @@map("concession_subcontracting_contract")
+}
+
+// Plain FK join, validated at write time against what currently exists for the
+// concession — not a structural ownership relationship. Deleting an activity
+// cascades the join row, which is what actually implements "remove it from
+// every contract that selected it"; the aggregate boundary plays no part.
+// A surrogate `id` primary key, even though (contractId, activityId) is the
+// natural key: the audit-log extension (audit-extension.ts) requires every
+// audited model to expose a plain `id` scalar to attribute a write to a row,
+// which a composite `@@id` cannot provide.
+model ConcessionSubcontractingContractActivity {
+    id         String @id @db.Uuid
+    contractId String @db.Uuid
+    activityId String @db.Uuid
+
+    contract ConcessionSubcontractingContract @relation(fields: [contractId], references: [id], onDelete: Restrict)
+    activity ConcessionSubcontractingActivity @relation(fields: [activityId], references: [id], onDelete: Restrict)
+
+    @@unique([contractId, activityId])
+    @@index([activityId])
+    @@map("concession_subcontracting_contract_activity")
+}

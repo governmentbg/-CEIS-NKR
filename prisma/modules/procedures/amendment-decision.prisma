@@ -1,0 +1,77 @@
+enum AmendmentDecisionStatus {
+  DRAFT
+  READY_FOR_DOWNLOAD
+  READY_FOR_SIGN
+  SIGNED
+}
+
+enum AmendmentDecisionLegalBasis {
+  ART_79_4_5
+  ART_81_2
+  ART_94_2_3
+}
+
+enum AmendmentDecisionDocumentStatus {
+  ACTIVE
+  ARCHIVED
+}
+
+model AmendmentDecision {
+  id                                String                        @id @db.Uuid
+  procedureId                       String                        @db.Uuid
+  procedure                         Procedure                     @relation(fields: [procedureId], references: [id], onDelete: Restrict)
+  status                            AmendmentDecisionStatus       @default(DRAFT)
+
+  legalBasisCorrection              AmendmentDecisionLegalBasis[]
+  additionalLegalBasis              String?
+  factualCircumstances              String?
+  hasDocumentationChanges           Boolean?
+  documentationChanges              Json?
+  additionalDispositiveItems        String[]
+  signatoryName                     String?
+
+  signedAmendmentDecisionDocumentId String?                       @unique @db.Uuid
+  signedAmendmentDecisionDocument   Document?                     @relation("SignedAmendmentDecisionDocument", fields: [signedAmendmentDecisionDocumentId], references: [id], onDelete: Restrict)
+  decisionNumber                    String?
+  decisionDate                      DateTime?                     @db.Timestamptz(3)
+
+  createdAt                         DateTime                      @default(now()) @db.Timestamptz(3)
+  createdByUserId                   String                        @db.Uuid
+  updatedAt                         DateTime                      @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId                   String                        @db.Uuid
+
+  documents                         AmendmentDecisionDocument[]   @relation("AmendmentDecisionDocuments")
+  corrigendum                       ProcedurePublication?
+
+  // Apply-back moves the signed decision onto the original procedure instead of
+  // deleting it, so an original accumulates one decision per applied amendment
+  // and procedureId is a plain N:1 reference. At most one decision still being
+  // prepared per procedure is enforced by a partial unique index (procedureId
+  // WHERE status <> SIGNED) created in the migration — Prisma cannot express a
+  // WHERE-filtered unique in the schema. See
+  // docs/adr/0002-procedure-amendments.md.
+  @@index([procedureId])
+  @@map("amendment_decision")
+}
+
+model AmendmentDecisionDocument {
+  id                  String                          @id @db.Uuid
+  amendmentDecisionId String                          @db.Uuid
+  amendmentDecision   AmendmentDecision               @relation("AmendmentDecisionDocuments", fields: [amendmentDecisionId], references: [id], onDelete: Restrict)
+  status              AmendmentDecisionDocumentStatus @default(ACTIVE)
+  documentId          String                          @db.Uuid
+  document            Document                        @relation(fields: [documentId], references: [id], onDelete: Restrict)
+  // The corrigendum as it stood when this version was generated. Below the
+  // European threshold there is no corrigendum, so this points at the original
+  // procedure's published notice; null when neither exists.
+  publicationDocumentId String?                       @db.Uuid
+  publicationDocument   Document?                     @relation("AmendmentDecisionDocumentPublication", fields: [publicationDocumentId], references: [id], onDelete: Restrict)
+
+  createdAt           DateTime                        @default(now()) @db.Timestamptz(3)
+  createdByUserId     String                          @db.Uuid
+  updatedAt           DateTime                        @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId     String                          @db.Uuid
+
+  @@index([amendmentDecisionId])
+  @@map("amendment_decision_document")
+}

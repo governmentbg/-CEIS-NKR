@@ -1,0 +1,12 @@
+model DomainEventHandlerExecution {
+  id          String   @id @db.Uuid
+  queueJobId  String   @db.Uuid
+  eventType   String
+  handlerName String
+  completedAt DateTime @db.Timestamptz(3)
+  updatedAt   DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+
+  @@unique([queueJobId, handlerName])
+  @@index([eventType])
+  @@map("domain_event_handler_execution")
+}

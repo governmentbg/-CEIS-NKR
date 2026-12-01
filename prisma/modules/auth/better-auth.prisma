@@ -1,0 +1,83 @@
+enum CultureType {
+  en
+  bg
+}
+
+model User {
+  id                             String        @id @db.Uuid
+  firstName                      String        @default("")
+  middleName                     String?
+  lastName                       String?
+  uniqueIdentificationNumberHash String?       @unique @db.VarChar(64)
+  email                          String        @unique
+  emailVerified                  Boolean
+  imageUrl                       String?
+  imageDocumentId                String?       @db.Uuid
+  imageDocument                  Document?     @relation(fields: [imageDocumentId], references: [id], onDelete: Restrict)
+  culture                        CultureType   @default(bg)
+  createdAt                      DateTime      @default(now()) @db.Timestamptz(3)
+  createdByUserId                String?       @db.Uuid
+  updatedAt                      DateTime      @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId                String?       @db.Uuid
+  workPosition                   String?
+  phone                          String?
+  banned                         Boolean       @default(false)
+  bannedAt                       DateTime?     @db.Timestamptz(3)
+  banReason                      String?
+  banExpires                     DateTime?     @db.Timestamptz(3)
+  role                           String?
+  sessions                       Session[]
+  accounts                       Account[]
+  employees                      Employee[]
+  invitations                    Invitation[]  @relation("InvitationInviter")
+
+  @@index([imageDocumentId])
+  @@map("user")
+}
+
+model Session {
+  id                   String   @id @db.Uuid
+  expiresAt            DateTime @db.Timestamptz(3)
+  token                String   @unique
+  createdAt            DateTime @db.Timestamptz(3)
+  updatedAt            DateTime @db.Timestamptz(3)
+  ipAddress            String?
+  userAgent            String?
+  activeOrganizationId String?  @db.Uuid
+  activeOrganizationType OrganizationType?
+  impersonatedBy       String?  @db.Uuid
+  userId               String   @db.Uuid
+  user                 User     @relation(fields: [userId], references: [id], onDelete: Restrict)
+
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id @db.Uuid
+  accountId             String
+  providerId            String
+  userId                String    @db.Uuid
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Restrict)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime? @db.Timestamptz(3)
+  refreshTokenExpiresAt DateTime? @db.Timestamptz(3)
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @db.Timestamptz(3)
+  updatedAt             DateTime  @db.Timestamptz(3)
+
+  @@map("account")
+}
+
+model Verification {
+  id         String    @id @db.Uuid
+  identifier String
+  value      String
+  expiresAt  DateTime  @db.Timestamptz(3)
+  createdAt  DateTime? @db.Timestamptz(3)
+  updatedAt  DateTime? @db.Timestamptz(3)
+
+  @@map("verification")
+}

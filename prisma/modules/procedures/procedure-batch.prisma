@@ -1,0 +1,43 @@
+enum ProcedureBatchStatus {
+    OPEN
+    CLOSED
+}
+
+// The registry file ("партида", ДТС §9.2.2.4) a procedure is entered in when its
+// concession notice publishes. A terminate-and-repeat decision continues the
+// file rather than opening a new one, so several procedures may point at one
+// batch, at most one of them live at a time (partial unique index on
+// procedure.batchId). The officer closes the file by hand once every procedure
+// in it has ended and a closing document is attached; both rules are stated as
+// CHECK constraints in the migration, which Prisma cannot express.
+// See docs/adr/0019-procedure-batch.md.
+model ProcedureBatch {
+    id                      String               @id @db.Uuid
+    publicationNumber       String               @unique
+    concedentOrganizationId String               @db.Uuid
+    status                  ProcedureBatchStatus @default(OPEN)
+    closingDocumentId       String?              @unique @db.Uuid
+    closedOn                DateTime?            @db.Timestamptz(3)
+    // When the concedent was last reminded by e-mail to close a file whose
+    // procedures have all ended; the reminder repeats every four weeks until
+    // the file is closed. See docs/adr/0027-procedure-batch-closing-reminder.md.
+    closingReminderSentAt   DateTime?            @db.Timestamptz(3)
+    // The file of a procedure carried over from the previous registry as
+    // published. Set only by the migration and never changed; a closed migrated
+    // file may lack the closing date and document the CHECKs otherwise require
+    // (docs/adr/migration/migration-0006-legacy-procedures-migration.md).
+    isMigrated              Boolean              @default(false)
+
+    closingDocument Document?    @relation("ProcedureBatchClosingDocument", fields: [closingDocumentId], references: [id], onDelete: Restrict)
+    organization    Organization @relation(fields: [concedentOrganizationId], references: [id], onDelete: Restrict)
+    procedures      Procedure[]
+    closingReport   ProcedureBatchClosingReport?
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    @@index([concedentOrganizationId])
+    @@map("procedure_batch")
+}

@@ -1,0 +1,305 @@
+enum ConcessionLaw {
+    ZK // Закон за концесиите
+    ZUCHK // Закон за устройството на Черноморското крайбрежие
+    ZPB // Закон за подземните богатства
+    ZV // Закон за водите
+}
+
+// OPEN is the live state: the notice is out and the concession is in force. It
+// is named for the concession's own condition rather than for the publication
+// that produced it, so it does not collide with the publication form's own
+// Published status.
+//
+// TERMINATED is the one terminal state and means the concession contract has
+// been terminated on any ground, expiry of its term included: under ЗК
+// *прекратяване* is the umbrella and изтичане на срока one of its grounds.
+enum ConcessionStatus {
+    DRAFT
+    PENDING_PUBLICATION
+    OPEN
+    TERMINATED
+    // Soft-deleted: a draft its author abandoned. A background job hard-deletes
+    // the row once `deletedAt` is old enough.
+    DELETED
+}
+
+// Where a concession came from. `law` cannot say it any more: a ЗК concession
+// is either born from a completed procedure or created directly under
+// Приложение № 4 към чл. 26 ЗК, and an amendment row carries no procedureId in
+// either case. See docs/adr/0023-zk-annex4-exception-concessions.md.
+enum ConcessionOrigin {
+    PROCEDURE // ЗК, created by the procedure-completion handler
+    ANNEX_4_EXCEPTION // ЗК, created directly under Приложение № 4 към чл. 26
+    SPECIAL_LAW // ЗУЧК, ЗПБ, ЗВ
+    // ЗК, awarded after a procedure the previous registry does not hold. Set
+    // only by the legacy migration, never chosen in the registry, and routed
+    // like PROCEDURE (docs/adr/migration/migration-0007-legacy-concessions-migration.md).
+    LEGACY_PROCEDURE
+}
+
+// The seven-value subject of the official Lot ID (the `S` digit). Named
+// ConcessionSubjectKind because Prisma enums are global to the schema and
+// ConcessionSubjectType is already taken by the procedures module's two-value
+// enum. USE and NATURAL_RESOURCES ship for numbering fidelity and have no
+// selectable path today. See docs/adr/0007-concession-core-model.md.
+enum ConcessionSubjectKind {
+    CONSTRUCTION
+    SERVICES
+    USE
+    MINERAL_WATER
+    SEA_BEACH
+    UNDERGROUND_RESOURCES
+    NATURAL_RESOURCES
+    // Mirrors the procedures module's legacy subjects 1:1; held only by a
+    // migrated ЗК concession (docs/adr/migration/migration-0002-legacy-data-migration.md).
+    LEGACY_USE_ZK_2018
+    LEGACY_CONSTRUCTION_ZK_2006
+    LEGACY_SERVICES_ZK_2006
+    LEGACY_SPECIAL_USE_STATE_PROPERTY_ZK_1995
+    LEGACY_SPECIAL_USE_MUNICIPAL_PROPERTY_ZOS
+}
+
+// Who the award designated as concessionaire. OTHER exists only for migrated
+// concessions, whose legacy answers fit neither rank
+// (docs/adr/migration/migration-0002-legacy-data-migration.md).
+enum AwardedParticipantRank {
+    FIRST_RANKED
+    SECOND_RANKED
+    OTHER
+}
+
+model Concession {
+    id                      String           @id @db.Uuid
+    concedentOrganizationId String           @db.Uuid
+    law                     ConcessionLaw
+    origin                  ConcessionOrigin
+    status                  ConcessionStatus @default(DRAFT)
+
+    // Set only alongside DELETED, required from then on (a CHECK in the
+    // migration states it, mirroring terminatedOn below). The hard-delete sweep
+    // reads this to find rows old enough to purge for good.
+    deletedAt DateTime? @db.Timestamptz(3)
+
+    // Null for a concession created directly under a special law. Unique: a
+    // procedure yields at most one concession, which also makes redelivery of
+    // ProcedureCompletedEvent a no-op at the schema level.
+    //
+    // The concession still copies the data it needs at creation and never reads
+    // the procedure to build itself — the relation exists so the public
+    // registry can present a procedure and the concession it produced in one
+    // query, which is a read concern rather than a dependency of the write
+    // model (revises docs/adr/0007-concession-core-model.md).
+    procedureId String? @unique @db.Uuid
+    // The originating procedure's Lot ID, snapshotted at creation so the
+    // concession can cite its procedure without a join. Null when manual.
+    procedurePublicationNumber String?
+
+    // The concession's own Lot ID, minted on first publish. Null until then.
+    publicationNumber String?
+
+    concessionName           String
+    // The authority's name as this concession states it: copied from its
+    // procedure or seeded from the concedent profile, never re-synced (ADR 0038).
+    concedentName            String
+    isAboveEuropeanThreshold Boolean?
+
+    // Carried over from the previous registry rather than created here. Set
+    // only by the migration, at creation, and never changed afterwards — a
+    // concession created from a migrated procedure after go-live is new data
+    // and is not migrated (docs/adr/migration/migration-0002-legacy-data-migration.md).
+    isMigrated Boolean @default(false)
+    // Set only by the migration, on a procedure-born draft loaded without its
+    // legacy subject: the subject is left unset and chosen in the basic data.
+    hasLegacyProcedureSubject Boolean @default(false)
+    // Set once, when the concedent saves the enriched basic data of an open
+    // migrated concession; never cleared. While it is null such a concession
+    // awaits enrichment and every other action is blocked
+    // (docs/adr/migration/migration-0005-migrated-records-basic-data-enrichment.md).
+    basicDataEnrichedAt DateTime? @db.Timestamptz(3)
+    // The OJ S number of the legacy TED notice, loaded only by the migration
+    // and never edited. The first change notice above threshold refers to it
+    // when no published form precedes it.
+    legacyOjsNumber String?
+    // Null only on a draft whose subject is chosen in the basic data — one
+    // created under Приложение № 4 or one migrated without its legacy subject; a
+    // CHECK in the migration confines the null to such drafts.
+    concessionSubjectType    ConcessionSubjectKind?
+    constructionSubTypes     String[]
+    servicesSubTypes         String[]
+    subjectShortDescription  String?
+
+    objectShortDescription String?
+    concessionTerritory    String?
+    geoLat                 Float?
+    geoLng                 Float?
+
+    // Where the concession is performed, one row per site, ordered as authored:
+    // the first row is the primary site, which is what the public map pins and
+    // what a notice prints where it asks for one place. A keyed collection
+    // rather than the three scalar columns it replaces — a concession may be
+    // performed in several settlements, and two answers to "where is this
+    // concession" would let the map pick the wrong one
+    // (docs/adr/0013-concession-amendment-publication-forms.md). Each row is
+    // `{ settlement, municipality, nutsCode }`, all nomenclature ids.
+    placesOfPerformance Json?
+
+    // The act that granted the concession. Copied from the procedure's
+    // concessionaire-selection decision for a ЗК concession and author-entered
+    // under the special laws, which model no procedure at all. The number comes
+    // along with the date the amendment notice asks for because the two are
+    // halves of one fact.
+    awardDecisionNumber String?
+    awardDecisionDate   DateTime? @db.Date
+
+    // «За концесионер е определен». Nullable because rows that predate the
+    // column hold no value and none is guessed beyond the backfill; the
+    // explanation is set exactly when the rank is OTHER.
+    awardedParticipantRank                 AwardedParticipantRank?
+    awardedParticipantRankOtherExplanation String?
+
+    // The subject's CPV classification and the concession's announced value,
+    // both copied from the procedure for a ЗК concession. Held on the register
+    // rather than read live from the procedure because one notice — the
+    // amendment notice — serves ЗК and ЗУЧК alike, and a field is bound for
+    // every case it serves or for none.
+    mainCpvCode        String?
+    additionalCpvCodes String[]
+    estimatedValueEur  Decimal? @db.Decimal(15, 2)
+    estimatedValueBgn  Decimal? @db.Decimal(15, 2)
+
+    // What the concession obliges and pays, as the amendment notice reports it.
+    // `services` and `economicActivities` are keyed collections: the notice
+    // reports them as row-wise «било» → «става» tables, so a row needs an
+    // identity that survives the amendment copy. Each service row is
+    // `{ key, name, cpvCode, priceEur, priceBgn? }` and each activity row
+    // `{ key, description }`; the key is copied onto the amendment's row and is
+    // what pairs the two sides, so inserting or deleting a row shifts no pair.
+    worksVolume                      String?
+    services                         Json?
+    economicActivities               Json?
+    investmentProgramAmountEur       Decimal? @db.Decimal(15, 2)
+    minimumConcessionRemunerationEur Decimal? @db.Decimal(15, 2)
+    concessionPaymentsEur            Decimal? @db.Decimal(15, 2)
+    investmentProgramAmountBgn       Decimal? @db.Decimal(15, 2)
+    minimumConcessionRemunerationBgn Decimal? @db.Decimal(15, 2)
+    concessionPaymentsBgn            Decimal? @db.Decimal(15, 2)
+
+    // Whether the concession is tied to an EU-funded project, and the free text
+    // describing it. A boolean and a text, matching the question the notice
+    // asks; deliberately not the procedure-stage programme identifier
+    // `euFundedProjectCode`, which answers a different question.
+    euFundedProject      Boolean?
+    euProjectInformation String?
+
+    concessionaireName                String?
+    concessionaireRegistrationData    String?
+    concessionaireNationality         String?
+    concessionaireIsGroup             Boolean?
+    concessionaireGroupMembers        Json?
+    concessionaireGroupRepresentative String?
+
+    contractValueEur       Decimal?  @db.Decimal(15, 2)
+    contractValueBgn       Decimal?  @db.Decimal(15, 2)
+    contractSignedOn       DateTime? @db.Date
+    contractStartsOn       DateTime? @db.Date
+    contractDurationMonths Int?
+
+    // The term a ЗК concession first opened with, which an amendment may
+    // extend by at most a third. Set once on opening and copied onto an
+    // amendment; null under the special laws and until a ЗК concession opens.
+    // See docs/adr/0040-concession-term-extension-limit.md.
+    initialContractDurationMonths Int?
+
+    // The day the concession contract was terminated. Null until then, and
+    // required from then on except on a concession migrated as terminated,
+    // which the migration states as a CHECK. Neither
+    // updatedAt nor the derived contractEndsOn can stand in: the first moves on
+    // every later write, the second is the planned end.
+    terminatedOn DateTime? @db.Date
+
+    // Null on a real concession, set on an amendment: the isolated, editable copy
+    // an in-force concession is changed through. Unique, so an original carries at
+    // most one amendment — Postgres permits many NULLs, so real concessions never
+    // collide. See docs/adr/0012-concession-amendments.md.
+    amendmentOfConcessionId String? @unique @db.Uuid
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    organization   Organization  @relation(fields: [concedentOrganizationId], references: [id], onDelete: Restrict)
+    procedure      Procedure?    @relation(fields: [procedureId], references: [id], onDelete: Restrict)
+    amendmentOf    Concession?   @relation("ConcessionAmendment", fields: [amendmentOfConcessionId], references: [id], onDelete: Restrict)
+    amendment      Concession?   @relation("ConcessionAmendment")
+
+    jointConcedents     ConcessionJointConcedent[]
+    concessionDocuments ConcessionDocument[]
+    publications        ConcessionPublication[]
+    executionInfos      ConcessionExecutionInfo[]
+    terminationInfo     ConcessionTerminationInfo?
+
+    // Operational subcontracting record-keeping: editable at any status, with
+    // zero amendment participation (docs/adr/0024-concession-subcontractors.md).
+    concessionSubcontracting     ConcessionSubcontracting?
+    subcontractingContracts      ConcessionSubcontractingContract[]
+
+    // The origin invariant is additionally stated as a CHECK constraint in the
+    // migration, which Prisma cannot express in the schema. Only a
+    // procedure-born original carries a procedureId; an amendment carries none
+    // at all, because a faithful copy would violate the `@unique` procedureId
+    // and leaving the column null keeps every procedureId query free of an
+    // amendment filter. `origin` is the discriminator instead — non-null,
+    // immutable, and copied onto the amendment
+    // (docs/adr/0012-concession-amendments.md,
+    // docs/adr/0023-zk-annex4-exception-concessions.md).
+    //   ("origin" = 'SPECIAL_LAW') = ("law" <> 'ZK')
+    //   AND ("law" = 'ZK') = ("isAboveEuropeanThreshold" IS NOT NULL)
+    //   AND CASE WHEN "amendmentOfConcessionId" IS NULL
+    //            THEN ("origin" = 'PROCEDURE') = ("procedureId" IS NOT NULL)
+    //            ELSE "procedureId" IS NULL
+    //       END
+    //
+    // A second CHECK there ties the termination date to the terminal status,
+    // except for a migrated terminated concession, whose legacy record has no
+    // date (docs/adr/migration/migration-0002-legacy-data-migration.md):
+    //   (status = 'TERMINATED') = ("terminatedOn" IS NOT NULL)
+    //   OR ("isMigrated" AND status = 'TERMINATED')
+    //
+    // A third confines a missing subject to drafts that choose their subject:
+    //   "concessionSubjectType" IS NOT NULL
+    //   OR (("origin" = 'ANNEX_4_EXCEPTION' OR "hasLegacyProcedureSubject")
+    //       AND "status" IN ('DRAFT', 'DELETED'))
+    //
+    // A fourth confines every …Bgn column — the BGN original of its …Eur
+    // sibling, loaded only by the migration and never written by the
+    // application — to a migrated original that is TERMINATED
+    // (docs/adr/migration/migration-0012-legacy-amounts-bgn-eur.md). The
+    // optional `priceBgn` of a service row follows the same rule, but lives in
+    // JSON, so the migration script asserts it instead:
+    //   every …Bgn IS NULL
+    //   OR ("isMigrated" AND "amendmentOfConcessionId" IS NULL
+    //       AND "status" = 'TERMINATED')
+    @@index([concedentOrganizationId])
+    @@index([publicationNumber])
+    @@map("concession")
+}
+
+// The other concedents under the joint concession agreement (чл. 17, ал. 6 ЗК),
+// copied from the procedure in its order and never set otherwise; a concession
+// created directly under a special law is never joint.
+model ConcessionJointConcedent {
+    id             String @id @db.Uuid
+    concessionId   String @db.Uuid
+    organizationId String @db.Uuid
+    position       Int
+    concedentName  String
+
+    concession   Concession   @relation(fields: [concessionId], references: [id], onDelete: Restrict)
+    organization Organization @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+
+    @@unique([concessionId, organizationId])
+    @@unique([concessionId, position])
+    @@index([organizationId])
+    @@map("concession_joint_concedent")
+}

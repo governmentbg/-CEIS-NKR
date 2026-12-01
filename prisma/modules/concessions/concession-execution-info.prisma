@@ -1,0 +1,41 @@
+// A yearly «Информация за изпълнение на концесионен договор» (чл. 132, ал. 1
+// and чл. 192, ал. 3, т. 8 ЗК): the register's record of one report filed for
+// one reporting year. Deliberately not a ConcessionPublication: a report is
+// numbered by nothing, corrects nothing, never goes to TED or Държавен вестник
+// and changes nothing about the concession when it publishes, so it carries
+// none of that apparatus. See docs/adr/0026-concession-execution-info-forms.md.
+model ConcessionExecutionInfo {
+    id           String     @id @db.Uuid
+    concessionId String     @db.Uuid
+    concession   Concession @relation(fields: [concessionId], references: [id], onDelete: Restrict)
+
+    // The shared form row holding the answers, the status and the exported
+    // document. A bare uuid rather than a relation, as on ConcessionPublication:
+    // the publication form is a building block and must not be coupled to this
+    // module's schema.
+    publicationFormId String @unique @db.Uuid
+    formKey           String
+
+    // The year the report accounts for. Captured once when the form is created
+    // and immutable from then on; it names the form everywhere and is what the
+    // public page lists the reports by.
+    reportingYear Int
+
+    // Mirror of the form's lifecycle status, kept by a queued handler so the
+    // list and the public page can filter without loading every form. The
+    // publication form remains the source of truth. The migration ties the
+    // publication date to the terminal status in both directions:
+    //   (status = 'published') = ("publishedAt" IS NOT NULL)
+    status      PublicationFormStatus @default(draft)
+    publishedAt DateTime?             @db.Timestamptz(3)
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    // No per-year uniqueness: a correction for the same year is a new report,
+    // and both stay visible.
+    @@index([concessionId, reportingYear])
+    @@map("concession_execution_info")
+}

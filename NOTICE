@@ -1,0 +1,38 @@
+Национален концесионен регистър
+National Concessions Registry
+
+Copyright (c) 2026 Министерски съвет на Република България
+Copyright (c) 2026 Council of Ministers of the Republic of Bulgaria
+
+Licensed under the EUPL
+
+Лицензирано съгласно Публичния лиценз на Европейския съюз (EUPL), версия 1.2.
+Не можете да използвате това произведение, освен в съответствие с лиценза.
+Копие на лиценза е приложено във файла LICENSE, а официалните текстове на
+всички езици на Европейския съюз, включително на български език, са достъпни на:
+https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12
+
+Licensed under the European Union Public Licence (EUPL), Version 1.2.
+You may not use this work except in compliance with the Licence.
+A copy of the Licence is provided in the LICENSE file, and the official texts in
+all official languages of the European Union are available at:
+https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12
+
+Unless required by applicable law or agreed to in writing, software distributed
+under the Licence is distributed on an "AS IS" basis, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, either express or implied. See the Licence for the
+specific language governing permissions and limitations under the Licence.
+
+Third-party components
+
+This work includes static data derived from the eForms SDK, version 1.14.0, by
+the Publications Office of the European Union (https://github.com/OP-TED/eForms-SDK),
+licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). The data was modified:
+notice types, field metadata, codelists, labels and the physical model were
+selected and distilled into the files under
+src/building-blocks/publication-forms-shared/application/providers/eforms/assets/.
+
+Third-party packages listed in package.json and pnpm-lock.yaml remain under
+their own licences. Their licences, sources and review status are recorded in
+docs/dependency-review.md.

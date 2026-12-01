@@ -1,0 +1,91 @@
+// The three TERMINATION_* values evidence the ending of a concession contract
+// and are the only types attachable while the concession is in force. Named
+// TERMINATION_OTHER rather than OTHER_TERMINATION so the family reads and sorts
+// together beside the pre-existing OTHER, which it does not replace.
+//
+// The five AMENDMENT_* values evidence a change to a concession in force and are
+// attachable only inside an amendment; after apply-back they sit on the original
+// as read-only history (docs/adr/0012-concession-amendments.md).
+enum ConcessionDocumentType {
+    CONTRACT_ORIGINAL
+    CONTRACT_ANNEX
+    SELECTION_DECISION
+    GRANT_DECISION
+    SUBCONTRACTING_INFO
+    CONTRACT_EXECUTION_INFO
+    OTHER
+    TERMINATION_ACT
+    HANDOVER_PROTOCOL
+    TERMINATION_OTHER
+    AMENDMENT_AGREEMENT
+    AMENDMENT_AGREEMENT_ANNEX
+    AMENDMENT_DIRECTORATE_OPINION
+    AMENDMENT_RECOMMENDATIONS_REPORT
+    AMENDMENT_DECISION
+}
+
+enum ConcessionDocumentStatus {
+    ACTIVE
+    DELETED
+}
+
+// Mirrors ProcedureDocument. Applicability, required-ness and multiplicity are
+// resolved per law in the domain layer.
+model ConcessionDocument {
+    id           String                   @id @db.Uuid
+    concessionId String                   @db.Uuid
+    concession   Concession               @relation(fields: [concessionId], references: [id], onDelete: Restrict)
+    type         ConcessionDocumentType
+    description  String
+    isPublic     Boolean                  @default(true)
+    status       ConcessionDocumentStatus @default(ACTIVE)
+
+    // NULL on a real document. On an amendment copy, points back at the original
+    // it was copied from, so apply-back can tell an updated original from a
+    // document newly added inside the amendment. @unique makes it a 1-to-1
+    // back-reference: one amendment per concession, so each original id appears at
+    // most once here while the many NULL originals coexist (Postgres allows
+    // multiple NULLs).
+    sourceConcessionDocumentId String?             @unique @db.Uuid
+    sourceConcessionDocument   ConcessionDocument? @relation("ConcessionDocumentAmendmentSource", fields: [sourceConcessionDocumentId], references: [id], onDelete: Restrict)
+    amendmentCopy              ConcessionDocument? @relation("ConcessionDocumentAmendmentSource")
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    entries ConcessionDocumentEntry[]
+
+    @@index([concessionId])
+    @@map("concession_document")
+}
+
+model ConcessionDocumentEntry {
+    id                   String             @id @db.Uuid
+    concessionDocumentId String             @db.Uuid
+    concessionDocument   ConcessionDocument @relation(fields: [concessionDocumentId], references: [id], onDelete: Restrict)
+    documentId           String             @db.Uuid
+    document             Document           @relation(fields: [documentId], references: [id], onDelete: Restrict)
+    activeUntil          DateTime?          @db.Timestamptz(3)
+    isPublic             Boolean            @default(true)
+
+    // NULL on a real entry. On an amendment copy, points back at the original
+    // entry it was copied from (the source document's active version). @unique
+    // makes it a 1-to-1 back-reference for the same reason as the document: a
+    // source entry is copied onto at most one amendment entry.
+    sourceConcessionDocumentEntryId String?                  @unique @db.Uuid
+    sourceConcessionDocumentEntry   ConcessionDocumentEntry? @relation("ConcessionDocumentEntryAmendmentSource", fields: [sourceConcessionDocumentEntryId], references: [id], onDelete: Restrict)
+    amendmentCopy                   ConcessionDocumentEntry? @relation("ConcessionDocumentEntryAmendmentSource")
+
+    createdAt       DateTime @default(now()) @db.Timestamptz(3)
+    createdByUserId String   @db.Uuid
+    updatedAt       DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+    updatedByUserId String   @db.Uuid
+
+    // Exactly one active entry per document (activeUntil IS NULL) is enforced by
+    // a partial unique index created in the migration — Prisma cannot express a
+    // WHERE-filtered unique in the schema.
+    @@index([concessionDocumentId])
+    @@map("concession_document_entry")
+}

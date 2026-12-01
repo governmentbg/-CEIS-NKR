@@ -1,0 +1,80 @@
+enum EmployeeStatus {
+  active
+  blocked
+}
+
+enum OrganizationType {
+  SystemAdmin
+  Concedent
+}
+
+enum OrganizationStatus {
+  active
+  blocked
+}
+
+model Organization {
+  id               String           @id @db.Uuid
+  name             String
+  slug             String           @unique
+  logo             String?
+  metadata         String?
+  nameHistory      String?
+  contactPersonEmail String         @default("")
+  organizationType OrganizationType
+  status           OrganizationStatus @default(active)
+  createdAt        DateTime         @default(now()) @db.Timestamptz(3)
+  createdByUserId  String           @db.Uuid
+  updatedAt        DateTime         @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId  String           @db.Uuid
+  employees        Employee[]
+  invitations      Invitation[]
+  concedent        Concedent?
+  procedures       Procedure[]
+  procedureBatches ProcedureBatch[]
+  concessions      Concession[]
+  procedureJointConcedents  ProcedureJointConcedent[]
+  concessionJointConcedents ConcessionJointConcedent[]
+  concedentRootFolders  ConcedentRootFolders?
+  folderAccesses        FolderAccess[]
+
+  @@map("organization")
+}
+
+model Employee {
+  id              String       @id @db.Uuid
+  userId          String       @db.Uuid
+  organizationId  String       @db.Uuid
+  role            String
+  status          EmployeeStatus @default(active)
+  createdAt       DateTime     @default(now()) @db.Timestamptz(3)
+  createdByUserId String       @db.Uuid
+  updatedAt       DateTime     @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String       @db.Uuid
+  user            User         @relation(fields: [userId], references: [id], onDelete: Restrict)
+  organization    Organization @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+
+  @@unique([userId, organizationId])
+  @@index([organizationId])
+  @@map("employee")
+}
+
+model Invitation {
+  id              String       @id @db.Uuid
+  email           String
+  inviterId       String       @db.Uuid
+  organizationId  String       @db.Uuid
+  role            String?
+  status          String
+  createdAt       DateTime     @default(now()) @db.Timestamptz(3)
+  createdByUserId String       @db.Uuid
+  updatedAt       DateTime     @default(now()) @updatedAt @db.Timestamptz(3)
+  updatedByUserId String       @db.Uuid
+  expiresAt       DateTime     @db.Timestamptz(3)
+  inviter         User         @relation("InvitationInviter", fields: [inviterId], references: [id], onDelete: Restrict)
+  organization    Organization @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+
+  @@index([email])
+  @@index([organizationId])
+  @@map("invitation")
+}
