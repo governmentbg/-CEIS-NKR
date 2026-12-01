@@ -1,0 +1,11 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "paths": {
+            "@/*": ["./src/*"],
+            "server-only": [
+                "./src/building-blocks/infrastructure/runtime/server-only.noop.ts"
+            ]
+        }
+    }
+}
