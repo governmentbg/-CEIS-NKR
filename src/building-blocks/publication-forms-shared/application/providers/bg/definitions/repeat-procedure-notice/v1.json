@@ -1,0 +1,2057 @@
+{
+    "formKey": "bg:repeat-procedure-notice",
+    "version": "v1",
+    "title": "Обявление за провеждане на повторна процедура за определяне на концесионер",
+    "nodes": [
+        {
+            "id": "grantor.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Наименование на концедента",
+                "en": "Grantor name"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            },
+            "bindingSourceId": "procedure.concedentName"
+        },
+        {
+            "id": "grantor.type",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концедент е",
+                "en": "The grantor is"
+            },
+            "options": [
+                {
+                    "value": "minister",
+                    "label": {
+                        "bg": "Министър",
+                        "en": "Minister"
+                    }
+                },
+                {
+                    "value": "mayor",
+                    "label": {
+                        "bg": "Кмет на община",
+                        "en": "Mayor of a municipality"
+                    }
+                },
+                {
+                    "value": "jointConcessionAuthority",
+                    "label": {
+                        "bg": "Министър или кмет на община в качеството на орган, определен със споразумение за съвместна концесия",
+                        "en": "A minister or a mayor of a municipality acting as the authority designated by a joint concession agreement"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            },
+            "bindingSourceId": "procedure.grantorTypeCode"
+        },
+        {
+            "id": "grantor.jointAuthorities.authority",
+            "fieldType": "text",
+            "label": {
+                "bg": "Орган",
+                "en": "Authority"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "grantor.jointAuthorities.authorityType",
+            "fieldType": "text",
+            "label": {
+                "bg": "Вид на органа",
+                "en": "Authority type"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "grantor.address.settlement",
+            "fieldType": "text",
+            "label": {
+                "bg": "Град/село",
+                "en": "Town/village"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "grantor.address.nutsCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Код по NUTS",
+                "en": "NUTS code"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 20
+            }
+        },
+        {
+            "id": "grantor.address.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 10
+            }
+        },
+        {
+            "id": "grantor.address.streetAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Улица/номер",
+                "en": "Street/number"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "grantor.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронен адрес (електронна поща)",
+                "en": "E-mail address"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+"
+            }
+        },
+        {
+            "id": "grantor.website",
+            "fieldType": "url",
+            "label": {
+                "bg": "Интернет адрес (интернет страница)",
+                "en": "Internet address (website)"
+            },
+            "constraints": {
+                "maxLength": 400
+            }
+        },
+        {
+            "id": "grantor.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "grantor.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "additionalInformationOffice.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Наименование на службата",
+                "en": "Office name"
+            },
+            "pointNumber": "1.3.1",
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "additionalInformationOffice.addressType",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Адрес",
+                "en": "Address"
+            },
+            "pointNumber": "1.3.2",
+            "options": [
+                {
+                    "value": "sameAsGrantor",
+                    "label": {
+                        "bg": "Адресът на службата съвпада с този по т. 1.2",
+                        "en": "The office address is the same as the one in point 1.2"
+                    }
+                },
+                {
+                    "value": "different",
+                    "label": {
+                        "bg": "Адресът на службата е различен от този по т. 1.2",
+                        "en": "The office address differs from the one in point 1.2"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "additionalInformationOffice.address.settlement",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Град/село",
+                "en": "Town/village"
+            },
+            "nomenclature": {
+                "source": "settlement"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "additionalInformationOffice.address.nutsCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Код по NUTS",
+                "en": "NUTS code"
+            },
+            "nomenclature": {
+                "source": "nuts"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "additionalInformationOffice.address.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "constraints": {
+                "required": true,
+                "pattern": "\\d{4}"
+            }
+        },
+        {
+            "id": "additionalInformationOffice.address.streetAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Улица/номер",
+                "en": "Street/number"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "additionalInformationOffice.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронен адрес (електронна поща)",
+                "en": "E-mail address"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+"
+            }
+        },
+        {
+            "id": "additionalInformationOffice.website",
+            "fieldType": "url",
+            "label": {
+                "bg": "Интернет адрес (интернет страница)",
+                "en": "Internet address (website)"
+            },
+            "constraints": {
+                "maxLength": 400
+            }
+        },
+        {
+            "id": "additionalInformationOffice.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "additionalInformationOffice.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "communicationMeans.electronic",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Електронни средства",
+                "en": "Electronic means"
+            }
+        },
+        {
+            "id": "communicationMeans.electronic.emailFromGrantor",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "електронния адрес (електронната поща), посочен в т. 1.2",
+                "en": "the e-mail address stated in point 1.2"
+            }
+        },
+        {
+            "id": "communicationMeans.electronic.emailFromAdditionalOffice",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "електронния адрес (електронната поща), посочен в т. 1.3.2",
+                "en": "the e-mail address stated in point 1.3.2"
+            }
+        },
+        {
+            "id": "communicationMeans.electronic.otherEmailSelected",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "електронен адрес (електронна поща)",
+                "en": "e-mail address"
+            }
+        },
+        {
+            "id": "communicationMeans.electronic.otherEmail",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Друг електронен адрес",
+                "en": "Another email address"
+            },
+            "constraints": {
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+",
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "communicationMeans.electronic.otherEmailSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "communicationMeans.electronic.otherEmailSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "communicationMeans.postal",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Пощенска услуга",
+                "en": "Postal service"
+            }
+        },
+        {
+            "id": "communicationMeans.postal.addressFromGrantor",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "адреса, посочен в т. 1.2",
+                "en": "the address stated in point 1.2"
+            }
+        },
+        {
+            "id": "communicationMeans.postal.addressFromAdditionalOffice",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "адреса, посочен в т. 1.3.2",
+                "en": "the address stated in point 1.3.2"
+            }
+        },
+        {
+            "id": "communicationMeans.postal.otherAddressSelected",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "друг адрес",
+                "en": "another address"
+            }
+        },
+        {
+            "id": "communicationMeans.postal.otherAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Друг адрес за пощенска услуга",
+                "en": "Another address for the postal service"
+            },
+            "constraints": {
+                "maxLength": 500,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "communicationMeans.postal.otherAddressSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "communicationMeans.postal.otherAddressSelected",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "communicationMeans.handDelivery",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Връчване срещу подпис",
+                "en": "Delivery against signature"
+            }
+        },
+        {
+            "id": "communicationElectronicRequirements",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Изисквания и условия, свързани с използването на електронни средства за комуникация",
+                "en": "Requirements and conditions for the use of electronic means of communication"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "concession.name",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Наименование на концесията",
+                "en": "Name of the concession"
+            },
+            "constraints": {
+                "maxLength": 1000
+            },
+            "bindingSourceId": "procedure.concessionName"
+        },
+        {
+            "id": "concession.subjectShortDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Кратко описание на предмета на концесията",
+                "en": "Short description of the subject of the concession"
+            },
+            "constraints": {
+                "maxLength": 4000
+            },
+            "bindingSourceId": "procedure.subjectShortDescription"
+        },
+        {
+            "id": "concession.objectShortDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Кратко описание на обекта на концесията",
+                "en": "Short description of the object of the concession"
+            },
+            "constraints": {
+                "maxLength": 4000
+            },
+            "bindingSourceId": "procedure.objectShortDescription"
+        },
+        {
+            "id": "concession.estimatedValue",
+            "fieldType": "number",
+            "label": {
+                "bg": "Прогнозна стойност на концесията (EUR без ДДС)",
+                "en": "Estimated value of the concession (EUR excluding VAT)"
+            },
+            "constraints": {
+                "min": 0
+            },
+            "bindingSourceId": "procedure.estimatedValueEur"
+        },
+        {
+            "id": "previousProcedure.type",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Вид на процедурата",
+                "en": "Type of procedure"
+            },
+            "options": [
+                {
+                    "value": "open",
+                    "label": {
+                        "bg": "Открита процедура",
+                        "en": "Open procedure"
+                    }
+                },
+                {
+                    "value": "competitiveNegotiation",
+                    "label": {
+                        "bg": "Състезателна процедура с договаряне",
+                        "en": "Competitive procedure with negotiation"
+                    }
+                },
+                {
+                    "value": "competitiveDialogue",
+                    "label": {
+                        "bg": "Състезателен диалог",
+                        "en": "Competitive dialogue"
+                    }
+                },
+                {
+                    "value": "art52_3",
+                    "label": {
+                        "bg": "Процедура по чл. 52, ал. 3 ЗК",
+                        "en": "Procedure under Art. 52(3) of the Concessions Act"
+                    }
+                }
+            ],
+            "bindingSourceId": "procedure.procedureTypeCode"
+        },
+        {
+            "id": "previousProcedure.initialNotice.publicationSource",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Издание",
+                "en": "Publication"
+            },
+            "options": [
+                {
+                    "value": "OJ_EU",
+                    "label": {
+                        "bg": "Официален вестник на Европейския съюз",
+                        "en": "Official Journal of the European Union"
+                    }
+                },
+                {
+                    "value": "STATE_GAZETTE",
+                    "label": {
+                        "bg": "Държавен вестник",
+                        "en": "State Gazette"
+                    }
+                }
+            ],
+            "bindingSourceId": "previousProcedure.initialNoticePublicationSource"
+        },
+        {
+            "id": "previousProcedure.initialNotice.publicationNumber",
+            "fieldType": "text",
+            "label": {
+                "bg": "Номер на публикацията",
+                "en": "Publication number"
+            },
+            "constraints": {
+                "maxLength": 50
+            },
+            "bindingSourceId": "previousProcedure.initialNoticePublicationNumber"
+        },
+        {
+            "id": "previousProcedure.initialNotice.publicationDate",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата на публикацията",
+                "en": "Publication date"
+            },
+            "bindingSourceId": "previousProcedure.initialNoticePublicationDate"
+        },
+        {
+            "id": "previousProcedure.corrections.exists",
+            "fieldType": "radio",
+            "label": {
+                "bg": "За процедурата е публикувано обявление за поправка",
+                "en": "A corrigendum notice has been published for the procedure"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "bindingSourceId": "previousProcedure.hasCorrections"
+        },
+        {
+            "id": "previousProcedure.corrections.publicationSource",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Издание",
+                "en": "Publication"
+            },
+            "options": [
+                {
+                    "value": "OJ_EU",
+                    "label": {
+                        "bg": "Официален вестник на Европейския съюз",
+                        "en": "Official Journal of the European Union"
+                    }
+                },
+                {
+                    "value": "STATE_GAZETTE",
+                    "label": {
+                        "bg": "Държавен вестник",
+                        "en": "State Gazette"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "previousProcedure.corrections.publicationNumber",
+            "fieldType": "text",
+            "label": {
+                "bg": "Номер на публикацията",
+                "en": "Publication number"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "previousProcedure.corrections.publicationDate",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата на публикацията",
+                "en": "Publication date"
+            }
+        },
+        {
+            "id": "previousProcedure.registryId",
+            "fieldType": "text",
+            "label": {
+                "bg": "Идентификатор на партидата",
+                "en": "Registry file identifier"
+            },
+            "constraints": {
+                "maxLength": 50
+            },
+            "bindingSourceId": "previousProcedure.registryId"
+        },
+        {
+            "id": "terminationDecision.legalBasis",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Правно основание",
+                "en": "Legal basis"
+            },
+            "constraints": {
+                "maxLength": 4000
+            },
+            "bindingSourceId": "terminationDecision.legalBasisText"
+        },
+        {
+            "id": "terminationDecision.additionalLegalBasis",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Както и във връзка с",
+                "en": "As well as in connection with"
+            },
+            "constraints": {
+                "maxLength": 500,
+                "visibleWhen": {
+                    "op": "present",
+                    "field": {
+                        "id": "terminationDecision.additionalLegalBasis",
+                        "absolute": false
+                    }
+                }
+            },
+            "bindingSourceId": "terminationDecision.additionalLegalBasis"
+        },
+        {
+            "id": "terminationDecision.factualCircumstances",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Фактически обстоятелства, довели до прекратяване на процедурата за определяне на концесионер",
+                "en": "Factual circumstances that led to the termination of the concessionaire selection procedure"
+            },
+            "constraints": {
+                "maxLength": 4000
+            },
+            "bindingSourceId": "terminationDecision.factualCircumstances"
+        },
+        {
+            "id": "terminationDecision.number",
+            "fieldType": "text",
+            "label": {
+                "bg": "Номер на решението",
+                "en": "Decision number"
+            },
+            "constraints": {
+                "maxLength": 25
+            },
+            "bindingSourceId": "terminationDecision.number"
+        },
+        {
+            "id": "terminationDecision.date",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата на решението",
+                "en": "Decision date"
+            },
+            "bindingSourceId": "terminationDecision.date"
+        },
+        {
+            "id": "repeatProcedure.conditionsMode",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Повторната процедура",
+                "en": "The repeat procedure"
+            },
+            "options": [
+                {
+                    "value": "SAME_CONDITIONS",
+                    "label": {
+                        "bg": "Ще се проведе при условията на прекратената процедура",
+                        "en": "Will be conducted under the conditions of the terminated procedure"
+                    }
+                },
+                {
+                    "value": "NON_SUBSTANTIAL_CHANGES",
+                    "label": {
+                        "bg": "Ще се проведе при одобрените с решението по т. 4.1 промени в публикуваните по партидата на концесията в Националния концесионен регистър обявление и документация за концесията, които не са съществени и не засягат предмета на концесията, условията за участие, критериите за възлагане и минималните изисквания към офертите",
+                        "en": "Will be conducted with the changes approved by the decision in point 4.1 to the notice and concession documentation published in the concession's record in the National Concessions Registry, which are not substantial and do not affect the subject of the concession, the conditions for participation, the award criteria or the minimum requirements for the offers"
+                    }
+                }
+            ],
+            "bindingSourceId": "terminationDecision.repeatConditionsMode"
+        },
+        {
+            "id": "repeatProcedure.submissionType",
+            "fieldType": "text",
+            "label": {
+                "bg": "Срокове за получаване на",
+                "en": "Time limits for receipt of"
+            },
+            "constraints": {
+                "maxLength": 200
+            },
+            "bindingSourceId": "procedure.repeatSubmissionTypeText"
+        },
+        {
+            "id": "repeatProcedure.submissionDeadlineDate",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата",
+                "en": "Date"
+            },
+            "pointNumber": "4.3.1",
+            "bindingSourceId": "procedure.submissionDeadlineDate"
+        },
+        {
+            "id": "repeatProcedure.submissionDeadlineTime",
+            "fieldType": "time",
+            "label": {
+                "bg": "Час",
+                "en": "Time"
+            },
+            "pointNumber": "4.3.2",
+            "bindingSourceId": "procedure.submissionDeadlineTime"
+        },
+        {
+            "id": "repeatProcedure.noticeChanges.location",
+            "fieldType": "text",
+            "label": {
+                "bg": "№ на раздел, точка от раздел",
+                "en": "No. of section, point of section"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "repeatProcedure.noticeChanges.previousText",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Вместо",
+                "en": "Instead of"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "repeatProcedure.noticeChanges.newText",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Да се чете",
+                "en": "Read"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "repeatProcedure.documentationChanges.location",
+            "fieldType": "text",
+            "label": {
+                "bg": "№ на раздел, точка от раздел, страница",
+                "en": "No. of section, point of section, page"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "repeatProcedure.documentationChanges.previousText",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Вместо",
+                "en": "Instead of"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "repeatProcedure.documentationChanges.newText",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Да се чете",
+                "en": "Read"
+            },
+            "constraints": {
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Наименование на органа по обжалване",
+                "en": "Name of the review body"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.country",
+            "fieldType": "text",
+            "label": {
+                "bg": "Държава",
+                "en": "Country"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 100
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 10
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.settlement",
+            "fieldType": "text",
+            "label": {
+                "bg": "Населено място",
+                "en": "Settlement"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.streetAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Адрес",
+                "en": "Address"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.website",
+            "fieldType": "url",
+            "label": {
+                "bg": "Интернет страница",
+                "en": "Website"
+            },
+            "constraints": {
+                "maxLength": 400
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронна поща",
+                "en": "E-mail"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+"
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "reviewInformation.reviewBody.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "appeals.informationOffice.source",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Информация за службата, от която може да бъде получена информация относно сроковете за подаване на жалби",
+                "en": "Office from which information on the time limits for lodging appeals may be obtained"
+            },
+            "options": [
+                {
+                    "value": "grantorAddress",
+                    "label": {
+                        "bg": "На адреса, посочен в т. 1.2 от Раздел I",
+                        "en": "At the address stated in point 1.2 of Section I"
+                    }
+                },
+                {
+                    "value": "additionalInformationOfficeAddress",
+                    "label": {
+                        "bg": "На адреса, посочен в т. 1.3 от Раздел I",
+                        "en": "At the address stated in point 1.3 of Section I"
+                    }
+                },
+                {
+                    "value": "separateAddress",
+                    "label": {
+                        "bg": "На адрес",
+                        "en": "At the address"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "appeals.informationOffice.address.settlement",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Град/село",
+                "en": "Town/village"
+            },
+            "nomenclature": {
+                "source": "settlement"
+            },
+            "constraints": {
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "appeals.informationOffice.source",
+                        "absolute": false
+                    },
+                    "value": "separateAddress"
+                }
+            }
+        },
+        {
+            "id": "appeals.informationOffice.address.nutsCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Код по NUTS",
+                "en": "NUTS code"
+            },
+            "nomenclature": {
+                "source": "nuts"
+            },
+            "constraints": {
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "appeals.informationOffice.source",
+                        "absolute": false
+                    },
+                    "value": "separateAddress"
+                }
+            }
+        },
+        {
+            "id": "appeals.informationOffice.address.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "constraints": {
+                "maxLength": 10,
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "appeals.informationOffice.source",
+                        "absolute": false
+                    },
+                    "value": "separateAddress"
+                }
+            }
+        },
+        {
+            "id": "appeals.informationOffice.address.streetAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Улица/номер",
+                "en": "Street/number"
+            },
+            "constraints": {
+                "maxLength": 500,
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "appeals.informationOffice.source",
+                        "absolute": false
+                    },
+                    "value": "separateAddress"
+                }
+            }
+        },
+        {
+            "id": "appeals.informationOffice.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронен адрес (електронна поща)",
+                "en": "E-mail address"
+            },
+            "constraints": {
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+",
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "appeals.informationOffice.source",
+                        "absolute": false
+                    },
+                    "value": "separateAddress"
+                }
+            }
+        },
+        {
+            "id": "appeals.informationOffice.website",
+            "fieldType": "url",
+            "label": {
+                "bg": "Интернет адрес (интернет страница)",
+                "en": "Internet address (website)"
+            },
+            "constraints": {
+                "maxLength": 400
+            }
+        },
+        {
+            "id": "appeals.informationOffice.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "constraints": {
+                "maxLength": 50,
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "appeals.informationOffice.source",
+                        "absolute": false
+                    },
+                    "value": "separateAddress"
+                }
+            }
+        },
+        {
+            "id": "appeals.informationOffice.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "appeals.deadlineInfo",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Краен срок за подаване на жалби",
+                "en": "Deadline for lodging appeals"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "change.correctedNoticeVersionIdentifier",
+            "fieldType": "text",
+            "hidden": true,
+            "label": {
+                "bg": "Идентификатор на версията на коригираното обявление",
+                "en": "Version identifier of the corrected notice"
+            }
+        }
+    ],
+    "sections": [
+        {
+            "id": "1",
+            "label": {
+                "bg": "Административна информация за концедента",
+                "en": "Administrative information about the grantor"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "1.1",
+                        "label": {
+                            "bg": "Концедент",
+                            "en": "Grantor"
+                        },
+                        "children": [
+                            {
+                                "node": "grantor.name"
+                            },
+                            {
+                                "node": "grantor.type"
+                            },
+                            {
+                                "section": {
+                                    "id": "grantor.jointAuthorities",
+                                    "label": {
+                                        "bg": "Органи по споразумението за съвместна концесия",
+                                        "en": "Authorities under the joint concession agreement"
+                                    },
+                                    "repeatable": true,
+                                    "readOnly": true,
+                                    "bindings": [
+                                        {
+                                            "nodeId": "grantor.jointAuthorities.authority",
+                                            "sourceId": "procedure.jointAuthorityNames"
+                                        },
+                                        {
+                                            "nodeId": "grantor.jointAuthorities.authorityType",
+                                            "sourceId": "procedure.jointAuthorityTypes"
+                                        }
+                                    ],
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "grantor.type",
+                                            "absolute": false
+                                        },
+                                        "value": "jointConcessionAuthority"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "grantor.jointAuthorities.authority"
+                                        },
+                                        {
+                                            "node": "grantor.jointAuthorities.authorityType"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "1.2",
+                        "label": {
+                            "bg": "Адрес на концедента",
+                            "en": "Grantor address"
+                        },
+                        "children": [
+                            {
+                                "node": "grantor.address.settlement"
+                            },
+                            {
+                                "node": "grantor.address.nutsCode"
+                            },
+                            {
+                                "node": "grantor.address.postalCode"
+                            },
+                            {
+                                "node": "grantor.address.streetAddress"
+                            },
+                            {
+                                "node": "grantor.email"
+                            },
+                            {
+                                "node": "grantor.website"
+                            },
+                            {
+                                "node": "grantor.phone"
+                            },
+                            {
+                                "node": "grantor.fax"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "1.3",
+                        "label": {
+                            "bg": "Служба, от която може да се получи допълнителна информация",
+                            "en": "Office from which further information may be obtained"
+                        },
+                        "children": [
+                            {
+                                "node": "additionalInformationOffice.name"
+                            },
+                            {
+                                "node": "additionalInformationOffice.addressType"
+                            },
+                            {
+                                "section": {
+                                    "id": "additionalInformationOffice.address",
+                                    "label": {
+                                        "bg": "Различен адрес на службата",
+                                        "en": "Different office address"
+                                    },
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "additionalInformationOffice.addressType",
+                                            "absolute": false
+                                        },
+                                        "value": "different"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "additionalInformationOffice.address.settlement"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.address.nutsCode"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.address.postalCode"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.address.streetAddress"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.email"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.website"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.phone"
+                                        },
+                                        {
+                                            "node": "additionalInformationOffice.fax"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "1.4",
+                        "label": {
+                            "bg": "Средства за комуникация. Обменът на информация от концедента и комисията за провеждане на процедурата за определяне на концесионер с икономическите оператори при провеждането на процедурата се осъществява чрез:",
+                            "en": "Means of communication. The exchange of information between the grantor and the commission conducting the concessionaire selection procedure and the economic operators during the procedure is carried out via:"
+                        },
+                        "children": [
+                            {
+                                "node": "communicationMeans.electronic"
+                            },
+                            {
+                                "section": {
+                                    "id": "communicationMeans.electronic.channels",
+                                    "label": {
+                                        "bg": "Електронни средства, чрез",
+                                        "en": "Electronic means, via"
+                                    },
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "communicationMeans.electronic",
+                                            "absolute": false
+                                        },
+                                        "value": "true"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "communicationMeans.electronic.emailFromGrantor"
+                                        },
+                                        {
+                                            "node": "communicationMeans.electronic.emailFromAdditionalOffice"
+                                        },
+                                        {
+                                            "node": "communicationMeans.electronic.otherEmailSelected"
+                                        },
+                                        {
+                                            "node": "communicationMeans.electronic.otherEmail"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "communicationMeans.postal"
+                            },
+                            {
+                                "section": {
+                                    "id": "communicationMeans.postal.channels",
+                                    "label": {
+                                        "bg": "Пощенска услуга, на",
+                                        "en": "Postal service, to"
+                                    },
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "communicationMeans.postal",
+                                            "absolute": false
+                                        },
+                                        "value": "true"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "communicationMeans.postal.addressFromGrantor"
+                                        },
+                                        {
+                                            "node": "communicationMeans.postal.addressFromAdditionalOffice"
+                                        },
+                                        {
+                                            "node": "communicationMeans.postal.otherAddressSelected"
+                                        },
+                                        {
+                                            "node": "communicationMeans.postal.otherAddress"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "communicationMeans.handDelivery"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "1.5",
+                        "label": {
+                            "bg": "Изисквания и условия, свързани с използването на електронни средства за комуникация",
+                            "en": "Requirements and conditions for the use of electronic means of communication"
+                        },
+                        "children": [
+                            {
+                                "node": "communicationElectronicRequirements"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "2",
+            "label": {
+                "bg": "Информация за концесията",
+                "en": "Information about the concession"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "2.1",
+                        "label": {
+                            "bg": "Наименование на концесията",
+                            "en": "Name of the concession"
+                        },
+                        "children": [
+                            {
+                                "node": "concession.name"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "2.2",
+                        "label": {
+                            "bg": "Предмет и обект на концесията",
+                            "en": "Subject and object of the concession"
+                        },
+                        "children": [
+                            {
+                                "node": "concession.subjectShortDescription"
+                            },
+                            {
+                                "node": "concession.objectShortDescription"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "2.3",
+                        "label": {
+                            "bg": "Прогнозна стойност на концесията",
+                            "en": "Estimated value of the concession"
+                        },
+                        "children": [
+                            {
+                                "node": "concession.estimatedValue"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "3",
+            "label": {
+                "bg": "Информация за прекратената процедура",
+                "en": "Information about the terminated procedure"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "3.1",
+                        "label": {
+                            "bg": "Вид на процедурата",
+                            "en": "Type of procedure"
+                        },
+                        "children": [
+                            {
+                                "node": "previousProcedure.type"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "3.2",
+                        "label": {
+                            "bg": "Обявлението за откриване на прекратената процедура (първоначалното обявление) е публикувано в",
+                            "en": "The notice opening the terminated procedure (the initial notice) was published in"
+                        },
+                        "children": [
+                            {
+                                "node": "previousProcedure.initialNotice.publicationSource"
+                            },
+                            {
+                                "node": "previousProcedure.initialNotice.publicationNumber"
+                            },
+                            {
+                                "node": "previousProcedure.initialNotice.publicationDate"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "3.3",
+                        "label": {
+                            "bg": "За процедурата е публикувано обявление за поправка",
+                            "en": "A corrigendum notice has been published for the procedure"
+                        },
+                        "children": [
+                            {
+                                "node": "previousProcedure.corrections.exists"
+                            },
+                            {
+                                "section": {
+                                    "id": "previousProcedure.corrections",
+                                    "label": {
+                                        "bg": "Публикации на обявленията за поправка",
+                                        "en": "Publications of the correction notices"
+                                    },
+                                    "repeatable": true,
+                                    "readOnly": true,
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "previousProcedure.corrections.exists",
+                                            "absolute": false
+                                        },
+                                        "value": "yes"
+                                    },
+                                    "bindings": [
+                                        {
+                                            "nodeId": "previousProcedure.corrections.publicationSource",
+                                            "sourceId": "previousProcedure.correctionPublicationSources"
+                                        },
+                                        {
+                                            "nodeId": "previousProcedure.corrections.publicationNumber",
+                                            "sourceId": "previousProcedure.correctionPublicationNumbers",
+                                            "omitWhenEmpty": true
+                                        },
+                                        {
+                                            "nodeId": "previousProcedure.corrections.publicationDate",
+                                            "sourceId": "previousProcedure.correctionPublicationDates",
+                                            "omitWhenEmpty": true
+                                        }
+                                    ],
+                                    "children": [
+                                        {
+                                            "node": "previousProcedure.corrections.publicationSource"
+                                        },
+                                        {
+                                            "node": "previousProcedure.corrections.publicationNumber"
+                                        },
+                                        {
+                                            "node": "previousProcedure.corrections.publicationDate"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "3.4",
+                        "label": {
+                            "bg": "Данни за партидата на процедурата в Националния концесионен регистър",
+                            "en": "Details of the procedure's record in the National Concessions Registry"
+                        },
+                        "children": [
+                            {
+                                "node": "previousProcedure.registryId"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "3.5",
+                        "label": {
+                            "bg": "Правно основание за издаване на решението за прекратяване на процедурата",
+                            "en": "Legal basis for issuing the decision terminating the procedure"
+                        },
+                        "children": [
+                            {
+                                "node": "terminationDecision.legalBasis"
+                            },
+                            {
+                                "node": "terminationDecision.additionalLegalBasis"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "3.6",
+                        "label": {
+                            "bg": "Фактически обстоятелства, довели до прекратяване на процедурата за определяне на концесионер",
+                            "en": "Factual circumstances that led to the termination of the concessionaire selection procedure"
+                        },
+                        "children": [
+                            {
+                                "node": "terminationDecision.factualCircumstances"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "4",
+            "label": {
+                "bg": "Информация за повторната процедура",
+                "en": "Information about the repeat procedure"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "4.1",
+                        "label": {
+                            "bg": "Номер и дата на решението за прекратяване на процедурата, което включва и решение за провеждане на повторна процедура",
+                            "en": "Number and date of the decision terminating the procedure, which also includes the decision to conduct a repeat procedure"
+                        },
+                        "children": [
+                            {
+                                "node": "terminationDecision.number"
+                            },
+                            {
+                                "node": "terminationDecision.date"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "4.2",
+                        "label": {
+                            "bg": "Повторната процедура",
+                            "en": "The repeat procedure"
+                        },
+                        "children": [
+                            {
+                                "node": "repeatProcedure.conditionsMode"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "4.3",
+                        "label": {
+                            "bg": "Срокове за получаване на",
+                            "en": "Time limits for receipt of"
+                        },
+                        "children": [
+                            {
+                                "node": "repeatProcedure.submissionType"
+                            },
+                            {
+                                "node": "repeatProcedure.submissionDeadlineDate"
+                            },
+                            {
+                                "node": "repeatProcedure.submissionDeadlineTime"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "5",
+            "label": {
+                "bg": "Промени в публикуваното обявление",
+                "en": "Changes to the published notice"
+            },
+            "visibleWhen": {
+                "op": "eq",
+                "field": {
+                    "id": "repeatProcedure.conditionsMode",
+                    "absolute": false
+                },
+                "value": "NON_SUBSTANTIAL_CHANGES"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "repeatProcedure.noticeChanges",
+                        "label": {
+                            "bg": "Промени",
+                            "en": "Changes"
+                        },
+                        "repeatable": true,
+                        "readOnly": true,
+                        "bindings": [
+                            {
+                                "nodeId": "repeatProcedure.noticeChanges.location",
+                                "sourceId": "terminationDecision.noticeChangeLocations"
+                            },
+                            {
+                                "nodeId": "repeatProcedure.noticeChanges.previousText",
+                                "sourceId": "terminationDecision.noticeChangePreviousTexts",
+                                "omitWhenEmpty": true
+                            },
+                            {
+                                "nodeId": "repeatProcedure.noticeChanges.newText",
+                                "sourceId": "terminationDecision.noticeChangeNewTexts"
+                            }
+                        ],
+                        "children": [
+                            {
+                                "node": "repeatProcedure.noticeChanges.location"
+                            },
+                            {
+                                "node": "repeatProcedure.noticeChanges.previousText"
+                            },
+                            {
+                                "node": "repeatProcedure.noticeChanges.newText"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "6",
+            "label": {
+                "bg": "Промени в публикуваната документация за концесията",
+                "en": "Changes to the published concession documentation"
+            },
+            "visibleWhen": {
+                "op": "eq",
+                "field": {
+                    "id": "repeatProcedure.conditionsMode",
+                    "absolute": false
+                },
+                "value": "NON_SUBSTANTIAL_CHANGES"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "repeatProcedure.documentationChanges",
+                        "label": {
+                            "bg": "Промени",
+                            "en": "Changes"
+                        },
+                        "repeatable": true,
+                        "readOnly": true,
+                        "bindings": [
+                            {
+                                "nodeId": "repeatProcedure.documentationChanges.location",
+                                "sourceId": "terminationDecision.documentationChangeLocations"
+                            },
+                            {
+                                "nodeId": "repeatProcedure.documentationChanges.previousText",
+                                "sourceId": "terminationDecision.documentationChangePreviousTexts",
+                                "omitWhenEmpty": true
+                            },
+                            {
+                                "nodeId": "repeatProcedure.documentationChanges.newText",
+                                "sourceId": "terminationDecision.documentationChangeNewTexts"
+                            }
+                        ],
+                        "children": [
+                            {
+                                "node": "repeatProcedure.documentationChanges.location"
+                            },
+                            {
+                                "node": "repeatProcedure.documentationChanges.previousText"
+                            },
+                            {
+                                "node": "repeatProcedure.documentationChanges.newText"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "7",
+            "label": {
+                "bg": "Информация относно обжалване на повторната процедура за определяне на концесионер",
+                "en": "Information on review of the repeat concessionaire selection procedure"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "7.1",
+                        "label": {
+                            "bg": "Наименование и адрес на органа, който отговаря за производството по обжалване",
+                            "en": "Name and address of the body responsible for review procedures"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "reviewInformation.reviewBody",
+                                    "label": {
+                                        "bg": "Наименование и адрес на органа, който отговаря за производството по обжалване",
+                                        "en": "Name and address of the body responsible for review procedures"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "reviewInformation.reviewBody.name"
+                                        },
+                                        {
+                                            "node": "reviewInformation.reviewBody.country"
+                                        },
+                                        {
+                                            "node": "reviewInformation.reviewBody.postalCode"
+                                        },
+                                        {
+                                            "node": "reviewInformation.reviewBody.settlement"
+                                        },
+                                        {
+                                            "node": "reviewInformation.reviewBody.streetAddress"
+                                        },
+                                        {
+                                            "node": "reviewInformation.reviewBody.website"
+                                        },
+                                        {
+                                            "node": "reviewInformation.reviewBody.email"
+                                        },
+                                        {
+                                            "node": "reviewInformation.reviewBody.phone"
+                                        },
+                                        {
+                                            "node": "reviewInformation.reviewBody.fax"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "7.2",
+                        "label": {
+                            "bg": "Информация за службата, от която може да бъде получена информация относно сроковете за подаване на жалби",
+                            "en": "Office from which information on the time limits for lodging appeals may be obtained"
+                        },
+                        "children": [
+                            {
+                                "node": "appeals.informationOffice.source"
+                            },
+                            {
+                                "section": {
+                                    "id": "appeals.informationOffice.address",
+                                    "label": {
+                                        "bg": "Отделен адрес на службата",
+                                        "en": "Separate office address"
+                                    },
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "appeals.informationOffice.source",
+                                            "absolute": false
+                                        },
+                                        "value": "separateAddress"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "appeals.informationOffice.address.settlement"
+                                        },
+                                        {
+                                            "node": "appeals.informationOffice.address.nutsCode"
+                                        },
+                                        {
+                                            "node": "appeals.informationOffice.address.postalCode"
+                                        },
+                                        {
+                                            "node": "appeals.informationOffice.address.streetAddress"
+                                        },
+                                        {
+                                            "node": "appeals.informationOffice.email"
+                                        },
+                                        {
+                                            "node": "appeals.informationOffice.website"
+                                        },
+                                        {
+                                            "node": "appeals.informationOffice.phone"
+                                        },
+                                        {
+                                            "node": "appeals.informationOffice.fax"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "7.3",
+                        "label": {
+                            "bg": "Краен срок за подаване на жалби",
+                            "en": "Deadline for lodging appeals"
+                        },
+                        "children": [
+                            {
+                                "node": "appeals.deadlineInfo"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "change",
+            "hidden": true,
+            "label": {
+                "bg": "Информация за промяната",
+                "en": "Change information"
+            },
+            "children": [
+                {
+                    "node": "change.correctedNoticeVersionIdentifier"
+                }
+            ]
+        }
+    ],
+    "rules": [
+        {
+            "ruleId": "communicationMeansRequired",
+            "anchorNodeId": "communicationMeans.electronic",
+            "message": {
+                "bg": "Изберете най-малко едно средство за комуникация.",
+                "en": "Select at least one means of communication."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "communicationMeans.electronic",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "communicationMeans.postal",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "communicationMeans.handDelivery",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "jointConcessionAuthoritiesRequired",
+            "anchorNodeId": "grantor.jointAuthorities.authority",
+            "message": {
+                "bg": "При съвместна концесия се посочват най-малко два органа по споразумението.",
+                "en": "A joint concession must name at least two authorities under the agreement."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "grantor.type",
+                            "absolute": false
+                        },
+                        "value": "jointConcessionAuthority"
+                    },
+                    {
+                        "op": "compare",
+                        "term": {
+                            "fn": "count",
+                            "field": {
+                                "id": "grantor.jointAuthorities.authority",
+                                "absolute": true
+                            }
+                        },
+                        "cmp": ">=",
+                        "value": 2
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "previousNoticePublicationNumberRequired",
+            "anchorNodeId": "previousProcedure.initialNotice.publicationNumber",
+            "message": {
+                "bg": "Публикацията на първоначалното обявление няма отразен номер; отразете броя на Държавен вестник в партидата на прекратената процедура.",
+                "en": "The initial notice's publication has no recorded number; record the State Gazette issue on the terminated procedure's file."
+            },
+            "mustHold": {
+                "op": "present",
+                "field": {
+                    "id": "previousProcedure.initialNotice.publicationNumber",
+                    "absolute": false
+                }
+            }
+        },
+        {
+            "ruleId": "submissionDeadlineInFuture",
+            "anchorNodeId": "repeatProcedure.submissionDeadlineDate",
+            "message": {
+                "bg": "Срокът за получаване на документите трябва да е след датата на публикуване на обявлението.",
+                "en": "The deadline for receipt of the documents must be later than the date the notice is published."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "present",
+                        "field": {
+                            "id": "change.correctedNoticeVersionIdentifier",
+                            "absolute": false
+                        }
+                    },
+                    {
+                        "op": "compareFields",
+                        "valueKind": "date",
+                        "left": {
+                            "field": {
+                                "id": "repeatProcedure.submissionDeadlineDate",
+                                "absolute": false
+                            }
+                        },
+                        "cmp": ">",
+                        "right": {
+                            "today": true
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}
