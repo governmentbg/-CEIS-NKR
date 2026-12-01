@@ -1,0 +1,1232 @@
+[
+    {
+        "id": "AUS",
+        "name": "Австралия",
+        "nameEn": "Australia"
+    },
+    {
+        "id": "AUT",
+        "name": "Австрия",
+        "nameEn": "Austria"
+    },
+    {
+        "id": "AZE",
+        "name": "Азербайджан",
+        "nameEn": "Azerbaijan"
+    },
+    {
+        "id": "ALB",
+        "name": "Албания",
+        "nameEn": "Albania"
+    },
+    {
+        "id": "DZA",
+        "name": "Алжир",
+        "nameEn": "Algeria"
+    },
+    {
+        "id": "ASM",
+        "name": "Американска Самоа",
+        "nameEn": "American Samoa"
+    },
+    {
+        "id": "VIR",
+        "name": "Американски Вирджински острови",
+        "nameEn": "US Virgin Islands"
+    },
+    {
+        "id": "AIA",
+        "name": "Ангила",
+        "nameEn": "Anguilla"
+    },
+    {
+        "id": "AGO",
+        "name": "Ангола",
+        "nameEn": "Angola"
+    },
+    {
+        "id": "AND",
+        "name": "Андора",
+        "nameEn": "Andorra"
+    },
+    {
+        "id": "ATA",
+        "name": "Антарктика",
+        "nameEn": "Antarctica"
+    },
+    {
+        "id": "ATG",
+        "name": "Антигуа и Барбуда",
+        "nameEn": "Antigua and Barbuda"
+    },
+    {
+        "id": "ARG",
+        "name": "Аржентина",
+        "nameEn": "Argentina"
+    },
+    {
+        "id": "ARM",
+        "name": "Армения",
+        "nameEn": "Armenia"
+    },
+    {
+        "id": "ABW",
+        "name": "Аруба",
+        "nameEn": "Aruba"
+    },
+    {
+        "id": "AFG",
+        "name": "Афганистан",
+        "nameEn": "Afghanistan"
+    },
+    {
+        "id": "BGD",
+        "name": "Бангладеш",
+        "nameEn": "Bangladesh"
+    },
+    {
+        "id": "BRB",
+        "name": "Барбадос",
+        "nameEn": "Barbados"
+    },
+    {
+        "id": "BHS",
+        "name": "Бахамски острови",
+        "nameEn": "Bahamas"
+    },
+    {
+        "id": "BHR",
+        "name": "Бахрейн",
+        "nameEn": "Bahrain"
+    },
+    {
+        "id": "BLR",
+        "name": "Беларус",
+        "nameEn": "Belarus"
+    },
+    {
+        "id": "BEL",
+        "name": "Белгия",
+        "nameEn": "Belgium"
+    },
+    {
+        "id": "BLZ",
+        "name": "Белиз",
+        "nameEn": "Belize"
+    },
+    {
+        "id": "BEN",
+        "name": "Бенин",
+        "nameEn": "Benin"
+    },
+    {
+        "id": "BMU",
+        "name": "Бермудски острови",
+        "nameEn": "Bermuda"
+    },
+    {
+        "id": "BOL",
+        "name": "Боливия",
+        "nameEn": "Bolivia"
+    },
+    {
+        "id": "BES",
+        "name": "Бонер, Синт Еустациус и Саба",
+        "nameEn": "Bonaire, Sint Eustatius and Saba"
+    },
+    {
+        "id": "BIH",
+        "name": "Босна и Херцеговина",
+        "nameEn": "Bosnia and Herzegovina"
+    },
+    {
+        "id": "BWA",
+        "name": "Ботсуана",
+        "nameEn": "Botswana"
+    },
+    {
+        "id": "BRA",
+        "name": "Бразилия",
+        "nameEn": "Brazil"
+    },
+    {
+        "id": "VGB",
+        "name": "Британски Вирджински острови",
+        "nameEn": "British Virgin Islands"
+    },
+    {
+        "id": "IOT",
+        "name": "Британски територии в Индийския океан",
+        "nameEn": "British Indian Ocean Territory"
+    },
+    {
+        "id": "BRN",
+        "name": "Бруней",
+        "nameEn": "Brunei"
+    },
+    {
+        "id": "BFA",
+        "name": "Буркина Фасо",
+        "nameEn": "Burkina Faso"
+    },
+    {
+        "id": "BDI",
+        "name": "Бурунди",
+        "nameEn": "Burundi"
+    },
+    {
+        "id": "BTN",
+        "name": "Бутан",
+        "nameEn": "Bhutan"
+    },
+    {
+        "id": "BGR",
+        "name": "България",
+        "nameEn": "Bulgaria"
+    },
+    {
+        "id": "VUT",
+        "name": "Вануату",
+        "nameEn": "Vanuatu"
+    },
+    {
+        "id": "VEN",
+        "name": "Венесуела",
+        "nameEn": "Venezuela"
+    },
+    {
+        "id": "VNM",
+        "name": "Виетнам",
+        "nameEn": "Viet Nam"
+    },
+    {
+        "id": "GAB",
+        "name": "Габон",
+        "nameEn": "Gabon"
+    },
+    {
+        "id": "GMB",
+        "name": "Гамбия",
+        "nameEn": "The Gambia"
+    },
+    {
+        "id": "GHA",
+        "name": "Гана",
+        "nameEn": "Ghana"
+    },
+    {
+        "id": "GTM",
+        "name": "Гватемала",
+        "nameEn": "Guatemala"
+    },
+    {
+        "id": "GUY",
+        "name": "Гвиана",
+        "nameEn": "Guyana"
+    },
+    {
+        "id": "GIN",
+        "name": "Гвинея",
+        "nameEn": "Guinea"
+    },
+    {
+        "id": "GNB",
+        "name": "Гвинея Бисау",
+        "nameEn": "Guinea-Bissau"
+    },
+    {
+        "id": "DEU",
+        "name": "Германия",
+        "nameEn": "Germany"
+    },
+    {
+        "id": "GIB",
+        "name": "Гибралтар",
+        "nameEn": "Gibraltar"
+    },
+    {
+        "id": "GRD",
+        "name": "Гренада",
+        "nameEn": "Grenada"
+    },
+    {
+        "id": "GRL",
+        "name": "Гренландия",
+        "nameEn": "Greenland"
+    },
+    {
+        "id": "GEO",
+        "name": "Грузия",
+        "nameEn": "Georgia"
+    },
+    {
+        "id": "GUM",
+        "name": "Гуам",
+        "nameEn": "Guam"
+    },
+    {
+        "id": "GGY",
+        "name": "Гърнси",
+        "nameEn": "Guernsey"
+    },
+    {
+        "id": "GRC",
+        "name": "Гърция",
+        "nameEn": "Greece"
+    },
+    {
+        "id": "DNK",
+        "name": "Дания",
+        "nameEn": "Denmark"
+    },
+    {
+        "id": "COD",
+        "name": "Демократична република Конго",
+        "nameEn": "Democratic Republic of the Congo"
+    },
+    {
+        "id": "DJI",
+        "name": "Джибути",
+        "nameEn": "Djibouti"
+    },
+    {
+        "id": "JEY",
+        "name": "Джърси",
+        "nameEn": "Jersey"
+    },
+    {
+        "id": "DMA",
+        "name": "Доминика",
+        "nameEn": "Dominica"
+    },
+    {
+        "id": "DOM",
+        "name": "Доминиканска република",
+        "nameEn": "Dominican Republic"
+    },
+    {
+        "id": "EGY",
+        "name": "Египет",
+        "nameEn": "Egypt"
+    },
+    {
+        "id": "ECU",
+        "name": "Еквадор",
+        "nameEn": "Ecuador"
+    },
+    {
+        "id": "GNQ",
+        "name": "Екваториална Гвинея",
+        "nameEn": "Equatorial Guinea"
+    },
+    {
+        "id": "SLV",
+        "name": "Ел Салвадор",
+        "nameEn": "El Salvador"
+    },
+    {
+        "id": "ERI",
+        "name": "Еритрея",
+        "nameEn": "Eritrea"
+    },
+    {
+        "id": "SWZ",
+        "name": "Есватини",
+        "nameEn": "Eswatini"
+    },
+    {
+        "id": "EST",
+        "name": "Естония",
+        "nameEn": "Estonia"
+    },
+    {
+        "id": "ETH",
+        "name": "Етиопия",
+        "nameEn": "Ethiopia"
+    },
+    {
+        "id": "ZMB",
+        "name": "Замбия",
+        "nameEn": "Zambia"
+    },
+    {
+        "id": "ESH",
+        "name": "Западна Сахара",
+        "nameEn": "Western Sahara"
+    },
+    {
+        "id": "ZWE",
+        "name": "Зимбабве",
+        "nameEn": "Zimbabwe"
+    },
+    {
+        "id": "ISR",
+        "name": "Израел",
+        "nameEn": "Israel"
+    },
+    {
+        "id": "TLS",
+        "name": "Източен Тимор",
+        "nameEn": "Timor-Leste"
+    },
+    {
+        "id": "IND",
+        "name": "Индия",
+        "nameEn": "India"
+    },
+    {
+        "id": "IDN",
+        "name": "Индонезия",
+        "nameEn": "Indonesia"
+    },
+    {
+        "id": "IRQ",
+        "name": "Ирак",
+        "nameEn": "Iraq"
+    },
+    {
+        "id": "IRN",
+        "name": "Иран",
+        "nameEn": "Iran"
+    },
+    {
+        "id": "IRL",
+        "name": "Ирландия",
+        "nameEn": "Ireland"
+    },
+    {
+        "id": "ISL",
+        "name": "Исландия",
+        "nameEn": "Iceland"
+    },
+    {
+        "id": "ESP",
+        "name": "Испания",
+        "nameEn": "Spain"
+    },
+    {
+        "id": "ITA",
+        "name": "Италия",
+        "nameEn": "Italy"
+    },
+    {
+        "id": "YEM",
+        "name": "Йемен",
+        "nameEn": "Yemen"
+    },
+    {
+        "id": "JOR",
+        "name": "Йордания",
+        "nameEn": "Jordan"
+    },
+    {
+        "id": "CPV",
+        "name": "Кабо Верде",
+        "nameEn": "Cabo Verde"
+    },
+    {
+        "id": "KAZ",
+        "name": "Казахстан",
+        "nameEn": "Kazakhstan"
+    },
+    {
+        "id": "CYM",
+        "name": "Кайманови острови",
+        "nameEn": "Cayman Islands"
+    },
+    {
+        "id": "KHM",
+        "name": "Камбоджа",
+        "nameEn": "Cambodia"
+    },
+    {
+        "id": "CMR",
+        "name": "Камерун",
+        "nameEn": "Cameroon"
+    },
+    {
+        "id": "CAN",
+        "name": "Канада",
+        "nameEn": "Canada"
+    },
+    {
+        "id": "QAT",
+        "name": "Катар",
+        "nameEn": "Qatar"
+    },
+    {
+        "id": "KEN",
+        "name": "Кения",
+        "nameEn": "Kenya"
+    },
+    {
+        "id": "CYP",
+        "name": "Кипър",
+        "nameEn": "Cyprus"
+    },
+    {
+        "id": "KGZ",
+        "name": "Киргизстан",
+        "nameEn": "Kyrgyzstan"
+    },
+    {
+        "id": "KIR",
+        "name": "Кирибати",
+        "nameEn": "Kiribati"
+    },
+    {
+        "id": "CHN",
+        "name": "Китай",
+        "nameEn": "China"
+    },
+    {
+        "id": "CPT",
+        "name": "Клипертон",
+        "nameEn": "Clipperton"
+    },
+    {
+        "id": "CCK",
+        "name": "Кокосови острови",
+        "nameEn": "Cocos (Keeling) Islands"
+    },
+    {
+        "id": "COL",
+        "name": "Колумбия",
+        "nameEn": "Colombia"
+    },
+    {
+        "id": "COM",
+        "name": "Коморски острови",
+        "nameEn": "Comoros"
+    },
+    {
+        "id": "COG",
+        "name": "Конго",
+        "nameEn": "Congo"
+    },
+    {
+        "id": "XKX",
+        "name": "Косово",
+        "nameEn": "Kosovo"
+    },
+    {
+        "id": "CRI",
+        "name": "Коста Рика",
+        "nameEn": "Costa Rica"
+    },
+    {
+        "id": "CIV",
+        "name": "Кот д’Ивоар",
+        "nameEn": "Côte d’Ivoire"
+    },
+    {
+        "id": "CUB",
+        "name": "Куба",
+        "nameEn": "Cuba"
+    },
+    {
+        "id": "KWT",
+        "name": "Кувейт",
+        "nameEn": "Kuwait"
+    },
+    {
+        "id": "CUW",
+        "name": "Кюрасао",
+        "nameEn": "Curaçao"
+    },
+    {
+        "id": "LAO",
+        "name": "Лаос",
+        "nameEn": "Laos"
+    },
+    {
+        "id": "LVA",
+        "name": "Латвия",
+        "nameEn": "Latvia"
+    },
+    {
+        "id": "LSO",
+        "name": "Лесото",
+        "nameEn": "Lesotho"
+    },
+    {
+        "id": "LBR",
+        "name": "Либерия",
+        "nameEn": "Liberia"
+    },
+    {
+        "id": "LBY",
+        "name": "Либия",
+        "nameEn": "Libya"
+    },
+    {
+        "id": "LBN",
+        "name": "Ливан",
+        "nameEn": "Lebanon"
+    },
+    {
+        "id": "LTU",
+        "name": "Литва",
+        "nameEn": "Lithuania"
+    },
+    {
+        "id": "LIE",
+        "name": "Лихтенщайн",
+        "nameEn": "Liechtenstein"
+    },
+    {
+        "id": "LUX",
+        "name": "Люксембург",
+        "nameEn": "Luxembourg"
+    },
+    {
+        "id": "MRT",
+        "name": "Мавритания",
+        "nameEn": "Mauritania"
+    },
+    {
+        "id": "MUS",
+        "name": "Мавриций",
+        "nameEn": "Mauritius"
+    },
+    {
+        "id": "MDG",
+        "name": "Мадагаскар",
+        "nameEn": "Madagascar"
+    },
+    {
+        "id": "MAC",
+        "name": "Макао",
+        "nameEn": "Macao"
+    },
+    {
+        "id": "MWI",
+        "name": "Малави",
+        "nameEn": "Malawi"
+    },
+    {
+        "id": "MYS",
+        "name": "Малайзия",
+        "nameEn": "Malaysia"
+    },
+    {
+        "id": "MDV",
+        "name": "Малдивски острови",
+        "nameEn": "Maldives"
+    },
+    {
+        "id": "MLI",
+        "name": "Мали",
+        "nameEn": "Mali"
+    },
+    {
+        "id": "UMI",
+        "name": "Малки отдалечени острови на Съединените щати",
+        "nameEn": "United States Minor Outlying Islands"
+    },
+    {
+        "id": "MLT",
+        "name": "Малта",
+        "nameEn": "Malta"
+    },
+    {
+        "id": "MAR",
+        "name": "Мароко",
+        "nameEn": "Morocco"
+    },
+    {
+        "id": "MHL",
+        "name": "Маршалови острови",
+        "nameEn": "Marshall Islands"
+    },
+    {
+        "id": "MEX",
+        "name": "Мексико",
+        "nameEn": "Mexico"
+    },
+    {
+        "id": "MMR",
+        "name": "Мианмар/Бирма",
+        "nameEn": "Myanmar/Burma"
+    },
+    {
+        "id": "FSM",
+        "name": "Микронезия",
+        "nameEn": "Micronesia"
+    },
+    {
+        "id": "MOZ",
+        "name": "Мозамбик",
+        "nameEn": "Mozambique"
+    },
+    {
+        "id": "MDA",
+        "name": "Молдова",
+        "nameEn": "Moldova"
+    },
+    {
+        "id": "MCO",
+        "name": "Монако",
+        "nameEn": "Monaco"
+    },
+    {
+        "id": "MNG",
+        "name": "Монголия",
+        "nameEn": "Mongolia"
+    },
+    {
+        "id": "MSR",
+        "name": "Монтсерат",
+        "nameEn": "Montserrat"
+    },
+    {
+        "id": "NAM",
+        "name": "Намибия",
+        "nameEn": "Namibia"
+    },
+    {
+        "id": "NRU",
+        "name": "Науру",
+        "nameEn": "Nauru"
+    },
+    {
+        "id": "NPL",
+        "name": "Непал",
+        "nameEn": "Nepal"
+    },
+    {
+        "id": "NER",
+        "name": "Нигер",
+        "nameEn": "Niger"
+    },
+    {
+        "id": "NGA",
+        "name": "Нигерия",
+        "nameEn": "Nigeria"
+    },
+    {
+        "id": "NLD",
+        "name": "Нидерландия",
+        "nameEn": "Netherlands"
+    },
+    {
+        "id": "NIC",
+        "name": "Никарагуа",
+        "nameEn": "Nicaragua"
+    },
+    {
+        "id": "NIU",
+        "name": "Ниуе",
+        "nameEn": "Niue"
+    },
+    {
+        "id": "NZL",
+        "name": "Нова Зеландия",
+        "nameEn": "New Zealand"
+    },
+    {
+        "id": "NCL",
+        "name": "Нова Каледония",
+        "nameEn": "New Caledonia"
+    },
+    {
+        "id": "NOR",
+        "name": "Норвегия",
+        "nameEn": "Norway"
+    },
+    {
+        "id": "ARE",
+        "name": "Обединени арабски емирства",
+        "nameEn": "United Arab Emirates"
+    },
+    {
+        "id": "GBR",
+        "name": "Обединено кралство",
+        "nameEn": "United Kingdom"
+    },
+    {
+        "id": "OMN",
+        "name": "Оман",
+        "nameEn": "Oman"
+    },
+    {
+        "id": "BVT",
+        "name": "Остров Буве",
+        "nameEn": "Bouvet Island"
+    },
+    {
+        "id": "IMN",
+        "name": "Остров Ман",
+        "nameEn": "Isle of Man"
+    },
+    {
+        "id": "NFK",
+        "name": "Остров Норфолк",
+        "nameEn": "Norfolk Island"
+    },
+    {
+        "id": "CXR",
+        "name": "Остров Рождество",
+        "nameEn": "Christmas Island"
+    },
+    {
+        "id": "COK",
+        "name": "Острови Кук",
+        "nameEn": "Cook Islands"
+    },
+    {
+        "id": "ALA",
+        "name": "Острови Оланд",
+        "nameEn": "Åland Islands"
+    },
+    {
+        "id": "PCN",
+        "name": "Острови Питкерн",
+        "nameEn": "Pitcairn Islands"
+    },
+    {
+        "id": "PAK",
+        "name": "Пакистан",
+        "nameEn": "Pakistan"
+    },
+    {
+        "id": "PLW",
+        "name": "Палау",
+        "nameEn": "Palau"
+    },
+    {
+        "id": "PSE",
+        "name": "Палестина",
+        "nameEn": "Palestine"
+    },
+    {
+        "id": "PAN",
+        "name": "Панама",
+        "nameEn": "Panama"
+    },
+    {
+        "id": "PNG",
+        "name": "Папуа-Нова Гвинея",
+        "nameEn": "Papua New Guinea"
+    },
+    {
+        "id": "PRY",
+        "name": "Парагвай",
+        "nameEn": "Paraguay"
+    },
+    {
+        "id": "PER",
+        "name": "Перу",
+        "nameEn": "Peru"
+    },
+    {
+        "id": "POL",
+        "name": "Полша",
+        "nameEn": "Poland"
+    },
+    {
+        "id": "PRT",
+        "name": "Португалия",
+        "nameEn": "Portugal"
+    },
+    {
+        "id": "PRI",
+        "name": "Пуерто Рико",
+        "nameEn": "Puerto Rico"
+    },
+    {
+        "id": "RWA",
+        "name": "Руанда",
+        "nameEn": "Rwanda"
+    },
+    {
+        "id": "ROU",
+        "name": "Румъния",
+        "nameEn": "Romania"
+    },
+    {
+        "id": "RUS",
+        "name": "Русия",
+        "nameEn": "Russia"
+    },
+    {
+        "id": "WSM",
+        "name": "Самоа",
+        "nameEn": "Samoa"
+    },
+    {
+        "id": "SMR",
+        "name": "Сан Марино",
+        "nameEn": "San Marino"
+    },
+    {
+        "id": "STP",
+        "name": "Сао Томе и Принсипи",
+        "nameEn": "São Tomé and Príncipe"
+    },
+    {
+        "id": "SAU",
+        "name": "Саудитска Арабия",
+        "nameEn": "Saudi Arabia"
+    },
+    {
+        "id": "SJM",
+        "name": "Свалбард и Ян Майен",
+        "nameEn": "Svalbard and Jan Mayen"
+    },
+    {
+        "id": "SHN",
+        "name": "Света Елена, Възнесение и Тристан да Куня",
+        "nameEn": "Saint Helena, Ascension and Tristan da Cunha"
+    },
+    {
+        "id": "VAT",
+        "name": "Светия престол",
+        "nameEn": "Holy See"
+    },
+    {
+        "id": "PRK",
+        "name": "Северна Корея",
+        "nameEn": "North Korea"
+    },
+    {
+        "id": "MKD",
+        "name": "Северна Македония",
+        "nameEn": "North Macedonia"
+    },
+    {
+        "id": "MNP",
+        "name": "Северни Мариански острови",
+        "nameEn": "Northern Mariana Islands"
+    },
+    {
+        "id": "VCT",
+        "name": "Сейнт Винсънт и Гренадини",
+        "nameEn": "Saint Vincent and the Grenadines"
+    },
+    {
+        "id": "KNA",
+        "name": "Сейнт Китс и Невис",
+        "nameEn": "Saint Kitts and Nevis"
+    },
+    {
+        "id": "LCA",
+        "name": "Сейнт Лусия",
+        "nameEn": "Saint Lucia"
+    },
+    {
+        "id": "SYC",
+        "name": "Сейшелски острови",
+        "nameEn": "Seychelles"
+    },
+    {
+        "id": "BLM",
+        "name": "Сен Бартелеми",
+        "nameEn": "Saint Barthélemy"
+    },
+    {
+        "id": "MAF",
+        "name": "Сен Мартен",
+        "nameEn": "Saint Martin"
+    },
+    {
+        "id": "SPM",
+        "name": "Сен Пиер и Микелон",
+        "nameEn": "Saint Pierre and Miquelon"
+    },
+    {
+        "id": "SEN",
+        "name": "Сенегал",
+        "nameEn": "Senegal"
+    },
+    {
+        "id": "SLE",
+        "name": "Сиера Леоне",
+        "nameEn": "Sierra Leone"
+    },
+    {
+        "id": "SGP",
+        "name": "Сингапур",
+        "nameEn": "Singapore"
+    },
+    {
+        "id": "SXM",
+        "name": "Синт Мартен",
+        "nameEn": "Sint Maarten"
+    },
+    {
+        "id": "SYR",
+        "name": "Сирия",
+        "nameEn": "Syria"
+    },
+    {
+        "id": "SVK",
+        "name": "Словакия",
+        "nameEn": "Slovakia"
+    },
+    {
+        "id": "SVN",
+        "name": "Словения",
+        "nameEn": "Slovenia"
+    },
+    {
+        "id": "SLB",
+        "name": "Соломонови острови",
+        "nameEn": "Solomon Islands"
+    },
+    {
+        "id": "SOM",
+        "name": "Сомалия",
+        "nameEn": "Somalia"
+    },
+    {
+        "id": "SDN",
+        "name": "Судан",
+        "nameEn": "Sudan"
+    },
+    {
+        "id": "SUR",
+        "name": "Суринам",
+        "nameEn": "Suriname"
+    },
+    {
+        "id": "USA",
+        "name": "Съединени щати",
+        "nameEn": "United States"
+    },
+    {
+        "id": "SRB",
+        "name": "Сърбия",
+        "nameEn": "Serbia"
+    },
+    {
+        "id": "TJK",
+        "name": "Таджикистан",
+        "nameEn": "Tajikistan"
+    },
+    {
+        "id": "TWN",
+        "name": "Тайван",
+        "nameEn": "Taiwan"
+    },
+    {
+        "id": "THA",
+        "name": "Тайланд",
+        "nameEn": "Thailand"
+    },
+    {
+        "id": "TZA",
+        "name": "Танзания",
+        "nameEn": "Tanzania"
+    },
+    {
+        "id": "TGO",
+        "name": "Того",
+        "nameEn": "Togo"
+    },
+    {
+        "id": "TKL",
+        "name": "Токелау",
+        "nameEn": "Tokelau"
+    },
+    {
+        "id": "TON",
+        "name": "Тонга",
+        "nameEn": "Tonga"
+    },
+    {
+        "id": "TTO",
+        "name": "Тринидад и Тобаго",
+        "nameEn": "Trinidad and Tobago"
+    },
+    {
+        "id": "TUV",
+        "name": "Тувалу",
+        "nameEn": "Tuvalu"
+    },
+    {
+        "id": "TUN",
+        "name": "Тунис",
+        "nameEn": "Tunisia"
+    },
+    {
+        "id": "TKM",
+        "name": "Туркменистан",
+        "nameEn": "Turkmenistan"
+    },
+    {
+        "id": "TUR",
+        "name": "Турция",
+        "nameEn": "Türkiye"
+    },
+    {
+        "id": "TCA",
+        "name": "Търкс и Кайкос",
+        "nameEn": "Turks and Caicos Islands"
+    },
+    {
+        "id": "UGA",
+        "name": "Уганда",
+        "nameEn": "Uganda"
+    },
+    {
+        "id": "UZB",
+        "name": "Узбекистан",
+        "nameEn": "Uzbekistan"
+    },
+    {
+        "id": "UKR",
+        "name": "Украйна",
+        "nameEn": "Ukraine"
+    },
+    {
+        "id": "HUN",
+        "name": "Унгария",
+        "nameEn": "Hungary"
+    },
+    {
+        "id": "WLF",
+        "name": "Уолис и Футуна",
+        "nameEn": "Wallis and Futuna"
+    },
+    {
+        "id": "URY",
+        "name": "Уругвай",
+        "nameEn": "Uruguay"
+    },
+    {
+        "id": "FRO",
+        "name": "Фарьорски острови",
+        "nameEn": "Faroes"
+    },
+    {
+        "id": "FJI",
+        "name": "Фиджи",
+        "nameEn": "Fiji"
+    },
+    {
+        "id": "PHL",
+        "name": "Филипини",
+        "nameEn": "Philippines"
+    },
+    {
+        "id": "FIN",
+        "name": "Финландия",
+        "nameEn": "Finland"
+    },
+    {
+        "id": "FLK",
+        "name": "Фолкландски острови",
+        "nameEn": "Falkland Islands"
+    },
+    {
+        "id": "FRA",
+        "name": "Франция",
+        "nameEn": "France"
+    },
+    {
+        "id": "PYF",
+        "name": "Френска Полинезия",
+        "nameEn": "French Polynesia"
+    },
+    {
+        "id": "ATF",
+        "name": "Френски южни и антарктически територии",
+        "nameEn": "French Southern and Antarctic Lands"
+    },
+    {
+        "id": "HTI",
+        "name": "Хаити",
+        "nameEn": "Haiti"
+    },
+    {
+        "id": "HND",
+        "name": "Хондурас",
+        "nameEn": "Honduras"
+    },
+    {
+        "id": "HKG",
+        "name": "Хонконг",
+        "nameEn": "Hong Kong"
+    },
+    {
+        "id": "HRV",
+        "name": "Хърватия",
+        "nameEn": "Croatia"
+    },
+    {
+        "id": "HMD",
+        "name": "Хърд и Макдоналд",
+        "nameEn": "Heard Island and McDonald Islands"
+    },
+    {
+        "id": "CAF",
+        "name": "Централноафриканска република",
+        "nameEn": "Central African Republic"
+    },
+    {
+        "id": "TCD",
+        "name": "Чад",
+        "nameEn": "Chad"
+    },
+    {
+        "id": "MNE",
+        "name": "Черна гора",
+        "nameEn": "Montenegro"
+    },
+    {
+        "id": "CZE",
+        "name": "Чехия",
+        "nameEn": "Czechia"
+    },
+    {
+        "id": "CHL",
+        "name": "Чили",
+        "nameEn": "Chile"
+    },
+    {
+        "id": "CHE",
+        "name": "Швейцария",
+        "nameEn": "Switzerland"
+    },
+    {
+        "id": "SWE",
+        "name": "Швеция",
+        "nameEn": "Sweden"
+    },
+    {
+        "id": "LKA",
+        "name": "Шри Ланка",
+        "nameEn": "Sri Lanka"
+    },
+    {
+        "id": "SSD",
+        "name": "Южен Судан",
+        "nameEn": "South Sudan"
+    },
+    {
+        "id": "ZAF",
+        "name": "Южна Африка",
+        "nameEn": "South Africa"
+    },
+    {
+        "id": "SGS",
+        "name": "Южна Джорджия и Южни Сандвичеви острови",
+        "nameEn": "South Georgia and the South Sandwich Islands"
+    },
+    {
+        "id": "KOR",
+        "name": "Южна Корея",
+        "nameEn": "South Korea"
+    },
+    {
+        "id": "JAM",
+        "name": "Ямайка",
+        "nameEn": "Jamaica"
+    },
+    {
+        "id": "JPN",
+        "name": "Япония",
+        "nameEn": "Japan"
+    }
+]
