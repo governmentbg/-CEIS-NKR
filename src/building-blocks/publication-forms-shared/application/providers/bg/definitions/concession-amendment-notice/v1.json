@@ -1,0 +1,3797 @@
+{
+    "formKey": "bg:concession-amendment-notice",
+    "version": "v1",
+    "title": "Обявление за изменение на възложена концесия",
+    "nodes": [
+        {
+            "id": "grantor.type",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концедент е",
+                "en": "The grantor is"
+            },
+            "pointNumber": "1.1",
+            "bindingSourceId": "concedent.grantorTypeCode",
+            "options": [
+                {
+                    "value": "minister",
+                    "label": {
+                        "bg": "Министър",
+                        "en": "Minister"
+                    }
+                },
+                {
+                    "value": "mayor",
+                    "label": {
+                        "bg": "Кмет на община",
+                        "en": "Mayor of a municipality"
+                    }
+                },
+                {
+                    "value": "jointConcessionAuthority",
+                    "label": {
+                        "bg": "Органи по споразумение за съвместна концесия",
+                        "en": "Authorities under a joint concession agreement"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "grantor.jointAuthorities.authority",
+            "fieldType": "text",
+            "label": {
+                "bg": "Орган",
+                "en": "Authority"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "grantor.jointAuthorities.authorityType",
+            "fieldType": "text",
+            "label": {
+                "bg": "Вид на органа",
+                "en": "Kind of authority"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "grantor.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Наименование на концедента",
+                "en": "Name of the grantor"
+            },
+            "pointNumber": "1.2",
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            },
+            "bindingSourceId": "concession.concedentName"
+        },
+        {
+            "id": "grantor.address.settlement",
+            "fieldType": "text",
+            "label": {
+                "bg": "Град/село",
+                "en": "Town/village"
+            },
+            "pointNumber": "1.3.1",
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "grantor.address.nutsCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Код по NUTS",
+                "en": "NUTS code"
+            },
+            "pointNumber": "1.3.2",
+            "constraints": {
+                "required": true,
+                "maxLength": 20
+            }
+        },
+        {
+            "id": "grantor.address.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "pointNumber": "1.3.3",
+            "constraints": {
+                "required": true,
+                "maxLength": 10
+            }
+        },
+        {
+            "id": "grantor.address.streetAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Улица/номер",
+                "en": "Street/number"
+            },
+            "pointNumber": "1.3.4",
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "grantor.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронен адрес",
+                "en": "Email address"
+            },
+            "pointNumber": "1.3.5",
+            "constraints": {
+                "required": true,
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+"
+            }
+        },
+        {
+            "id": "grantor.website",
+            "fieldType": "url",
+            "label": {
+                "bg": "Интернет страница",
+                "en": "Website"
+            },
+            "pointNumber": "1.3.6",
+            "constraints": {
+                "maxLength": 400
+            }
+        },
+        {
+            "id": "grantor.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "pointNumber": "1.3.7",
+            "constraints": {
+                "required": true,
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "grantor.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "pointNumber": "1.3.8",
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "concessionName",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Наименование на концесията",
+                "en": "Name of the concession"
+            },
+            "pointNumber": "1.4",
+            "bindingSourceId": "concession.concessionName",
+            "constraints": {
+                "required": true,
+                "maxLength": 1000
+            }
+        },
+        {
+            "id": "grantor.mainActivity",
+            "fieldType": "text",
+            "label": {
+                "bg": "Основна дейност на концедента",
+                "en": "Main activity of the grantor"
+            },
+            "pointNumber": "1.6",
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "awardDecision.number",
+            "fieldType": "text",
+            "label": {
+                "bg": "Номер на решението",
+                "en": "Decision number"
+            },
+            "bindingSourceId": "concession.awardDecisionNumber",
+            "constraints": {
+                "required": true,
+                "maxLength": 100
+            }
+        },
+        {
+            "id": "awardDecision.date",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата на решението за определяне на концесионер",
+                "en": "Date of the concessionaire selection decision"
+            },
+            "bindingSourceId": "concession.awardDecisionDate",
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "concessionSubject.kind",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Предмет на концесията",
+                "en": "Subject of the concession"
+            },
+            "pointNumber": "3.1",
+            "bindingSourceId": "concession.concessionSubjectKindCode",
+            "options": [
+                {
+                    "value": "construction",
+                    "label": {
+                        "bg": "Концесия за строителство",
+                        "en": "Works concession"
+                    }
+                },
+                {
+                    "value": "services",
+                    "label": {
+                        "bg": "Концесия за услуги",
+                        "en": "Services concession"
+                    }
+                },
+                {
+                    "value": "use",
+                    "label": {
+                        "bg": "Концесия за ползване",
+                        "en": "Use concession"
+                    }
+                },
+                {
+                    "value": "mineralWater",
+                    "label": {
+                        "bg": "Концесия за добив на минерална вода",
+                        "en": "Mineral water extraction concession"
+                    }
+                },
+                {
+                    "value": "seaBeach",
+                    "label": {
+                        "bg": "Концесия за морски плаж",
+                        "en": "Sea beach concession"
+                    }
+                },
+                {
+                    "value": "undergroundResources",
+                    "label": {
+                        "bg": "Концесия за подземни богатства",
+                        "en": "Underground resources concession"
+                    }
+                },
+                {
+                    "value": "naturalResources",
+                    "label": {
+                        "bg": "Концесия за природни богатства",
+                        "en": "Natural resources concession"
+                    }
+                },
+                {
+                    "value": "legacyUseZk2018",
+                    "label": {
+                        "bg": "Концесия за ползване по ЗК 2018",
+                        "en": "Use concession under the 2018 Concessions Act"
+                    },
+                    "visibleWhen": {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionIsMigrated",
+                            "absolute": true
+                        },
+                        "value": "yes"
+                    }
+                },
+                {
+                    "value": "legacyConstructionZk2006",
+                    "label": {
+                        "bg": "Строителство по ЗК 2006 (отм.)",
+                        "en": "Works under the 2006 Concessions Act (repealed)"
+                    },
+                    "visibleWhen": {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionIsMigrated",
+                            "absolute": true
+                        },
+                        "value": "yes"
+                    }
+                },
+                {
+                    "value": "legacyServicesZk2006",
+                    "label": {
+                        "bg": "Услуга по ЗК 2006 (отм.)",
+                        "en": "Services under the 2006 Concessions Act (repealed)"
+                    },
+                    "visibleWhen": {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionIsMigrated",
+                            "absolute": true
+                        },
+                        "value": "yes"
+                    }
+                },
+                {
+                    "value": "legacySpecialUseStatePropertyZk1995",
+                    "label": {
+                        "bg": "Особено право на ползване върху публична държавна собственост по ЗК 1995 (отм.)",
+                        "en": "Special right of use over public state property under the 1995 Concessions Act (repealed)"
+                    },
+                    "visibleWhen": {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionIsMigrated",
+                            "absolute": true
+                        },
+                        "value": "yes"
+                    }
+                },
+                {
+                    "value": "legacySpecialUseMunicipalPropertyZos",
+                    "label": {
+                        "bg": "Особено право на ползване върху публична общинска собственост по стария режим на ЗОС",
+                        "en": "Special right of use over public municipal property under the former Municipal Property Act regime"
+                    },
+                    "visibleWhen": {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionIsMigrated",
+                            "absolute": true
+                        },
+                        "value": "yes"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "concessionIsMigrated",
+            "fieldType": "text",
+            "label": {
+                "bg": "Мигрирана концесия",
+                "en": "Migrated concession"
+            },
+            "hidden": true,
+            "bindingSourceId": "concession.isMigratedCode"
+        },
+        {
+            "id": "concessionSubject.shortDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Кратко описание на предмета на концесията",
+                "en": "Short description of the concession subject"
+            },
+            "bindingSourceId": "concession.subjectShortDescription",
+            "constraints": {
+                "required": true,
+                "maxLength": 8000
+            }
+        },
+        {
+            "id": "concessionSubject.mainCpvCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Основен CPV код",
+                "en": "Main CPV code"
+            },
+            "pointNumber": "3.2",
+            "bindingSourceId": "concession.mainCpvCode",
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "visibleWhen": {
+                    "op": "in",
+                    "field": {
+                        "id": "concessionSubject.kind",
+                        "absolute": false
+                    },
+                    "values": ["construction", "services", "seaBeach"]
+                }
+            }
+        },
+        {
+            "id": "concessionSubject.additionalCpvCodes.code",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "CPV код",
+                "en": "CPV code"
+            },
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "mainPlaceOfPerformance.nutsCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Код по NUTS на основното място на изпълнение",
+                "en": "NUTS code of the main place of performance"
+            },
+            "pointNumber": "3.4",
+            "bindingSourceId": "concession.objectNutsCode",
+            "nomenclature": {
+                "source": "nuts"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "amendmentGrounds.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Обстоятелство",
+                "en": "Circumstance"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "amendmentSequenceType",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Поредност на изменението",
+                "en": "Order of the modification"
+            },
+            "pointNumber": "5.1.1",
+            "bindingSourceId": "amendmentChange.sequenceTypeCode",
+            "options": [
+                {
+                    "value": "first",
+                    "label": {
+                        "bg": "Първо",
+                        "en": "First"
+                    }
+                },
+                {
+                    "value": "subsequent",
+                    "label": {
+                        "bg": "Последващо",
+                        "en": "Subsequent"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "isProvidedByReviewClause",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Изменението е предвидено с клауза за преразглеждане",
+                "en": "The modification is provided for by a review clause"
+            },
+            "pointNumber": "5.1.2"
+        },
+        {
+            "id": "previousPublications.place",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Място на публикуване",
+                "en": "Place of publication"
+            },
+            "options": [
+                {
+                    "value": "stateGazette",
+                    "label": {
+                        "bg": "Държавен вестник",
+                        "en": "State Gazette"
+                    }
+                },
+                {
+                    "value": "euOfficialJournal",
+                    "label": {
+                        "bg": "Официален вестник на ЕС",
+                        "en": "Official Journal of the EU"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "previousPublications.number",
+            "fieldType": "text",
+            "label": {
+                "bg": "Номер на публикуване",
+                "en": "Publication number"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 100
+            }
+        },
+        {
+            "id": "previousPublications.date",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата",
+                "en": "Date"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "previousPublicationsNotApplicable",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Не е приложимо",
+                "en": "Not applicable"
+            },
+            "pointNumber": "5.2.2"
+        },
+        {
+            "id": "changes.concessionValue",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има изменение",
+                "en": "There is a modification"
+            },
+            "bindingSourceId": "amendmentChange.concessionValue",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.concessionValue.previous",
+            "fieldType": "number",
+            "label": {
+                "bg": "Досегашна стойност (EUR без ДДС)",
+                "en": "Previous value (EUR excluding VAT)"
+            },
+            "bindingSourceId": "original.contractValueEur",
+            "constraints": {
+                "min": 0,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionValue",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionValue.new",
+            "fieldType": "number",
+            "label": {
+                "bg": "Нова стойност след изменението (EUR без ДДС)",
+                "en": "New value after the modification (EUR excluding VAT)"
+            },
+            "bindingSourceId": "concession.contractValueEur",
+            "constraints": {
+                "min": 0,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionValue",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "changes.concessionDuration",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има изменение",
+                "en": "There is a modification"
+            },
+            "bindingSourceId": "amendmentChange.concessionDuration",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.concessionDuration.previous",
+            "fieldType": "number",
+            "label": {
+                "bg": "Досегашен срок (месеци)",
+                "en": "Previous term (months)"
+            },
+            "bindingSourceId": "original.contractDurationMonths",
+            "constraints": {
+                "min": 0,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionDuration",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionDuration.new",
+            "fieldType": "number",
+            "label": {
+                "bg": "Нов срок след изменението (месеци)",
+                "en": "New term after the modification (months)"
+            },
+            "bindingSourceId": "concession.contractDurationMonths",
+            "constraints": {
+                "min": 0,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionDuration",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "changes.works",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има изменение",
+                "en": "There is a modification"
+            },
+            "bindingSourceId": "amendmentChange.works",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.works.typeChanged",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Вид на строителството",
+                "en": "Kind of works"
+            },
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.works",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.works.mainCpvCode.previous",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Досегашен основен CPV код",
+                "en": "Previous main CPV code"
+            },
+            "bindingSourceId": "original.mainCpvCode",
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "visibleWhen": {
+                    "op": "and",
+                    "operands": [
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "changes.works",
+                                "absolute": false
+                            },
+                            "value": "yes"
+                        },
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "change.works.typeChanged",
+                                "absolute": false
+                            },
+                            "value": "true"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "change.works.mainCpvCode.new",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Нов основен CPV код",
+                "en": "New main CPV code"
+            },
+            "bindingSourceId": "concession.mainCpvCode",
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "visibleWhen": {
+                    "op": "and",
+                    "operands": [
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "changes.works",
+                                "absolute": false
+                            },
+                            "value": "yes"
+                        },
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "change.works.typeChanged",
+                                "absolute": false
+                            },
+                            "value": "true"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "change.works.additionalCpvCodes.previous.code",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "CPV код",
+                "en": "CPV code"
+            },
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.works.additionalCpvCodes.new.code",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "CPV код",
+                "en": "CPV code"
+            },
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.works.volumeChanged",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Обем на строителството",
+                "en": "Volume of works"
+            },
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.works",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.works.volume.previous",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Досегашен обем",
+                "en": "Previous volume"
+            },
+            "bindingSourceId": "original.worksVolume",
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "and",
+                    "operands": [
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "changes.works",
+                                "absolute": false
+                            },
+                            "value": "yes"
+                        },
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "change.works.volumeChanged",
+                                "absolute": false
+                            },
+                            "value": "true"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "change.works.volume.new",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Нов обем",
+                "en": "New volume"
+            },
+            "bindingSourceId": "concession.worksVolume",
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "and",
+                    "operands": [
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "changes.works",
+                                "absolute": false
+                            },
+                            "value": "yes"
+                        },
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "change.works.volumeChanged",
+                                "absolute": false
+                            },
+                            "value": "true"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "changes.services",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има изменение на услугите",
+                "en": "There is a modification of the services"
+            },
+            "bindingSourceId": "amendmentChange.services",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.services.hasReplacement",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има отмяна/добавяне на услуги",
+                "en": "Services are withdrawn or added"
+            },
+            "bindingSourceId": "amendmentChange.servicesReplacement",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.services.removed.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Услуга",
+                "en": "Service"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "change.services.removed.cpvCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "CPV код",
+                "en": "CPV code"
+            },
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.services.removed.priceEur",
+            "fieldType": "number",
+            "label": {
+                "bg": "Цена (EUR без ДДС)",
+                "en": "Price (EUR excluding VAT)"
+            },
+            "constraints": {
+                "required": true,
+                "min": 0
+            }
+        },
+        {
+            "id": "change.services.added.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Услуга",
+                "en": "Service"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "change.services.added.cpvCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "CPV код",
+                "en": "CPV code"
+            },
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.services.added.priceEur",
+            "fieldType": "number",
+            "label": {
+                "bg": "Цена (EUR без ДДС)",
+                "en": "Price (EUR excluding VAT)"
+            },
+            "constraints": {
+                "required": true,
+                "min": 0
+            }
+        },
+        {
+            "id": "change.services.hasExistingChange",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има изменение на съществуващи услуги",
+                "en": "Existing services are modified"
+            },
+            "bindingSourceId": "amendmentChange.existingServicesChange",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.services.changed.previousName",
+            "fieldType": "text",
+            "label": {
+                "bg": "Услуга — било",
+                "en": "Service — previous"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "change.services.changed.previousCpvCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "CPV код — било",
+                "en": "CPV code — previous"
+            },
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.services.changed.previousPriceEur",
+            "fieldType": "number",
+            "label": {
+                "bg": "Било – цена (EUR без ДДС)",
+                "en": "Previous price (EUR excluding VAT)"
+            },
+            "constraints": {
+                "required": true,
+                "min": 0
+            }
+        },
+        {
+            "id": "change.services.changed.newName",
+            "fieldType": "text",
+            "label": {
+                "bg": "Услуга — става",
+                "en": "Service — new"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "change.services.changed.newCpvCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "CPV код — става",
+                "en": "CPV code — new"
+            },
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.services.changed.newPriceEur",
+            "fieldType": "number",
+            "label": {
+                "bg": "Става – цена (EUR без ДДС)",
+                "en": "New price (EUR excluding VAT)"
+            },
+            "constraints": {
+                "required": true,
+                "min": 0
+            }
+        },
+        {
+            "id": "changes.economicActivities",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има изменение",
+                "en": "There is a modification"
+            },
+            "bindingSourceId": "amendmentChange.economicActivities",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.economicActivities.removed.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Дейност",
+                "en": "Activity"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 1000
+            }
+        },
+        {
+            "id": "change.economicActivities.added.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Дейност",
+                "en": "Activity"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 1000
+            }
+        },
+        {
+            "id": "change.economicActivities.changed.previous",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Било",
+                "en": "Previous"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 1000
+            }
+        },
+        {
+            "id": "change.economicActivities.changed.new",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Става",
+                "en": "New"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 1000
+            }
+        },
+        {
+            "id": "changes.investmentProgram",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има изменение на инвестиционната програма",
+                "en": "There is a modification of the investment programme"
+            },
+            "bindingSourceId": "amendmentChange.investmentProgram",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.investmentProgram.previous",
+            "fieldType": "number",
+            "label": {
+                "bg": "Досегашен размер (EUR без ДДС)",
+                "en": "Previous amount (EUR excluding VAT)"
+            },
+            "bindingSourceId": "original.investmentProgramAmountEur",
+            "constraints": {
+                "min": 0,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.investmentProgram",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.investmentProgram.new",
+            "fieldType": "number",
+            "label": {
+                "bg": "Нов размер след изменението (EUR без ДДС)",
+                "en": "New amount after the modification (EUR excluding VAT)"
+            },
+            "bindingSourceId": "concession.investmentProgramAmountEur",
+            "constraints": {
+                "min": 0,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.investmentProgram",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.investmentProgram.hasOtherChange",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Друго изменение",
+                "en": "Another modification"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.investmentProgram",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.investmentProgram",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.investmentProgram.other",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Описание на друго изменение",
+                "en": "Description of the other modification"
+            },
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "and",
+                    "operands": [
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "changes.investmentProgram",
+                                "absolute": false
+                            },
+                            "value": "yes"
+                        },
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "change.investmentProgram.hasOtherChange",
+                                "absolute": false
+                            },
+                            "value": "yes"
+                        }
+                    ]
+                },
+                "requiredWhen": {
+                    "op": "and",
+                    "operands": [
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "changes.investmentProgram",
+                                "absolute": false
+                            },
+                            "value": "yes"
+                        },
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "change.investmentProgram.hasOtherChange",
+                                "absolute": false
+                            },
+                            "value": "yes"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "changes.minimumRemuneration",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има изменение",
+                "en": "There is a modification"
+            },
+            "bindingSourceId": "amendmentChange.minimumRemuneration",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.minimumRemuneration.previous",
+            "fieldType": "number",
+            "label": {
+                "bg": "Досегашна стойност (EUR без ДДС)",
+                "en": "Previous value (EUR excluding VAT)"
+            },
+            "bindingSourceId": "original.minimumConcessionRemunerationEur",
+            "constraints": {
+                "min": 0,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.minimumRemuneration",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.minimumRemuneration.new",
+            "fieldType": "number",
+            "label": {
+                "bg": "Нова стойност след изменението (EUR без ДДС)",
+                "en": "New value after the modification (EUR excluding VAT)"
+            },
+            "bindingSourceId": "concession.minimumConcessionRemunerationEur",
+            "constraints": {
+                "min": 0,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.minimumRemuneration",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "changes.concessionPayments",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има изменение",
+                "en": "There is a modification"
+            },
+            "bindingSourceId": "amendmentChange.concessionPayments",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.concessionPayments.previous",
+            "fieldType": "number",
+            "label": {
+                "bg": "Досегашна стойност (EUR без ДДС)",
+                "en": "Previous value (EUR excluding VAT)"
+            },
+            "bindingSourceId": "original.concessionPaymentsEur",
+            "constraints": {
+                "min": 0,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionPayments",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionPayments.new",
+            "fieldType": "number",
+            "label": {
+                "bg": "Нова стойност след изменението (EUR без ДДС)",
+                "en": "New value after the modification (EUR excluding VAT)"
+            },
+            "bindingSourceId": "concession.concessionPaymentsEur",
+            "constraints": {
+                "min": 0,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionPayments",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "changes.concessionaire",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има промяна на концесионера",
+                "en": "There is a change of the concessionaire"
+            },
+            "bindingSourceId": "amendmentChange.concessionaire",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.concessionaire.newName",
+            "fieldType": "text",
+            "label": {
+                "bg": "Име / наименование",
+                "en": "Name"
+            },
+            "bindingSourceId": "concession.concessionaireName",
+            "constraints": {
+                "maxLength": 500,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionaire.newRegistrationData",
+            "fieldType": "text",
+            "label": {
+                "bg": "ЕИК / данни за регистрация",
+                "en": "UIC / registration data"
+            },
+            "bindingSourceId": "concession.concessionaireRegistrationData",
+            "constraints": {
+                "maxLength": 500,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionaire.newOtherRegistration",
+            "fieldType": "text",
+            "label": {
+                "bg": "Друга приложима регистрация",
+                "en": "Other applicable registration"
+            },
+            "constraints": {
+                "maxLength": 500,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionaire.newNationality",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Националност",
+                "en": "Nationality"
+            },
+            "bindingSourceId": "concession.concessionaireNationality",
+            "nomenclature": {
+                "source": "country"
+            },
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionaire.address.settlement",
+            "fieldType": "text",
+            "label": {
+                "bg": "Град / село",
+                "en": "Town / village"
+            },
+            "constraints": {
+                "maxLength": 200,
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionaire.address.nutsCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Код по NUTS",
+                "en": "NUTS code"
+            },
+            "nomenclature": {
+                "source": "nuts"
+            },
+            "constraints": {
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionaire.address.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "constraints": {
+                "maxLength": 10,
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionaire.address.streetAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Улица / номер",
+                "en": "Street / number"
+            },
+            "constraints": {
+                "maxLength": 500,
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionaire.address.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронна поща",
+                "en": "Email"
+            },
+            "constraints": {
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+",
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionaire.address.website",
+            "fieldType": "url",
+            "label": {
+                "bg": "Интернет страница",
+                "en": "Website"
+            },
+            "constraints": {
+                "maxLength": 400
+            }
+        },
+        {
+            "id": "change.concessionaire.address.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "constraints": {
+                "maxLength": 50,
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "changes.concessionaire",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "change.concessionaire.address.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "changes.other",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Има друго изменение",
+                "en": "There is another modification"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "change.other.items.description",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Описание на изменението",
+                "en": "Description of the modification"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 4000
+            }
+        },
+        {
+            "id": "euFundedProject",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концесията е свързана с проект и/или програма, финансирана със средства на ЕС",
+                "en": "The concession is tied to a project or programme funded by the EU"
+            },
+            "pointNumber": "6.1",
+            "bindingSourceId": "concession.euFundedProjectCode",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "requiredWhen": {
+                    "op": "ne",
+                    "field": {
+                        "id": "concessionIsMigrated",
+                        "absolute": true
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "euFundedProject.info",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Информация за проекта",
+                "en": "Project information"
+            },
+            "pointNumber": "6.2",
+            "bindingSourceId": "concession.euProjectInformation",
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "euFundedProject",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "euFundedProject",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "reviewBody.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Наименование на органа",
+                "en": "Name of the body"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "reviewBody.country",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Държава",
+                "en": "Country"
+            },
+            "nomenclature": {
+                "source": "country"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "reviewBody.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 10
+            }
+        },
+        {
+            "id": "reviewBody.settlement",
+            "fieldType": "text",
+            "label": {
+                "bg": "Населено място",
+                "en": "Settlement"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "reviewBody.address",
+            "fieldType": "text",
+            "label": {
+                "bg": "Адрес",
+                "en": "Address"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "reviewBody.website",
+            "fieldType": "url",
+            "label": {
+                "bg": "Интернет страница",
+                "en": "Website"
+            },
+            "constraints": {
+                "maxLength": 400
+            }
+        },
+        {
+            "id": "reviewBody.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронна поща",
+                "en": "Email"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+"
+            }
+        },
+        {
+            "id": "reviewBody.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "reviewBody.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "reviewDeadlineInformation.office.settlement",
+            "fieldType": "text",
+            "label": {
+                "bg": "Град / село",
+                "en": "Town / village"
+            },
+            "constraints": {
+                "maxLength": 200,
+                "requiredWhen": {
+                    "op": "or",
+                    "operands": [
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.settlement",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.nutsCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.postalCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.streetAddress",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.email",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.phone",
+                                "absolute": false
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "reviewDeadlineInformation.office.nutsCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Код по NUTS",
+                "en": "NUTS code"
+            },
+            "nomenclature": {
+                "source": "nuts"
+            },
+            "constraints": {
+                "requiredWhen": {
+                    "op": "or",
+                    "operands": [
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.settlement",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.nutsCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.postalCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.streetAddress",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.email",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.phone",
+                                "absolute": false
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "reviewDeadlineInformation.office.postalCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Пощенски код",
+                "en": "Postal code"
+            },
+            "constraints": {
+                "maxLength": 10,
+                "requiredWhen": {
+                    "op": "or",
+                    "operands": [
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.settlement",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.nutsCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.postalCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.streetAddress",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.email",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.phone",
+                                "absolute": false
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "reviewDeadlineInformation.office.streetAddress",
+            "fieldType": "text",
+            "label": {
+                "bg": "Улица / номер",
+                "en": "Street / number"
+            },
+            "constraints": {
+                "maxLength": 500,
+                "requiredWhen": {
+                    "op": "or",
+                    "operands": [
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.settlement",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.nutsCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.postalCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.streetAddress",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.email",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.phone",
+                                "absolute": false
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "reviewDeadlineInformation.office.email",
+            "fieldType": "text",
+            "placeholder": "email",
+            "label": {
+                "bg": "Електронна поща",
+                "en": "Email"
+            },
+            "constraints": {
+                "maxLength": 320,
+                "pattern": "[^\\s@]+@[^\\s@]+\\.[^\\s@]+",
+                "requiredWhen": {
+                    "op": "or",
+                    "operands": [
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.settlement",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.nutsCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.postalCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.streetAddress",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.email",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.phone",
+                                "absolute": false
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "reviewDeadlineInformation.office.phone",
+            "fieldType": "text",
+            "placeholder": "phone",
+            "label": {
+                "bg": "Телефон",
+                "en": "Telephone"
+            },
+            "constraints": {
+                "maxLength": 50,
+                "requiredWhen": {
+                    "op": "or",
+                    "operands": [
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.settlement",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.nutsCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.postalCode",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.streetAddress",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.email",
+                                "absolute": false
+                            }
+                        },
+                        {
+                            "op": "present",
+                            "field": {
+                                "id": "reviewDeadlineInformation.office.phone",
+                                "absolute": false
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "reviewDeadlineInformation.office.fax",
+            "fieldType": "text",
+            "placeholder": "fax",
+            "label": {
+                "bg": "Факс",
+                "en": "Fax"
+            },
+            "constraints": {
+                "maxLength": 50
+            }
+        },
+        {
+            "id": "reviewDeadlineInformation.claimDeadline",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Срок за предявяване на иск",
+                "en": "Time limit for bringing a claim"
+            },
+            "constraints": {
+                "maxLength": 1000
+            }
+        },
+        {
+            "id": "otherInformation",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Друга информация",
+                "en": "Other information"
+            },
+            "pointNumber": "8.1",
+            "constraints": {
+                "maxLength": 10000
+            }
+        }
+    ],
+    "sections": [
+        {
+            "id": "grantor-and-concession",
+            "label": {
+                "bg": "Концедент и концесия",
+                "en": "Grantor and concession"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "1",
+                        "label": {
+                            "bg": "Административна информация за концедента",
+                            "en": "Administrative information about the grantor"
+                        },
+                        "children": [
+                            {
+                                "node": "grantor.type"
+                            },
+                            {
+                                "section": {
+                                    "id": "grantor.jointAuthorities",
+                                    "label": {
+                                        "bg": "Органи по споразумението за съвместна концесия",
+                                        "en": "Authorities under the joint concession agreement"
+                                    },
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "grantor.type",
+                                            "absolute": false
+                                        },
+                                        "value": "jointConcessionAuthority"
+                                    },
+                                    "repeatable": true,
+                                    "bindings": [
+                                        {
+                                            "nodeId": "grantor.jointAuthorities.authority",
+                                            "sourceId": "concession.jointAuthorityNames"
+                                        },
+                                        {
+                                            "nodeId": "grantor.jointAuthorities.authorityType",
+                                            "sourceId": "concedent.jointAuthorityTypes"
+                                        }
+                                    ],
+                                    "children": [
+                                        {
+                                            "node": "grantor.jointAuthorities.authority"
+                                        },
+                                        {
+                                            "node": "grantor.jointAuthorities.authorityType"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "grantor.name"
+                            },
+                            {
+                                "section": {
+                                    "id": "grantor.address",
+                                    "label": {
+                                        "bg": "Адрес и контакти на концедента",
+                                        "en": "Address and contact details of the grantor"
+                                    },
+                                    "pointNumber": "1.3",
+                                    "children": [
+                                        {
+                                            "node": "grantor.address.settlement"
+                                        },
+                                        {
+                                            "node": "grantor.address.nutsCode"
+                                        },
+                                        {
+                                            "node": "grantor.address.postalCode"
+                                        },
+                                        {
+                                            "node": "grantor.address.streetAddress"
+                                        },
+                                        {
+                                            "node": "grantor.email"
+                                        },
+                                        {
+                                            "node": "grantor.website"
+                                        },
+                                        {
+                                            "node": "grantor.phone"
+                                        },
+                                        {
+                                            "node": "grantor.fax"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "concessionName"
+                            },
+                            {
+                                "node": "grantor.mainActivity"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "2",
+                        "label": {
+                            "bg": "Данни за възлагането на концесията",
+                            "en": "Data on the award of the concession"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "2.1",
+                                    "label": {
+                                        "bg": "Решение за определяне на концесионер",
+                                        "en": "Concessionaire selection decision"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "awardDecision.number"
+                                        },
+                                        {
+                                            "node": "awardDecision.date"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "3",
+                        "label": {
+                            "bg": "Основна информация за концесията",
+                            "en": "Basic information about the concession"
+                        },
+                        "children": [
+                            {
+                                "node": "concessionSubject.kind"
+                            },
+                            {
+                                "node": "concessionIsMigrated"
+                            },
+                            {
+                                "node": "concessionSubject.shortDescription"
+                            },
+                            {
+                                "node": "concessionSubject.mainCpvCode"
+                            },
+                            {
+                                "section": {
+                                    "id": "concessionSubject.additionalCpvCodes",
+                                    "label": {
+                                        "bg": "Допълнителни CPV кодове",
+                                        "en": "Additional CPV codes"
+                                    },
+                                    "pointNumber": "3.3",
+                                    "visibleWhen": {
+                                        "op": "in",
+                                        "field": {
+                                            "id": "concessionSubject.kind",
+                                            "absolute": false
+                                        },
+                                        "values": [
+                                            "construction",
+                                            "services",
+                                            "seaBeach"
+                                        ]
+                                    },
+                                    "repeatable": true,
+                                    "bindings": [
+                                        {
+                                            "nodeId": "concessionSubject.additionalCpvCodes.code",
+                                            "sourceId": "concession.additionalCpvCodes"
+                                        }
+                                    ],
+                                    "children": [
+                                        {
+                                            "node": "concessionSubject.additionalCpvCodes.code"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "mainPlaceOfPerformance.nutsCode"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "circumstances",
+            "label": {
+                "bg": "Обстоятелства, довели до необходимостта от изменение",
+                "en": "Circumstances that made the modification necessary"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "amendmentGrounds",
+                        "label": {
+                            "bg": "Обстоятелства",
+                            "en": "Circumstances"
+                        },
+                        "pointNumber": "4.1",
+                        "repeatable": true,
+                        "children": [
+                            {
+                                "node": "amendmentGrounds.description"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "contract-changes",
+            "label": {
+                "bg": "Информация за промените в концесионния договор",
+                "en": "Information about the changes to the concession contract"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "5.1",
+                        "label": {
+                            "bg": "Поредност и основание на изменението",
+                            "en": "Order and ground of the modification"
+                        },
+                        "children": [
+                            {
+                                "node": "amendmentSequenceType"
+                            },
+                            {
+                                "node": "isProvidedByReviewClause"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "5.2",
+                        "label": {
+                            "bg": "Предишни публикации относно промени в концесионния договор",
+                            "en": "Previous publications on changes to the concession contract"
+                        },
+                        "visibleWhen": {
+                            "op": "eq",
+                            "field": {
+                                "id": "amendmentSequenceType",
+                                "absolute": false
+                            },
+                            "value": "subsequent"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "previousPublications",
+                                    "label": {
+                                        "bg": "Предишни публикации",
+                                        "en": "Previous publications"
+                                    },
+                                    "pointNumber": "5.2.1",
+                                    "repeatable": true,
+                                    "visibleWhen": {
+                                        "op": "ne",
+                                        "field": {
+                                            "id": "previousPublicationsNotApplicable",
+                                            "absolute": false
+                                        },
+                                        "value": "true"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "previousPublications.place"
+                                        },
+                                        {
+                                            "node": "previousPublications.number"
+                                        },
+                                        {
+                                            "node": "previousPublications.date"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "previousPublicationsNotApplicable"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "5.3",
+                        "label": {
+                            "bg": "Настоящи промени в концесионния договор",
+                            "en": "Current changes to the concession contract"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "5.3.1",
+                                    "label": {
+                                        "bg": "Изменение на стойността на концесията",
+                                        "en": "Modification of the value of the concession"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "changes.concessionValue"
+                                        },
+                                        {
+                                            "node": "change.concessionValue.previous"
+                                        },
+                                        {
+                                            "node": "change.concessionValue.new"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "5.3.2",
+                                    "label": {
+                                        "bg": "Изменение на срока на концесията",
+                                        "en": "Modification of the term of the concession"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "changes.concessionDuration"
+                                        },
+                                        {
+                                            "node": "change.concessionDuration.previous"
+                                        },
+                                        {
+                                            "node": "change.concessionDuration.new"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "5.3.3",
+                                    "label": {
+                                        "bg": "Изменение на възложеното строителство",
+                                        "en": "Modification of the awarded works"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "changes.works"
+                                        },
+                                        {
+                                            "node": "change.works.typeChanged"
+                                        },
+                                        {
+                                            "node": "change.works.mainCpvCode.previous"
+                                        },
+                                        {
+                                            "node": "change.works.mainCpvCode.new"
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "change.works.additionalCpvCodes.previous",
+                                                "label": {
+                                                    "bg": "Досегашни допълнителни CPV кодове",
+                                                    "en": "Previous additional CPV codes"
+                                                },
+                                                "visibleWhen": {
+                                                    "op": "and",
+                                                    "operands": [
+                                                        {
+                                                            "op": "eq",
+                                                            "field": {
+                                                                "id": "changes.works",
+                                                                "absolute": false
+                                                            },
+                                                            "value": "yes"
+                                                        },
+                                                        {
+                                                            "op": "eq",
+                                                            "field": {
+                                                                "id": "change.works.typeChanged",
+                                                                "absolute": false
+                                                            },
+                                                            "value": "true"
+                                                        }
+                                                    ]
+                                                },
+                                                "repeatable": true,
+                                                "bindings": [
+                                                    {
+                                                        "nodeId": "change.works.additionalCpvCodes.previous.code",
+                                                        "sourceId": "original.additionalCpvCodes"
+                                                    }
+                                                ],
+                                                "children": [
+                                                    {
+                                                        "node": "change.works.additionalCpvCodes.previous.code"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "change.works.additionalCpvCodes.new",
+                                                "label": {
+                                                    "bg": "Нови допълнителни CPV кодове",
+                                                    "en": "New additional CPV codes"
+                                                },
+                                                "visibleWhen": {
+                                                    "op": "and",
+                                                    "operands": [
+                                                        {
+                                                            "op": "eq",
+                                                            "field": {
+                                                                "id": "changes.works",
+                                                                "absolute": false
+                                                            },
+                                                            "value": "yes"
+                                                        },
+                                                        {
+                                                            "op": "eq",
+                                                            "field": {
+                                                                "id": "change.works.typeChanged",
+                                                                "absolute": false
+                                                            },
+                                                            "value": "true"
+                                                        }
+                                                    ]
+                                                },
+                                                "repeatable": true,
+                                                "bindings": [
+                                                    {
+                                                        "nodeId": "change.works.additionalCpvCodes.new.code",
+                                                        "sourceId": "concession.additionalCpvCodes"
+                                                    }
+                                                ],
+                                                "children": [
+                                                    {
+                                                        "node": "change.works.additionalCpvCodes.new.code"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "node": "change.works.volumeChanged"
+                                        },
+                                        {
+                                            "node": "change.works.volume.previous"
+                                        },
+                                        {
+                                            "node": "change.works.volume.new"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "5.3.4",
+                                    "label": {
+                                        "bg": "Изменение на услугите, включени в предмета на концесията",
+                                        "en": "Modification of the services included in the concession subject"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "changes.services"
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "change.services.replacement",
+                                                "label": {
+                                                    "bg": "Отмяна на услуги и включване на нови услуги",
+                                                    "en": "Withdrawal of services and inclusion of new services"
+                                                },
+                                                "visibleWhen": {
+                                                    "op": "eq",
+                                                    "field": {
+                                                        "id": "changes.services",
+                                                        "absolute": false
+                                                    },
+                                                    "value": "yes"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "change.services.hasReplacement"
+                                                    },
+                                                    {
+                                                        "section": {
+                                                            "id": "change.services.removed",
+                                                            "label": {
+                                                                "bg": "Отменени услуги",
+                                                                "en": "Withdrawn services"
+                                                            },
+                                                            "visibleWhen": {
+                                                                "op": "eq",
+                                                                "field": {
+                                                                    "id": "change.services.hasReplacement",
+                                                                    "absolute": false
+                                                                },
+                                                                "value": "yes"
+                                                            },
+                                                            "repeatable": true,
+                                                            "bindings": [
+                                                                {
+                                                                    "nodeId": "change.services.removed.name",
+                                                                    "sourceId": "amendmentChange.removedServiceNames"
+                                                                },
+                                                                {
+                                                                    "nodeId": "change.services.removed.cpvCode",
+                                                                    "sourceId": "amendmentChange.removedServiceCpvCodes"
+                                                                },
+                                                                {
+                                                                    "nodeId": "change.services.removed.priceEur",
+                                                                    "sourceId": "amendmentChange.removedServicePrices"
+                                                                }
+                                                            ],
+                                                            "children": [
+                                                                {
+                                                                    "node": "change.services.removed.name"
+                                                                },
+                                                                {
+                                                                    "node": "change.services.removed.cpvCode"
+                                                                },
+                                                                {
+                                                                    "node": "change.services.removed.priceEur"
+                                                                }
+                                                            ]
+                                                        }
+                                                    },
+                                                    {
+                                                        "section": {
+                                                            "id": "change.services.added",
+                                                            "label": {
+                                                                "bg": "Нови услуги",
+                                                                "en": "New services"
+                                                            },
+                                                            "visibleWhen": {
+                                                                "op": "eq",
+                                                                "field": {
+                                                                    "id": "change.services.hasReplacement",
+                                                                    "absolute": false
+                                                                },
+                                                                "value": "yes"
+                                                            },
+                                                            "repeatable": true,
+                                                            "bindings": [
+                                                                {
+                                                                    "nodeId": "change.services.added.name",
+                                                                    "sourceId": "amendmentChange.addedServiceNames"
+                                                                },
+                                                                {
+                                                                    "nodeId": "change.services.added.cpvCode",
+                                                                    "sourceId": "amendmentChange.addedServiceCpvCodes"
+                                                                },
+                                                                {
+                                                                    "nodeId": "change.services.added.priceEur",
+                                                                    "sourceId": "amendmentChange.addedServicePrices"
+                                                                }
+                                                            ],
+                                                            "children": [
+                                                                {
+                                                                    "node": "change.services.added.name"
+                                                                },
+                                                                {
+                                                                    "node": "change.services.added.cpvCode"
+                                                                },
+                                                                {
+                                                                    "node": "change.services.added.priceEur"
+                                                                }
+                                                            ]
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "change.services.existing",
+                                                "label": {
+                                                    "bg": "Изменение на съществуващи услуги",
+                                                    "en": "Modification of existing services"
+                                                },
+                                                "visibleWhen": {
+                                                    "op": "eq",
+                                                    "field": {
+                                                        "id": "changes.services",
+                                                        "absolute": false
+                                                    },
+                                                    "value": "yes"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "change.services.hasExistingChange"
+                                                    },
+                                                    {
+                                                        "section": {
+                                                            "id": "change.services.changed",
+                                                            "label": {
+                                                                "bg": "Изменени услуги",
+                                                                "en": "Modified services"
+                                                            },
+                                                            "visibleWhen": {
+                                                                "op": "eq",
+                                                                "field": {
+                                                                    "id": "change.services.hasExistingChange",
+                                                                    "absolute": false
+                                                                },
+                                                                "value": "yes"
+                                                            },
+                                                            "repeatable": true,
+                                                            "bindings": [
+                                                                {
+                                                                    "nodeId": "change.services.changed.previousName",
+                                                                    "sourceId": "amendmentChange.changedServicePreviousNames"
+                                                                },
+                                                                {
+                                                                    "nodeId": "change.services.changed.previousCpvCode",
+                                                                    "sourceId": "amendmentChange.changedServicePreviousCpvCodes"
+                                                                },
+                                                                {
+                                                                    "nodeId": "change.services.changed.previousPriceEur",
+                                                                    "sourceId": "amendmentChange.changedServicePreviousPrices"
+                                                                },
+                                                                {
+                                                                    "nodeId": "change.services.changed.newName",
+                                                                    "sourceId": "amendmentChange.changedServiceNewNames"
+                                                                },
+                                                                {
+                                                                    "nodeId": "change.services.changed.newCpvCode",
+                                                                    "sourceId": "amendmentChange.changedServiceNewCpvCodes"
+                                                                },
+                                                                {
+                                                                    "nodeId": "change.services.changed.newPriceEur",
+                                                                    "sourceId": "amendmentChange.changedServiceNewPrices"
+                                                                }
+                                                            ],
+                                                            "children": [
+                                                                {
+                                                                    "node": "change.services.changed.previousName"
+                                                                },
+                                                                {
+                                                                    "node": "change.services.changed.previousCpvCode"
+                                                                },
+                                                                {
+                                                                    "node": "change.services.changed.previousPriceEur"
+                                                                },
+                                                                {
+                                                                    "node": "change.services.changed.newName"
+                                                                },
+                                                                {
+                                                                    "node": "change.services.changed.newCpvCode"
+                                                                },
+                                                                {
+                                                                    "node": "change.services.changed.newPriceEur"
+                                                                }
+                                                            ]
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "5.3.5",
+                                    "label": {
+                                        "bg": "Изменение на стопанските дейности с обекта на концесията",
+                                        "en": "Modification of the economic activities with the concession object"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "changes.economicActivities"
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "change.economicActivities.removed",
+                                                "label": {
+                                                    "bg": "Отменени дейности",
+                                                    "en": "Withdrawn activities"
+                                                },
+                                                "visibleWhen": {
+                                                    "op": "eq",
+                                                    "field": {
+                                                        "id": "changes.economicActivities",
+                                                        "absolute": false
+                                                    },
+                                                    "value": "yes"
+                                                },
+                                                "repeatable": true,
+                                                "bindings": [
+                                                    {
+                                                        "nodeId": "change.economicActivities.removed.description",
+                                                        "sourceId": "amendmentChange.removedEconomicActivities"
+                                                    }
+                                                ],
+                                                "children": [
+                                                    {
+                                                        "node": "change.economicActivities.removed.description"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "change.economicActivities.added",
+                                                "label": {
+                                                    "bg": "Нови дейности",
+                                                    "en": "New activities"
+                                                },
+                                                "visibleWhen": {
+                                                    "op": "eq",
+                                                    "field": {
+                                                        "id": "changes.economicActivities",
+                                                        "absolute": false
+                                                    },
+                                                    "value": "yes"
+                                                },
+                                                "repeatable": true,
+                                                "bindings": [
+                                                    {
+                                                        "nodeId": "change.economicActivities.added.description",
+                                                        "sourceId": "amendmentChange.addedEconomicActivities"
+                                                    }
+                                                ],
+                                                "children": [
+                                                    {
+                                                        "node": "change.economicActivities.added.description"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "change.economicActivities.changed",
+                                                "label": {
+                                                    "bg": "Промени в съществуващи дейности",
+                                                    "en": "Changes to existing activities"
+                                                },
+                                                "visibleWhen": {
+                                                    "op": "eq",
+                                                    "field": {
+                                                        "id": "changes.economicActivities",
+                                                        "absolute": false
+                                                    },
+                                                    "value": "yes"
+                                                },
+                                                "repeatable": true,
+                                                "bindings": [
+                                                    {
+                                                        "nodeId": "change.economicActivities.changed.previous",
+                                                        "sourceId": "amendmentChange.changedEconomicActivitiesPrevious"
+                                                    },
+                                                    {
+                                                        "nodeId": "change.economicActivities.changed.new",
+                                                        "sourceId": "amendmentChange.changedEconomicActivitiesNew"
+                                                    }
+                                                ],
+                                                "children": [
+                                                    {
+                                                        "node": "change.economicActivities.changed.previous"
+                                                    },
+                                                    {
+                                                        "node": "change.economicActivities.changed.new"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "5.3.6",
+                                    "label": {
+                                        "bg": "Изменение на инвестиционната програма",
+                                        "en": "Modification of the investment programme"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "changes.investmentProgram"
+                                        },
+                                        {
+                                            "node": "change.investmentProgram.previous"
+                                        },
+                                        {
+                                            "node": "change.investmentProgram.new"
+                                        },
+                                        {
+                                            "node": "change.investmentProgram.hasOtherChange"
+                                        },
+                                        {
+                                            "node": "change.investmentProgram.other"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "5.3.7",
+                                    "label": {
+                                        "bg": "Изменение на размера на минималното концесионно възнаграждение",
+                                        "en": "Modification of the amount of the minimum concession remuneration"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "changes.minimumRemuneration"
+                                        },
+                                        {
+                                            "node": "change.minimumRemuneration.previous"
+                                        },
+                                        {
+                                            "node": "change.minimumRemuneration.new"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "5.3.8",
+                                    "label": {
+                                        "bg": "Изменение на размера на концесионните плащания",
+                                        "en": "Modification of the amount of the concession payments"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "changes.concessionPayments"
+                                        },
+                                        {
+                                            "node": "change.concessionPayments.previous"
+                                        },
+                                        {
+                                            "node": "change.concessionPayments.new"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "5.3.9",
+                                    "label": {
+                                        "bg": "Промяна на концесионера",
+                                        "en": "Change of the concessionaire"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "changes.concessionaire"
+                                        },
+                                        {
+                                            "node": "change.concessionaire.newName"
+                                        },
+                                        {
+                                            "node": "change.concessionaire.newRegistrationData"
+                                        },
+                                        {
+                                            "node": "change.concessionaire.newOtherRegistration"
+                                        },
+                                        {
+                                            "node": "change.concessionaire.newNationality"
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "change.concessionaire.address",
+                                                "label": {
+                                                    "bg": "Адрес за кореспонденция на новия концесионер",
+                                                    "en": "Correspondence address of the new concessionaire"
+                                                },
+                                                "visibleWhen": {
+                                                    "op": "eq",
+                                                    "field": {
+                                                        "id": "changes.concessionaire",
+                                                        "absolute": false
+                                                    },
+                                                    "value": "yes"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "change.concessionaire.address.settlement"
+                                                    },
+                                                    {
+                                                        "node": "change.concessionaire.address.nutsCode"
+                                                    },
+                                                    {
+                                                        "node": "change.concessionaire.address.postalCode"
+                                                    },
+                                                    {
+                                                        "node": "change.concessionaire.address.streetAddress"
+                                                    },
+                                                    {
+                                                        "node": "change.concessionaire.address.email"
+                                                    },
+                                                    {
+                                                        "node": "change.concessionaire.address.website"
+                                                    },
+                                                    {
+                                                        "node": "change.concessionaire.address.phone"
+                                                    },
+                                                    {
+                                                        "node": "change.concessionaire.address.fax"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "5.3.10",
+                                    "label": {
+                                        "bg": "Друго изменение на концесионния договор",
+                                        "en": "Other modification of the concession contract"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "changes.other"
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "change.other.items",
+                                                "label": {
+                                                    "bg": "Друго изменение",
+                                                    "en": "Other modification"
+                                                },
+                                                "repeatable": true,
+                                                "visibleWhen": {
+                                                    "op": "eq",
+                                                    "field": {
+                                                        "id": "changes.other",
+                                                        "absolute": false
+                                                    },
+                                                    "value": "yes"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "change.other.items.description"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "additional-information",
+            "label": {
+                "bg": "Допълнителна информация",
+                "en": "Additional information"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "6",
+                        "label": {
+                            "bg": "Финансиране от Европейския съюз",
+                            "en": "European Union funding"
+                        },
+                        "children": [
+                            {
+                                "node": "euFundedProject"
+                            },
+                            {
+                                "node": "euFundedProject.info"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "7",
+                        "label": {
+                            "bg": "Процедура за контрол",
+                            "en": "Review procedure"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "7.1",
+                                    "label": {
+                                        "bg": "Орган, който отговаря за процедурата за контрол",
+                                        "en": "Body responsible for the review procedure"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "reviewBody.name"
+                                        },
+                                        {
+                                            "node": "reviewBody.country"
+                                        },
+                                        {
+                                            "node": "reviewBody.postalCode"
+                                        },
+                                        {
+                                            "node": "reviewBody.settlement"
+                                        },
+                                        {
+                                            "node": "reviewBody.address"
+                                        },
+                                        {
+                                            "node": "reviewBody.website"
+                                        },
+                                        {
+                                            "node": "reviewBody.email"
+                                        },
+                                        {
+                                            "node": "reviewBody.phone"
+                                        },
+                                        {
+                                            "node": "reviewBody.fax"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "7.2",
+                                    "label": {
+                                        "bg": "Информация относно сроковете на процедурите за контрол",
+                                        "en": "Information on the time limits of the review procedures"
+                                    },
+                                    "children": [
+                                        {
+                                            "section": {
+                                                "id": "reviewDeadlineInformation.office",
+                                                "label": {
+                                                    "bg": "Служба за информация относно сроковете",
+                                                    "en": "Office providing information on the time limits"
+                                                },
+                                                "children": [
+                                                    {
+                                                        "node": "reviewDeadlineInformation.office.settlement"
+                                                    },
+                                                    {
+                                                        "node": "reviewDeadlineInformation.office.nutsCode"
+                                                    },
+                                                    {
+                                                        "node": "reviewDeadlineInformation.office.postalCode"
+                                                    },
+                                                    {
+                                                        "node": "reviewDeadlineInformation.office.streetAddress"
+                                                    },
+                                                    {
+                                                        "node": "reviewDeadlineInformation.office.email"
+                                                    },
+                                                    {
+                                                        "node": "reviewDeadlineInformation.office.phone"
+                                                    },
+                                                    {
+                                                        "node": "reviewDeadlineInformation.office.fax"
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "node": "reviewDeadlineInformation.claimDeadline"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "8",
+                        "label": {
+                            "bg": "Друга информация",
+                            "en": "Other information"
+                        },
+                        "children": [
+                            {
+                                "node": "otherInformation"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "rules": [
+        {
+            "ruleId": "amendmentGroundsRequired",
+            "anchorNodeId": "amendmentGrounds.description",
+            "message": {
+                "bg": "Опишете поне едно обстоятелство, довело до необходимостта от изменение.",
+                "en": "Describe at least one circumstance that made the modification necessary."
+            },
+            "mustHold": {
+                "op": "compare",
+                "term": {
+                    "fn": "count",
+                    "field": {
+                        "id": "amendmentGrounds.description",
+                        "absolute": true
+                    }
+                },
+                "cmp": ">=",
+                "value": 1
+            }
+        },
+        {
+            "ruleId": "previousPublicationsRequiredForSubsequentAmendment",
+            "anchorNodeId": "previousPublications.number",
+            "message": {
+                "bg": "Изменението е последващо, затова посочете поне една предишна публикация или отбележете „Не е приложимо“.",
+                "en": "The modification is a subsequent one, so state at least one previous publication or mark “Not applicable”."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "amendmentSequenceType",
+                            "absolute": false
+                        },
+                        "value": "subsequent"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "previousPublicationsNotApplicable",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "compare",
+                        "term": {
+                            "fn": "count",
+                            "field": {
+                                "id": "previousPublications.number",
+                                "absolute": true
+                            }
+                        },
+                        "cmp": ">=",
+                        "value": 1
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "worksChangeScopeRequired",
+            "anchorNodeId": "change.works.typeChanged",
+            "message": {
+                "bg": "При изменение на строителството отбележете поне „Вид на строителството“ или „Обем на строителството“.",
+                "en": "When the works are modified, mark at least “Kind of works” or “Volume of works”."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "changes.works",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "change.works.typeChanged",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "change.works.volumeChanged",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "otherContractChangesRequired",
+            "anchorNodeId": "changes.other",
+            "message": {
+                "bg": "При друго изменение опишете поне едно изменение на концесионния договор.",
+                "en": "When there is another modification, describe at least one modification of the concession contract."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "changes.other",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "compare",
+                        "term": {
+                            "fn": "count",
+                            "field": {
+                                "id": "change.other.items.description",
+                                "absolute": true
+                            }
+                        },
+                        "cmp": ">=",
+                        "value": 1
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "atLeastOneChangeReported",
+            "anchorNodeId": "changes.other",
+            "message": {
+                "bg": "Обявлението за изменение трябва да отчита поне едно изменение. Направете промяната в данните на концесията или отбележете друго изменение.",
+                "en": "A modification notice must report at least one modification. Change the concession data or mark another modification."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "changes.concessionValue",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "changes.concessionDuration",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "changes.works",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "changes.services",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "changes.economicActivities",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "changes.investmentProgram",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "changes.minimumRemuneration",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "changes.concessionPayments",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "changes.concessionaire",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "changes.other",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "reviewDeadlineInformationRequired",
+            "anchorNodeId": "reviewDeadlineInformation.claimDeadline",
+            "message": {
+                "bg": "Посочете служба, от която може да бъде получена информация относно сроковете, или срок за предявяване на иск.",
+                "en": "Give an office from which information on the time limits can be obtained, or a time limit for bringing a claim."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "or",
+                        "operands": [
+                            {
+                                "op": "present",
+                                "field": {
+                                    "id": "reviewDeadlineInformation.office.settlement",
+                                    "absolute": false
+                                }
+                            },
+                            {
+                                "op": "present",
+                                "field": {
+                                    "id": "reviewDeadlineInformation.office.nutsCode",
+                                    "absolute": false
+                                }
+                            },
+                            {
+                                "op": "present",
+                                "field": {
+                                    "id": "reviewDeadlineInformation.office.postalCode",
+                                    "absolute": false
+                                }
+                            },
+                            {
+                                "op": "present",
+                                "field": {
+                                    "id": "reviewDeadlineInformation.office.streetAddress",
+                                    "absolute": false
+                                }
+                            },
+                            {
+                                "op": "present",
+                                "field": {
+                                    "id": "reviewDeadlineInformation.office.email",
+                                    "absolute": false
+                                }
+                            },
+                            {
+                                "op": "present",
+                                "field": {
+                                    "id": "reviewDeadlineInformation.office.phone",
+                                    "absolute": false
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "op": "present",
+                        "field": {
+                            "id": "reviewDeadlineInformation.claimDeadline",
+                            "absolute": false
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}
