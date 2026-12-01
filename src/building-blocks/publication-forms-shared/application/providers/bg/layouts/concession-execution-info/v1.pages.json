@@ -1,0 +1,95 @@
+{
+    "pages": [
+        {
+            "id": "parties",
+            "sectionId": "parties",
+            "title": {
+                "bg": "Концедент и концесионер",
+                "en": "Grantor and concessionaire"
+            },
+            "tabSectionIds": []
+        },
+        {
+            "id": "execution-a",
+            "sectionId": "execution-a",
+            "title": {
+                "bg": "Изпълнение на концесията",
+                "en": "Performance of the concession"
+            },
+            "tabSectionIds": [
+                "entryConditions",
+                "objectTransfer",
+                "construction",
+                "services",
+                "businessActivities",
+                "mining",
+                "mineralWater",
+                "blackSeaCoast"
+            ]
+        },
+        {
+            "id": "execution-b",
+            "sectionId": "execution-b",
+            "title": {
+                "bg": "Инвестиции и плащания",
+                "en": "Investments and payments"
+            },
+            "tabSectionIds": [
+                "investmentProgram",
+                "concessionPayment",
+                "interest",
+                "penalties"
+            ]
+        },
+        {
+            "id": "execution-c",
+            "sectionId": "execution-c",
+            "title": {
+                "bg": "Гаранции, обезпечения и неизпълнение",
+                "en": "Guarantees, securities and non-performance"
+            },
+            "tabSectionIds": [
+                "guarantees",
+                "otherSecurities",
+                "breaches",
+                "grantorPayment"
+            ]
+        },
+        {
+            "id": "financial-report",
+            "sectionId": "4",
+            "title": {
+                "bg": "Данни от одитирания финансов отчет",
+                "en": "Audited financial statement data"
+            },
+            "tabSectionIds": []
+        },
+        {
+            "id": "contract-amendment",
+            "sectionId": "5",
+            "title": {
+                "bg": "Предложение за изменение на договора",
+                "en": "Proposal to amend the contract"
+            },
+            "tabSectionIds": []
+        },
+        {
+            "id": "exclusion-ground",
+            "sectionId": "6",
+            "title": {
+                "bg": "Настъпило основание за изключване",
+                "en": "Ground for exclusion that arose"
+            },
+            "tabSectionIds": []
+        },
+        {
+            "id": "closing",
+            "sectionId": "closing",
+            "title": {
+                "bg": "Прекратяване и друга информация",
+                "en": "Termination and other information"
+            },
+            "tabSectionIds": []
+        }
+    ]
+}

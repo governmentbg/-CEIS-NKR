@@ -1,0 +1,44 @@
+{
+    "pages": [
+        {
+            "id": "page-1",
+            "sectionId": "1",
+            "tabSectionIds": []
+        },
+        {
+            "id": "page-2",
+            "sectionId": "2",
+            "tabSectionIds": []
+        },
+        {
+            "id": "page-3",
+            "sectionId": "3",
+            "tabSectionIds": []
+        },
+        {
+            "id": "page-4",
+            "sectionId": "4",
+            "tabSectionIds": []
+        },
+        {
+            "id": "page-5",
+            "sectionId": "5",
+            "tabSectionIds": []
+        },
+        {
+            "id": "page-6",
+            "sectionId": "6",
+            "tabSectionIds": []
+        },
+        {
+            "id": "page-7",
+            "sectionId": "7",
+            "tabSectionIds": []
+        },
+        {
+            "id": "page-change",
+            "sectionId": "change",
+            "tabSectionIds": []
+        }
+    ]
+}

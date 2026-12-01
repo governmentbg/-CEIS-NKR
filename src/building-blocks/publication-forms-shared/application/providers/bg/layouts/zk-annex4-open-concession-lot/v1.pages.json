@@ -1,0 +1,24 @@
+{
+    "pages": [
+        {
+            "id": "page-1",
+            "sectionId": "basic",
+            "tabSectionIds": ["1-a", "1-b", "1-c"]
+        },
+        {
+            "id": "page-2",
+            "sectionId": "subject",
+            "tabSectionIds": ["2-a", "2-b"]
+        },
+        {
+            "id": "page-3",
+            "sectionId": "contract",
+            "tabSectionIds": ["3-a", "3-b"]
+        },
+        {
+            "id": "page-4",
+            "sectionId": "parties",
+            "tabSectionIds": ["4-a", "4-b"]
+        }
+    ]
+}

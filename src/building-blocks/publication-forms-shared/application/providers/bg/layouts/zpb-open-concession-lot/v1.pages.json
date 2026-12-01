@@ -1,0 +1,14 @@
+{
+    "pages": [
+        {
+            "id": "page-1",
+            "sectionId": "1",
+            "tabSectionIds": []
+        },
+        {
+            "id": "page-2",
+            "sectionId": "2",
+            "tabSectionIds": ["2-a", "2-b", "2-c", "2-d"]
+        }
+    ]
+}

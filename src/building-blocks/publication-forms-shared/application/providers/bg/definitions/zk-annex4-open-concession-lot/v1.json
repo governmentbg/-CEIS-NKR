@@ -1,0 +1,2256 @@
+{
+    "formKey": "bg:zk-annex4-open-concession-lot",
+    "version": "v1",
+    "title": "Формуляр с основни данни за концесия по Приложение № 4 към чл. 26 от ЗК",
+    "nodes": [
+        {
+            "id": "concessionName",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Наименование на концесията",
+                "en": "Concession name"
+            },
+            "pointNumber": "1",
+            "constraints": {
+                "required": true,
+                "maxLength": 1000
+            },
+            "bindingSourceId": "concession.concessionName"
+        },
+        {
+            "id": "exceptionSection1Item1",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Раздел I, т. 1: Концесии, възложени от възлагащ орган, включително когато извършва секторна дейност, на икономически оператор въз основа на изключително право, което е предоставено в съответствие с правилата за достъп до пазара, определени от Договора за функционирането на Европейския съюз, и от правни актове на Европейския съюз, определящи общи правила за достъп до пазара, приложими за секторните дейности",
+                "en": "Section I, item 1: Concessions awarded by a contracting authority, including where it carries out a sector activity, to an economic operator on the basis of an exclusive right granted in accordance with the market-access rules laid down in the Treaty on the Functioning of the European Union and in legal acts of the European Union laying down common rules on access to the market applicable to the sector activities"
+            },
+            "pointNumber": "2.1"
+        },
+        {
+            "id": "exceptionSection1Item2",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Раздел I, т. 2: Концесии за въздухоплавателни услуги, основани на издаването на оперативен лиценз по смисъла на Регламент (ЕО) № 1008/2008 на Европейския парламент и на Съвета от 24 септември 2008 г. относно общите правила за извършване на въздухоплавателни услуги в Общността, или за концесии за обществени услуги за пътнически превоз по смисъла на Регламент (ЕО) № 1370/2007 на Европейския парламент и на Съвета от 23 октомври 2007 г. относно обществените услуги за пътнически превоз с железопътен и автомобилен транспорт и за отмяна на регламенти (ЕИО) № 1191/69 и (ЕИО) № 1107/70 на Съвета",
+                "en": "Section I, item 2: Concessions for air services based on the granting of an operating licence within the meaning of Regulation (EC) No 1008/2008 of the European Parliament and of the Council of 24 September 2008 on common rules for the operation of air services in the Community, or concessions for public passenger transport services within the meaning of Regulation (EC) No 1370/2007 of the European Parliament and of the Council of 23 October 2007 on public passenger transport services by rail and by road and repealing Council Regulations (EEC) Nos 1191/69 and 1107/70"
+            },
+            "pointNumber": "2.2"
+        },
+        {
+            "id": "exceptionSection1Item3",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Раздел I, т. 3: Концесии, които възлагащият орган или възложителят е задължен да възлага или организира в съответствие с процедури, установени със",
+                "en": "Section I, item 3: Concessions which the contracting authority or contracting entity is obliged to award or organise in accordance with procedures established by"
+            },
+            "pointNumber": "2.3"
+        },
+        {
+            "id": "exceptionSection1Item3Grounds",
+            "fieldType": "multiselect",
+            "label": {
+                "bg": "Приложимо подоснование",
+                "en": "Applicable sub-ground"
+            },
+            "pointNumber": "2.3.1",
+            "options": [
+                {
+                    "value": "internationalAgreement",
+                    "label": {
+                        "bg": "Международно споразумение, сключено в съответствие с Договора за функционирането на Европейския съюз между Република България и една или повече трети държави или техни подразделения, за строителство, доставки или услуги, предназначени за съвместна реализация или експлоатация на проект от подписалите го страни",
+                        "en": "An international agreement concluded in accordance with the Treaty on the Functioning of the European Union between the Republic of Bulgaria and one or more third countries or subdivisions thereof, covering works, supplies or services intended for the joint implementation or exploitation of a project by its signatories"
+                    }
+                },
+                {
+                    "value": "internationalOrganisationRules",
+                    "label": {
+                        "bg": "Правилата на международна организация или международна финансираща институция, когато съответната концесия е изцяло финансирана от съответната организация или институция; при концесии, съфинансирани предимно от международна организация или международна финансираща институция, страните договарят приложимите процедури за възлагането ѝ",
+                        "en": "The rules of an international organisation or international financing institution, where the concession is fully financed by that organisation or institution; for concessions co-financed for the most part by an international organisation or international financing institution, the parties agree on the applicable award procedures"
+                    }
+                }
+            ],
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "exceptionSection1Item3",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "exceptionSection1Item3",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "exceptionDefenceSecurity",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Раздел I, т. 4: Концесии в областите отбрана и сигурност",
+                "en": "Section I, item 4: Concessions in the fields of defence and security"
+            },
+            "pointNumber": "2.4"
+        },
+        {
+            "id": "defenceSecurityGrounds",
+            "fieldType": "multiselect",
+            "label": {
+                "bg": "Приложими основания",
+                "en": "Applicable grounds"
+            },
+            "pointNumber": "2.4.1",
+            "options": [
+                {
+                    "value": "specialRulesInternationalAgreement",
+                    "label": {
+                        "bg": "За които се прилагат специални процедурни правила: съгласно международно споразумение или договори, сключени от Република България самостоятелно или с други държави - членки на Европейския съюз, с една или повече трети държави",
+                        "en": "To which specific procedural rules apply: pursuant to an international agreement or arrangement concluded by the Republic of Bulgaria alone or with other Member States of the European Union, with one or more third countries"
+                    }
+                },
+                {
+                    "value": "specialRulesTroopsStationing",
+                    "label": {
+                        "bg": "За които се прилагат специални процедурни правила: определени с международно споразумение или договори, свързани с разполагане на войски и отнасящи се до предприятия на държава - членка на Европейския съюз, или на трета държава",
+                        "en": "To which specific procedural rules apply: laid down by an international agreement or arrangement relating to the stationing of troops and concerning undertakings of a Member State of the European Union or of a third country"
+                    }
+                },
+                {
+                    "value": "specialRulesInternationalOrganisation",
+                    "label": {
+                        "bg": "За които се прилагат специални процедурни правила: на международна организация, която извършва покупки за свои цели, или за концесии, които трябва да се възложат от държава - членка на Европейския съюз, в съответствие с тези правила",
+                        "en": "To which specific procedural rules apply: of an international organisation purchasing for its own purposes, or for concessions which must be awarded by a Member State of the European Union in accordance with those rules"
+                    }
+                },
+                {
+                    "value": "securitySensitiveInformation",
+                    "label": {
+                        "bg": "Възлагането на които би задължило Република България да предоставя информация, чието разгласяване тя счита за противоречащо на нейните основни интереси в областта на сигурността или при които възлагането и изпълнението на концесията са обявени за секретни или трябва да се придружават от специални мерки за сигурност съгласно действащото законодателство, при условие че Република България е установила, че съответните основни интереси не могат да бъдат гарантирани чрез мерки с по-малка степен на намеса като посочените в буква \"е\"",
+                        "en": "The award of which would oblige the Republic of Bulgaria to supply information the disclosure of which it considers contrary to its essential security interests, or where the award and performance of the concession are declared secret or must be accompanied by special security measures under the legislation in force, provided that the Republic of Bulgaria has determined that the essential interests concerned cannot be guaranteed by less intrusive measures such as those referred to in letter \"е\""
+                    }
+                },
+                {
+                    "value": "cooperationProgramme",
+                    "label": {
+                        "bg": "Които са възложени в рамките на програма за сътрудничество съгласно чл. 149, ал. 1, т. 4 от Закона за обществените поръчки",
+                        "en": "Which are awarded within a cooperation programme under Art. 149(1)(4) of the Public Procurement Act"
+                    }
+                },
+                {
+                    "value": "memberStateMilitaryEquipment",
+                    "label": {
+                        "bg": "Които са възложени от Република България на друга държава - членка на Европейския съюз, във връзка със: строителство и услуги, които са пряко свързани с военно оборудване или с чувствително оборудване",
+                        "en": "Which are awarded by the Republic of Bulgaria to another Member State of the European Union in connection with: works and services directly linked to military equipment or sensitive equipment"
+                    }
+                },
+                {
+                    "value": "memberStateMilitaryPurposes",
+                    "label": {
+                        "bg": "Които са възложени от Република България на друга държава - членка на Европейския съюз, във връзка със: строителство и услуги, специално предназначени за военни цели или за чувствително строителство, или за чувствителни услуги",
+                        "en": "Which are awarded by the Republic of Bulgaria to another Member State of the European Union in connection with: works and services specifically for military purposes, or sensitive works or sensitive services"
+                    }
+                },
+                {
+                    "value": "thirdCountryDeployment",
+                    "label": {
+                        "bg": "Които са възложени в трета държава и изпълнявани при разполагането на сили извън територията на Европейския съюз, когато оперативните нужди налагат сключването на тези договори с икономически оператори, установени в зоната на операциите",
+                        "en": "Which are awarded in a third country and carried out when forces are deployed outside the territory of the European Union, where operational needs require those contracts to be concluded with economic operators located in the area of operations"
+                    }
+                },
+                {
+                    "value": "noLessIntrusiveMeasures",
+                    "label": {
+                        "bg": "При които защитата на основните интереси на Република България в областта на сигурността не може да се гарантира чрез мерки с по-малка степен на намеса, например чрез налагане на изисквания, насочени към защита на поверителния характер на информацията, която концедентът предоставя в хода на процедура за възлагане на концесия съгласно предвиденото в този закон",
+                        "en": "Where the protection of the essential security interests of the Republic of Bulgaria cannot be guaranteed by less intrusive measures, for instance by imposing requirements aimed at protecting the confidential nature of information which the grantor makes available in a concession award procedure as provided for in this Act"
+                    }
+                }
+            ],
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "exceptionDefenceSecurity",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "exceptionDefenceSecurity",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "exceptionServices",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Раздел I, т. 5: Концесии за услуги за",
+                "en": "Section I, item 5: Service concessions for"
+            },
+            "pointNumber": "2.5"
+        },
+        {
+            "id": "exceptionServiceTypes",
+            "fieldType": "multiselect",
+            "label": {
+                "bg": "Категории услуги",
+                "en": "Service categories"
+            },
+            "pointNumber": "2.5.1",
+            "options": [
+                {
+                    "value": "landAndBuildings",
+                    "label": {
+                        "bg": "Придобиване или наемане, независимо с какви финансови средства, на земя, съществуващи сгради или друга недвижима собственост или на права върху тях",
+                        "en": "The acquisition or rental, by whatever financial means, of land, existing buildings or other immovable property, or of rights thereon"
+                    }
+                },
+                {
+                    "value": "broadcastingMaterial",
+                    "label": {
+                        "bg": "Придобиване, разработка, продуциране или съвместно продуциране на материал за предавания, предназначени за аудио-визуални медийни услуги или радиоуслуги, които се възлагат от доставчици на радиоуслуги или аудио-визуални медийни услуги, или концесии за програмно време или осигуряване на предавания, които се възлагат на доставчици на радиоуслуги или аудио-визуални медийни услуги",
+                        "en": "The acquisition, development, production or co-production of programme material intended for audiovisual media services or radio media services, awarded by audiovisual or radio media service providers, or concessions for broadcasting time or programme provision awarded to audiovisual or radio media service providers"
+                    }
+                },
+                {
+                    "value": "arbitrationConciliation",
+                    "label": {
+                        "bg": "Арбитражни и помирителни услуги",
+                        "en": "Arbitration and conciliation services"
+                    }
+                },
+                {
+                    "value": "legalServices",
+                    "label": {
+                        "bg": "Правни услуги, свързани със",
+                        "en": "Legal services relating to"
+                    }
+                },
+                {
+                    "value": "financialServices",
+                    "label": {
+                        "bg": "Финансови услуги във връзка с емитирането, продажбата, закупуването или прехвърлянето на ценни книжа или други финансови инструменти по смисъла на чл. 4 от Закона за пазарите на финансови инструменти, услуги на централните банки и операции, извършвани с Европейския инструмент за финансова стабилност и Европейския механизъм за стабилност",
+                        "en": "Financial services in connection with the issue, sale, purchase or transfer of securities or other financial instruments within the meaning of Art. 4 of the Markets in Financial Instruments Act, central bank services and operations conducted with the European Financial Stability Facility and the European Stability Mechanism"
+                    }
+                },
+                {
+                    "value": "loans",
+                    "label": {
+                        "bg": "Заеми, независимо от това дали са свързани с емитирането, продажбата, закупуването или прехвърлянето на ценни книжа или други финансови инструменти",
+                        "en": "Loans, whether or not in connection with the issue, sale, purchase or transfer of securities or other financial instruments"
+                    }
+                },
+                {
+                    "value": "civilDefence",
+                    "label": {
+                        "bg": "Услуги, свързани с гражданска отбрана, гражданска защита и предотвратяване на опасности, които се предоставят от юридически лица с нестопанска цел и попадат в обхвата на кодове 75250000-3, 75251000-0, 75251100-1, 75251110-4, 75251120-7, 75252000-7, 75222000-8, 98113100-9 и 85143000-3 по CPV, с изключение на услугите за превоз на пациенти с линейка",
+                        "en": "Civil defence, civil protection and danger prevention services provided by non-profit legal persons and covered by CPV codes 75250000-3, 75251000-0, 75251100-1, 75251110-4, 75251120-7, 75252000-7, 75222000-8, 98113100-9 and 85143000-3, except patient transport ambulance services"
+                    }
+                },
+                {
+                    "value": "politicalCampaigns",
+                    "label": {
+                        "bg": "Услуги, свързани с политически кампании, попадащи в обхвата на кодове 79341400-0, 92111230-3 и 92111240-6 по CPV, когато се възлагат от политическа партия в рамките на предизборна кампания",
+                        "en": "Political campaign services covered by CPV codes 79341400-0, 92111230-3 and 92111240-6, when awarded by a political party in the context of an election campaign"
+                    }
+                }
+            ],
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "exceptionServices",
+                        "absolute": false
+                    },
+                    "value": "true"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "exceptionServices",
+                        "absolute": false
+                    },
+                    "value": "true"
+                }
+            }
+        },
+        {
+            "id": "legalServiceTypes",
+            "fieldType": "multiselect",
+            "label": {
+                "bg": "Вид правна услуга",
+                "en": "Type of legal service"
+            },
+            "pointNumber": "2.5.2",
+            "options": [
+                {
+                    "value": "representation",
+                    "label": {
+                        "bg": "Представителство на клиент от адвокатско дружество или от адвокат в арбитражна или помирителна процедура в държава - членка на Европейския съюз, трета държава или пред международна арбитражна или помирителна инстанция, или в производство пред съд, юрисдикция или публичен орган на държава - членка на Европейския съюз, или трета държава, или пред международен съд, юрисдикция или институция",
+                        "en": "Legal representation of a client by a law firm or a lawyer in an arbitration or conciliation held in a Member State of the European Union, a third country or before an international arbitration or conciliation instance, or in proceedings before a court, tribunal or public authority of a Member State of the European Union or of a third country, or before an international court, tribunal or institution"
+                    }
+                },
+                {
+                    "value": "legalAdvice",
+                    "label": {
+                        "bg": "Предоставяне на правни съвети от адвокатско дружество или от адвокат при подготовката на производство по буква \"аа\", както и предоставяне на правни съвети по въпроси, които могат да станат предмет на производствата по буква \"аа\"",
+                        "en": "Legal advice given by a law firm or a lawyer in preparation of proceedings under letter \"аа\", and legal advice on matters that may become the subject of the proceedings under letter \"аа\""
+                    }
+                },
+                {
+                    "value": "notarialCertification",
+                    "label": {
+                        "bg": "Удостоверяване и заверяване на документи, които задължително се извършват от нотариус",
+                        "en": "Document certification and authentication which must be provided by a notary"
+                    }
+                },
+                {
+                    "value": "courtAppointedServices",
+                    "label": {
+                        "bg": "Предоставянето им от лица, определени от съд или компетентен орган, или по силата на закон, като изпълнението на услугите е под надзора на съда или на компетентния орган",
+                        "en": "Their provision by persons designated by a court or a competent authority, or by law, where the services are performed under the supervision of the court or the competent authority"
+                    }
+                },
+                {
+                    "value": "stateAuthorityFunctions",
+                    "label": {
+                        "bg": "Упражняването на функции на държавна власт, включително услуги по съдебното изпълнение, предоставяни от съдия-изпълнител",
+                        "en": "The exercise of official authority, including enforcement services provided by an enforcement agent"
+                    }
+                }
+            ],
+            "constraints": {
+                "visibleWhen": {
+                    "op": "and",
+                    "operands": [
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "exceptionServices",
+                                "absolute": false
+                            },
+                            "value": "true"
+                        },
+                        {
+                            "op": "in",
+                            "field": {
+                                "id": "exceptionServiceTypes",
+                                "absolute": false
+                            },
+                            "values": ["legalServices"]
+                        }
+                    ]
+                },
+                "requiredWhen": {
+                    "op": "and",
+                    "operands": [
+                        {
+                            "op": "eq",
+                            "field": {
+                                "id": "exceptionServices",
+                                "absolute": false
+                            },
+                            "value": "true"
+                        },
+                        {
+                            "op": "in",
+                            "field": {
+                                "id": "exceptionServiceTypes",
+                                "absolute": false
+                            },
+                            "values": ["legalServices"]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "exceptionLottery",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Раздел I, т. 6: Концесии за услуги за организиране на лотарии, попадащи в обхвата на код 92351100-7 по CPV, които се възлагат на икономически оператор въз основа на изключително право",
+                "en": "Section I, item 6: Service concessions for the organisation of lotteries covered by CPV code 92351100-7, awarded to an economic operator on the basis of an exclusive right"
+            },
+            "pointNumber": "2.6"
+        },
+        {
+            "id": "exceptionElectronicCommunications",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Раздел I, т. 7: Концесии, възложени от възлагащ орган, с които се възлага предоставяне или експлоатиране на обществени електронни съобщителни мрежи, или предоставяне на една или повече обществени електронни съобщителни услуги по смисъла на § 1, т. 39, съответно т. 40 от допълнителните разпоредби на Закона за електронните съобщения",
+                "en": "Section I, item 7: Concessions awarded by a contracting authority for the provision or exploitation of public electronic communications networks, or the provision of one or more public electronic communications services within the meaning of § 1, items 39 and 40 respectively, of the Supplementary Provisions of the Electronic Communications Act"
+            },
+            "pointNumber": "2.7"
+        },
+        {
+            "id": "exceptionControlledEntity",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Раздел I, т. 8: Концесии, които, независимо от предмета им, се възлагат от възлагащ орган, включително когато извършва секторна дейност, на юридическо лице, за което са налице едновременно следните условия",
+                "en": "Section I, item 8: Concessions which, irrespective of their subject, are awarded by a contracting authority, including where it carries out a sector activity, to a legal person for which all of the following conditions are met"
+            },
+            "pointNumber": "2.8"
+        },
+        {
+            "id": "similarControl",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Възлагащият орган сам или съвместно с един или повече други възлагащи органи, включително които извършват секторна дейност, упражнява върху юридическото лице контрол, подобен на този, който упражнява върху собствените си структурни звена",
+                "en": "The contracting authority, alone or jointly with one or more other contracting authorities, including those carrying out a sector activity, exercises over the legal person a control similar to that which it exercises over its own departments"
+            },
+            "pointNumber": "2.8.1"
+        },
+        {
+            "id": "activityOver80Percent",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Повече от 80 на сто от дейността на юридическото лице е формирана от изпълнението на дейности, възложени от контролиращия възлагащ орган или от други юридически лица, контролирани от него; когато контролът по буква \"а\" се упражнява от възлагащия орган съвместно с един или повече други възлагащи органи, дейността на юридическото лице е формирана от изпълнението на дейности, възложени от контролиращите възлагащи органи или от други юридически лица, контролирани от тях",
+                "en": "More than 80 per cent of the activities of the legal person are carried out in the performance of tasks entrusted to it by the controlling contracting authority or by other legal persons controlled by it; where the control under letter \"а\" is exercised by the contracting authority jointly with one or more other contracting authorities, the activities of the legal person are carried out in the performance of tasks entrusted by the controlling contracting authorities or by other legal persons controlled by them"
+            },
+            "pointNumber": "2.8.2"
+        },
+        {
+            "id": "noDirectPrivateCapital",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "В юридическото лице няма пряко частно капиталово участие; по изключение се допуска пряко частно капиталово участие, когато такова се изисква от разпоредби на националното законодателство в съответствие с Договора за Европейския съюз и с Договора за функционирането на Европейския съюз и то не е свързано с контролни или блокиращи правомощия, и не оказва решаващо влияние върху дейността на юридическото лице",
+                "en": "There is no direct private capital participation in the legal person; by way of exception, direct private capital participation is allowed where it is required by national legislative provisions in conformity with the Treaty on European Union and the Treaty on the Functioning of the European Union, is not associated with controlling or blocking powers and does not exert a decisive influence on the activities of the legal person"
+            },
+            "pointNumber": "2.8.3"
+        },
+        {
+            "id": "exceptionPublicAuthoritiesCooperation",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Раздел I, т. 9: Договори за концесия, които, независимо от предмета им, са сключени между двама или повече възлагащи органи, включително когато някой от тях извършва секторна дейност, когато са изпълнени едновременно следните условия",
+                "en": "Section I, item 9: Concession contracts which, irrespective of their subject, are concluded between two or more contracting authorities, including where one of them carries out a sector activity, where all of the following conditions are met"
+            },
+            "pointNumber": "2.9"
+        },
+        {
+            "id": "publicAuthoritiesCooperation",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "С договора се установява или се осъществява сътрудничество между страните, за да се гарантира, че задълженията им за предоставяне на услуги в полза на обществото се изпълняват с оглед постигането на общи за тях цели",
+                "en": "The contract establishes or implements cooperation between the parties with the aim of ensuring that their obligations to provide public services are performed with a view to achieving objectives they have in common"
+            },
+            "pointNumber": "2.9.1"
+        },
+        {
+            "id": "publicInterestOnly",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Сътрудничеството се ръководи единствено от съображения, свързани с обществения интерес",
+                "en": "The cooperation is governed solely by considerations relating to the public interest"
+            },
+            "pointNumber": "2.9.2"
+        },
+        {
+            "id": "marketActivityBelow20Percent",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "През последните три години участващите възлагащи органи са извършвали на свободния пазар по-малко от 20 на сто от дейността, свързана със сътрудничеството",
+                "en": "Over the past three years the participating contracting authorities performed on the open market less than 20 per cent of the activities concerned by the cooperation"
+            },
+            "pointNumber": "2.9.3"
+        },
+        {
+            "id": "concessionThresholdType",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Вид на концесията според стойността",
+                "en": "Concession type by value"
+            },
+            "pointNumber": "3.1",
+            "options": [
+                {
+                    "value": "aboveEuThreshold",
+                    "label": {
+                        "bg": "Концесията е над европейския праг",
+                        "en": "The concession is above the European threshold"
+                    }
+                },
+                {
+                    "value": "belowEuThreshold",
+                    "label": {
+                        "bg": "Концесията е под европейския праг",
+                        "en": "The concession is below the European threshold"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            },
+            "bindingSourceId": "concession.euThresholdCode"
+        },
+        {
+            "id": "tedAwardNoticeRequired",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Изисква се публикуване на „Обявление за възложена концесия“",
+                "en": "A concession award notice must be published"
+            },
+            "pointNumber": "3.2",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionThresholdType",
+                        "absolute": false
+                    },
+                    "value": "aboveEuThreshold"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionThresholdType",
+                        "absolute": false
+                    },
+                    "value": "aboveEuThreshold"
+                }
+            },
+            "bindingSourceId": "concession.tedAwardNoticeRequiredCode"
+        },
+        {
+            "id": "concessionType",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Предмет на концесията",
+                "en": "Concession subject"
+            },
+            "pointNumber": "4.1",
+            "options": [
+                {
+                    "value": "construction",
+                    "label": {
+                        "bg": "Концесия за строителство",
+                        "en": "Works concession"
+                    }
+                },
+                {
+                    "value": "services",
+                    "label": {
+                        "bg": "Концесия за услуги",
+                        "en": "Services concession"
+                    }
+                },
+                {
+                    "value": "legacyUseZk2018",
+                    "label": {
+                        "bg": "Концесия за ползване по ЗК 2018",
+                        "en": "Use concession under the 2018 Concessions Act"
+                    },
+                    "visibleWhen": {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionIsMigrated",
+                            "absolute": true
+                        },
+                        "value": "yes"
+                    }
+                },
+                {
+                    "value": "legacyConstructionZk2006",
+                    "label": {
+                        "bg": "Строителство по ЗК 2006 (отм.)",
+                        "en": "Works under the 2006 Concessions Act (repealed)"
+                    },
+                    "visibleWhen": {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionIsMigrated",
+                            "absolute": true
+                        },
+                        "value": "yes"
+                    }
+                },
+                {
+                    "value": "legacyServicesZk2006",
+                    "label": {
+                        "bg": "Услуга по ЗК 2006 (отм.)",
+                        "en": "Services under the 2006 Concessions Act (repealed)"
+                    },
+                    "visibleWhen": {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionIsMigrated",
+                            "absolute": true
+                        },
+                        "value": "yes"
+                    }
+                },
+                {
+                    "value": "legacySpecialUseStatePropertyZk1995",
+                    "label": {
+                        "bg": "Особено право на ползване върху публична държавна собственост по ЗК 1995 (отм.)",
+                        "en": "Special right of use over public state property under the 1995 Concessions Act (repealed)"
+                    },
+                    "visibleWhen": {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionIsMigrated",
+                            "absolute": true
+                        },
+                        "value": "yes"
+                    }
+                },
+                {
+                    "value": "legacySpecialUseMunicipalPropertyZos",
+                    "label": {
+                        "bg": "Особено право на ползване върху публична общинска собственост по стария режим на ЗОС",
+                        "en": "Special right of use over public municipal property under the former Municipal Property Act regime"
+                    },
+                    "visibleWhen": {
+                        "op": "eq",
+                        "field": {
+                            "id": "concessionIsMigrated",
+                            "absolute": true
+                        },
+                        "value": "yes"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            },
+            "bindingSourceId": "concession.concessionSubjectTypeCode"
+        },
+        {
+            "id": "constructionActivities.newBuild",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Изпълнение или едновременно проектиране и изпълнение на строеж",
+                "en": "Execution, or design and execution, of a work"
+            },
+            "bindingSourceId": "concession.constructionSubTypeNewBuild"
+        },
+        {
+            "id": "constructionActivities.reconstruction",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Изпълнение или едновременно проектиране и изпълнение на строителни и монтажни работи и дейности, посочени в приложение № 1 към Закона за концесиите, чрез които съществуващ строеж се реконструира, преустройва или му се извършва основен ремонт",
+                "en": "Execution, or design and execution, of the construction and installation works and activities listed in Annex 1 to the Concessions Act by which an existing work is reconstructed, converted or overhauled"
+            },
+            "bindingSourceId": "concession.constructionSubTypeReconstruction"
+        },
+        {
+            "id": "constructionActivities.maintenance",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Изпълнение на строителни и монтажни работи за извършване на текущи ремонти и за поддържане на съществуващ строеж в експлоатационна годност",
+                "en": "Execution of construction and installation works for routine repairs and for keeping an existing work fit for use"
+            },
+            "bindingSourceId": "concession.constructionSubTypeMaintenance"
+        },
+        {
+            "id": "constructionActivities.services101",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Предоставяне и управление на услуги (концесия по чл. 10, ал. 1 от Закона за концесиите)",
+                "en": "Provision and management of services (a concession under Art. 10(1) of the Concessions Act)"
+            },
+            "bindingSourceId": "concession.constructionSubTypeServices101"
+        },
+        {
+            "id": "constructionActivities.socialAnnex3",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Социални и други специфични услуги по приложение № 3 от Закона за концесиите",
+                "en": "Social and other specific services under Annex 3 to the Concessions Act"
+            },
+            "bindingSourceId": "concession.constructionSubTypeSocialAnnex3"
+        },
+        {
+            "id": "constructionActivities.business",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Извършване на една или повече стопански дейности с обекта на концесията",
+                "en": "Carrying out one or more economic activities with the concession object"
+            },
+            "bindingSourceId": "concession.constructionSubTypeBusiness"
+        },
+        {
+            "id": "servicesActivities.construction723",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Възлагане на строителство по чл. 7, ал. 2, т. 3 от Закона за концесиите",
+                "en": "Award of works under Art. 7(2)(3) of the Concessions Act"
+            },
+            "bindingSourceId": "concession.servicesSubTypeConstruction723"
+        },
+        {
+            "id": "servicesActivities.socialAnnex3",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Социални и други специфични услуги по приложение № 3 от Закона за концесиите",
+                "en": "Social and other specific services under Annex 3 to the Concessions Act"
+            },
+            "bindingSourceId": "concession.servicesSubTypeSocialAnnex3"
+        },
+        {
+            "id": "servicesActivities.business",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Извършване на една или повече стопански дейности с обекта на концесията",
+                "en": "Carrying out one or more economic activities with the concession object"
+            },
+            "bindingSourceId": "concession.servicesSubTypeBusiness"
+        },
+        {
+            "id": "sectorActivities",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Включените в предмета на концесията строителство и/или услуги са предназначени за извършване на една или повече дейности по приложение № 2 от Закона за концесиите (секторни дейности)",
+                "en": "The works and/or services included in the concession subject are intended for carrying out one or more activities under Annex 2 to the Concessions Act (sector activities)"
+            },
+            "pointNumber": "4.2",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "reservedConcession",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концесията е запазена по чл. 13 от Закона за концесиите",
+                "en": "The concession is reserved under Art. 13 of the Concessions Act"
+            },
+            "pointNumber": "4.3",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "concessionSubjectDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Кратко описание на предмета на концесията",
+                "en": "Short description of the concession subject"
+            },
+            "pointNumber": "4.4",
+            "constraints": {
+                "required": true,
+                "maxLength": 4000
+            },
+            "bindingSourceId": "concession.subjectShortDescription"
+        },
+        {
+            "id": "mainCpvCode",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Основен CPV код",
+                "en": "Main CPV code"
+            },
+            "pointNumber": "4.5.1",
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "required": true
+            },
+            "bindingSourceId": "concession.mainCpvCode"
+        },
+        {
+            "id": "additionalCpvCodes.code",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "CPV код",
+                "en": "CPV code"
+            },
+            "nomenclature": {
+                "source": "cpv"
+            },
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "economicActivities",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Стопански дейности, които се извършват с обекта на концесията",
+                "en": "Economic activities carried out with the concession object"
+            },
+            "pointNumber": "4.6",
+            "constraints": {
+                "required": true,
+                "maxLength": 4000
+            },
+            "bindingSourceId": "concession.economicActivitiesDescription"
+        },
+        {
+            "id": "locations.settlement",
+            "fieldType": "text",
+            "label": {
+                "bg": "Населено място",
+                "en": "Settlement"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "locations.municipality",
+            "fieldType": "text",
+            "label": {
+                "bg": "Община",
+                "en": "Municipality"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "locations.nutsCode",
+            "fieldType": "text",
+            "label": {
+                "bg": "Код по NUTS",
+                "en": "NUTS code"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 20
+            }
+        },
+        {
+            "id": "locationIdentifier",
+            "fieldType": "text",
+            "label": {
+                "bg": "Идентификатор",
+                "en": "Identifier"
+            },
+            "pointNumber": "5.1.4",
+            "constraints": {
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "concessionObjectDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Кратко описание на обекта",
+                "en": "Short description of the object"
+            },
+            "pointNumber": "5.2",
+            "constraints": {
+                "required": true,
+                "maxLength": 4000
+            },
+            "bindingSourceId": "concession.objectShortDescription"
+        },
+        {
+            "id": "concessionTerritoryDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Кратко описание на територията",
+                "en": "Short description of the territory"
+            },
+            "pointNumber": "5.3.1",
+            "constraints": {
+                "maxLength": 1000,
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "concessionType",
+                        "absolute": false
+                    },
+                    "value": "construction"
+                }
+            },
+            "bindingSourceId": "concession.concessionTerritory"
+        },
+        {
+            "id": "concessionTerritoryIdentifier",
+            "fieldType": "text",
+            "label": {
+                "bg": "Идентификатор",
+                "en": "Identifier"
+            },
+            "pointNumber": "5.3.2",
+            "constraints": {
+                "maxLength": 200
+            }
+        },
+        {
+            "id": "hasAccessories",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Принадлежности към обекта на концесията",
+                "en": "Accessories to the concession object"
+            },
+            "pointNumber": "5.4",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "accessoriesDescription",
+            "fieldType": "textarea",
+            "label": {
+                "bg": "Описание на принадлежностите",
+                "en": "Description of the accessories"
+            },
+            "pointNumber": "5.4.1",
+            "constraints": {
+                "maxLength": 4000,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "hasAccessories",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "hasAccessories",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "concessionaireName",
+            "fieldType": "text",
+            "label": {
+                "bg": "Име/наименование",
+                "en": "Name"
+            },
+            "pointNumber": "6.1.1",
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            },
+            "bindingSourceId": "concession.concessionaireName"
+        },
+        {
+            "id": "concessionaireEik",
+            "fieldType": "text",
+            "label": {
+                "bg": "ЕИК",
+                "en": "UIC (ЕИК)"
+            },
+            "pointNumber": "6.1.2",
+            "constraints": {
+                "required": true,
+                "maxLength": 100
+            },
+            "bindingSourceId": "concession.concessionaireRegistrationData"
+        },
+        {
+            "id": "concessionaireOtherRegistration",
+            "fieldType": "text",
+            "label": {
+                "bg": "Информация за друга приложима регистрация",
+                "en": "Information on another applicable registration"
+            },
+            "pointNumber": "6.1.3",
+            "constraints": {
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "concessionaireNationality",
+            "fieldType": "combobox",
+            "label": {
+                "bg": "Националност",
+                "en": "Nationality"
+            },
+            "pointNumber": "6.1.4",
+            "nomenclature": {
+                "source": "country"
+            },
+            "constraints": {
+                "required": true
+            },
+            "bindingSourceId": "concession.concessionaireNationality"
+        },
+        {
+            "id": "concessionaireIsSme",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концесионерът е малко или средно предприятие",
+                "en": "The concessionaire is a small or medium-sized enterprise"
+            },
+            "pointNumber": "6.2",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "contractSigningDate",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата на сключване на концесионния договор",
+                "en": "Concession contract signing date"
+            },
+            "pointNumber": "7.1",
+            "constraints": {
+                "required": true
+            },
+            "bindingSourceId": "concession.contractSignedOn"
+        },
+        {
+            "id": "contractEffectiveDate",
+            "fieldType": "date",
+            "label": {
+                "bg": "Дата на влизане в сила на концесионния договор",
+                "en": "Concession contract entry-into-force date"
+            },
+            "pointNumber": "7.2",
+            "bindingSourceId": "concession.contractStartsOn"
+        },
+        {
+            "id": "contractNotEnteredIntoForce",
+            "fieldType": "checkbox",
+            "label": {
+                "bg": "Концесионният договор не е влязъл в сила",
+                "en": "The concession contract has not entered into force"
+            },
+            "pointNumber": "7.2.1",
+            "constraints": {
+                "visibleWhen": {
+                    "op": "absent",
+                    "field": {
+                        "id": "contractEffectiveDate",
+                        "absolute": false
+                    }
+                },
+                "requiredWhen": {
+                    "op": "absent",
+                    "field": {
+                        "id": "contractEffectiveDate",
+                        "absolute": false
+                    }
+                }
+            }
+        },
+        {
+            "id": "concessionIsMigrated",
+            "fieldType": "text",
+            "label": {
+                "bg": "Мигрирана концесия",
+                "en": "Migrated concession"
+            },
+            "hidden": true,
+            "bindingSourceId": "concession.isMigratedCode"
+        },
+        {
+            "id": "concessionTermMonths",
+            "fieldType": "number",
+            "label": {
+                "bg": "Срок на концесията, определен с концесионния договор, без предвидените удължавания (месеци)",
+                "en": "Concession term set by the concession contract, excluding the extensions provided for (months)"
+            },
+            "pointNumber": "7.3.1",
+            "constraints": {
+                "requiredWhen": {
+                    "op": "ne",
+                    "field": {
+                        "id": "concessionIsMigrated",
+                        "absolute": true
+                    },
+                    "value": "yes"
+                },
+                "min": 1,
+                "max": 420
+            },
+            "bindingSourceId": "concession.contractDurationMonths"
+        },
+        {
+            "id": "extensionType",
+            "fieldType": "radio",
+            "label": {
+                "bg": "С клауза за преразглеждане са предвидени удължавания на срока на концесията в съответствие с чл. 122, ал. 2, т. 6 от Закона за концесиите или на друго основание",
+                "en": "A review clause provides for extensions of the concession term in accordance with Art. 122(2)(6) of the Concessions Act or on another ground"
+            },
+            "pointNumber": "7.3.2",
+            "options": [
+                {
+                    "value": "totalTermDefined",
+                    "label": {
+                        "bg": "Да. Общ срок на всички допустими удължавания на срока на концесията",
+                        "en": "Yes. Total term of all permitted extensions of the concession term"
+                    }
+                },
+                {
+                    "value": "termUndefined",
+                    "label": {
+                        "bg": "Да. Не са определени стойности на допустимите удължавания на срока на концесията",
+                        "en": "Yes. The permitted extensions of the concession term are not quantified"
+                    }
+                },
+                {
+                    "value": "noExtension",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "allowedExtensionsMonths",
+            "fieldType": "number",
+            "label": {
+                "bg": "Общ срок на всички допустими удължавания на срока на концесията (месеци)",
+                "en": "Total term of all permitted extensions of the concession term (months)"
+            },
+            "pointNumber": "7.3.2.1",
+            "constraints": {
+                "min": 1,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "extensionType",
+                        "absolute": false
+                    },
+                    "value": "totalTermDefined"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "extensionType",
+                        "absolute": false
+                    },
+                    "value": "totalTermDefined"
+                }
+            }
+        },
+        {
+            "id": "concessionEndDate",
+            "fieldType": "date",
+            "label": {
+                "bg": "Крайна дата на концесията, определена в съответствие с концесионния договор и сключените допълнителни споразумения, с които срокът е удължен",
+                "en": "Concession end date, determined in accordance with the concession contract and the supplementary agreements extending the term"
+            },
+            "pointNumber": "7.4",
+            "bindingSourceId": "concession.contractEndsOn"
+        },
+        {
+            "id": "concessionValue",
+            "fieldType": "number",
+            "label": {
+                "bg": "Стойност на концесията (EUR без ДДС)",
+                "en": "Concession value (EUR excluding VAT)"
+            },
+            "pointNumber": "7.5",
+            "constraints": {
+                "required": true,
+                "min": 0
+            },
+            "bindingSourceId": "concession.contractValueEur"
+        },
+        {
+            "id": "hasConcessionRemuneration",
+            "fieldType": "radio",
+            "label": {
+                "bg": "С концесионния договор е предвидено заплащане на концесионно възнаграждение от концесионера",
+                "en": "The concession contract provides for the concessionaire to pay concession remuneration"
+            },
+            "pointNumber": "7.6",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "hasGrantorPayments",
+            "fieldType": "radio",
+            "label": {
+                "bg": "С концесионния договор са предвидени плащания от концедента (публичния орган) към концесионера",
+                "en": "The concession contract provides for payments from the grantor (the public authority) to the concessionaire"
+            },
+            "pointNumber": "7.7",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "usesSubcontractors",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концесионерът е посочил, че ще използва подизпълнители",
+                "en": "The concessionaire has stated that it will use subcontractors"
+            },
+            "pointNumber": "8.1",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "subcontractedSharePercent",
+            "fieldType": "number",
+            "label": {
+                "bg": "Дял от концесията, който ще се изпълнява от подизпълнители (%)",
+                "en": "Share of the concession to be performed by subcontractors (%)"
+            },
+            "pointNumber": "8.2",
+            "constraints": {
+                "min": 0,
+                "max": 100,
+                "visibleWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "usesSubcontractors",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                },
+                "requiredWhen": {
+                    "op": "eq",
+                    "field": {
+                        "id": "usesSubcontractors",
+                        "absolute": false
+                    },
+                    "value": "yes"
+                }
+            }
+        },
+        {
+            "id": "subcontractedActivities.description",
+            "fieldType": "text",
+            "label": {
+                "bg": "Вид дейност",
+                "en": "Type of activity"
+            },
+            "constraints": {
+                "required": true,
+                "maxLength": 1000
+            }
+        },
+        {
+            "id": "usesThirdPartyResources",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Концесионерът е посочил, че ще използва ресурсите на трети лица по чл. 63, ал. 1 от Закона за концесиите",
+                "en": "The concessionaire has stated that it will rely on the resources of third parties under Art. 63(1) of the Concessions Act"
+            },
+            "pointNumber": "9.1",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        },
+        {
+            "id": "thirdParties.name",
+            "fieldType": "text",
+            "label": {
+                "bg": "Име/наименование",
+                "en": "Name"
+            },
+            "pointNumber": "9.2.1",
+            "constraints": {
+                "required": true,
+                "maxLength": 500
+            }
+        },
+        {
+            "id": "thirdParties.resource",
+            "fieldType": "text",
+            "label": {
+                "bg": "Ресурс на третото лице, посочен в заявлението",
+                "en": "Third party's resource stated in the application"
+            },
+            "pointNumber": "9.2.2",
+            "constraints": {
+                "required": true,
+                "maxLength": 1000
+            }
+        },
+        {
+            "id": "thirdParties.jointLiability",
+            "fieldType": "radio",
+            "label": {
+                "bg": "Отговаря солидарно с концесионера, съгласно договора",
+                "en": "Jointly liable with the concessionaire under the contract"
+            },
+            "pointNumber": "9.2.3",
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "bg": "Да",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "bg": "Не",
+                        "en": "No"
+                    }
+                }
+            ],
+            "constraints": {
+                "required": true
+            }
+        }
+    ],
+    "sections": [
+        {
+            "id": "basic",
+            "label": {
+                "bg": "Основни данни за концесията",
+                "en": "Basic concession data"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "1-a",
+                        "label": {
+                            "bg": "I. Наименование на концесията",
+                            "en": "I. Concession name"
+                        },
+                        "children": [
+                            {
+                                "node": "concessionName"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "1-b",
+                        "label": {
+                            "bg": "II. Основание за прилагане на изключението по Приложение № 4 към чл. 26 от ЗК",
+                            "en": "II. Ground for applying the exception under Annex 4 to Art. 26 of the Concessions Act"
+                        },
+                        "children": [
+                            {
+                                "node": "exceptionSection1Item1"
+                            },
+                            {
+                                "node": "exceptionSection1Item2"
+                            },
+                            {
+                                "node": "exceptionSection1Item3"
+                            },
+                            {
+                                "node": "exceptionSection1Item3Grounds"
+                            },
+                            {
+                                "node": "exceptionDefenceSecurity"
+                            },
+                            {
+                                "node": "defenceSecurityGrounds"
+                            },
+                            {
+                                "node": "exceptionServices"
+                            },
+                            {
+                                "node": "exceptionServiceTypes"
+                            },
+                            {
+                                "node": "legalServiceTypes"
+                            },
+                            {
+                                "node": "exceptionLottery"
+                            },
+                            {
+                                "node": "exceptionElectronicCommunications"
+                            },
+                            {
+                                "node": "exceptionControlledEntity"
+                            },
+                            {
+                                "section": {
+                                    "id": "1-b-8",
+                                    "label": {
+                                        "bg": "Кумулативни условия по Раздел I, т. 8",
+                                        "en": "Cumulative conditions under Section I, item 8"
+                                    },
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "exceptionControlledEntity",
+                                            "absolute": false
+                                        },
+                                        "value": "true"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "similarControl"
+                                        },
+                                        {
+                                            "node": "activityOver80Percent"
+                                        },
+                                        {
+                                            "node": "noDirectPrivateCapital"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "exceptionPublicAuthoritiesCooperation"
+                            },
+                            {
+                                "section": {
+                                    "id": "1-b-9",
+                                    "label": {
+                                        "bg": "Кумулативни условия по Раздел I, т. 9",
+                                        "en": "Cumulative conditions under Section I, item 9"
+                                    },
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "exceptionPublicAuthoritiesCooperation",
+                                            "absolute": false
+                                        },
+                                        "value": "true"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "publicAuthoritiesCooperation"
+                                        },
+                                        {
+                                            "node": "publicInterestOnly"
+                                        },
+                                        {
+                                            "node": "marketActivityBelow20Percent"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "1-c",
+                        "label": {
+                            "bg": "III. Вид на концесията според стойността",
+                            "en": "III. Concession type by value"
+                        },
+                        "children": [
+                            {
+                                "node": "concessionThresholdType"
+                            },
+                            {
+                                "node": "tedAwardNoticeRequired"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "subject",
+            "label": {
+                "bg": "Предмет и обект на концесията",
+                "en": "Concession subject and object"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "2-a",
+                        "label": {
+                            "bg": "IV. Предмет на концесията",
+                            "en": "IV. Concession subject"
+                        },
+                        "children": [
+                            {
+                                "node": "concessionType"
+                            },
+                            {
+                                "section": {
+                                    "id": "2-a-construction",
+                                    "label": {
+                                        "bg": "Концесията включва",
+                                        "en": "The concession includes"
+                                    },
+                                    "pointNumber": "4.1.1",
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "concessionType",
+                                            "absolute": false
+                                        },
+                                        "value": "construction"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "constructionActivities.newBuild"
+                                        },
+                                        {
+                                            "node": "constructionActivities.reconstruction"
+                                        },
+                                        {
+                                            "node": "constructionActivities.maintenance"
+                                        },
+                                        {
+                                            "node": "constructionActivities.services101"
+                                        },
+                                        {
+                                            "node": "constructionActivities.socialAnnex3"
+                                        },
+                                        {
+                                            "node": "constructionActivities.business"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "section": {
+                                    "id": "2-a-services",
+                                    "label": {
+                                        "bg": "Концесията включва",
+                                        "en": "The concession includes"
+                                    },
+                                    "pointNumber": "4.1.2",
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "concessionType",
+                                            "absolute": false
+                                        },
+                                        "value": "services"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "servicesActivities.construction723"
+                                        },
+                                        {
+                                            "node": "servicesActivities.socialAnnex3"
+                                        },
+                                        {
+                                            "node": "servicesActivities.business"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "sectorActivities"
+                            },
+                            {
+                                "node": "reservedConcession"
+                            },
+                            {
+                                "node": "concessionSubjectDescription"
+                            },
+                            {
+                                "section": {
+                                    "id": "4.5",
+                                    "label": {
+                                        "bg": "CPV код",
+                                        "en": "CPV code"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "mainCpvCode"
+                                        },
+                                        {
+                                            "section": {
+                                                "id": "additionalCpvCodes",
+                                                "label": {
+                                                    "bg": "Допълнителни CPV кодове",
+                                                    "en": "Additional CPV codes"
+                                                },
+                                                "pointNumber": "4.5.2",
+                                                "repeatable": true,
+                                                "readOnly": true,
+                                                "bindings": [
+                                                    {
+                                                        "nodeId": "additionalCpvCodes.code",
+                                                        "sourceId": "concession.additionalCpvCodes"
+                                                    }
+                                                ],
+                                                "children": [
+                                                    {
+                                                        "node": "additionalCpvCodes.code"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "economicActivities"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "2-b",
+                        "label": {
+                            "bg": "V. Обект на концесията",
+                            "en": "V. Concession object"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "locations",
+                                    "label": {
+                                        "bg": "Местонахождение",
+                                        "en": "Location"
+                                    },
+                                    "pointNumber": "5.1",
+                                    "repeatable": true,
+                                    "readOnly": true,
+                                    "bindings": [
+                                        {
+                                            "nodeId": "locations.settlement",
+                                            "sourceId": "concession.placeSettlementNames"
+                                        },
+                                        {
+                                            "nodeId": "locations.municipality",
+                                            "sourceId": "concession.placeMunicipalityNames"
+                                        },
+                                        {
+                                            "nodeId": "locations.nutsCode",
+                                            "sourceId": "concession.placeNutsCodes"
+                                        }
+                                    ],
+                                    "children": [
+                                        {
+                                            "node": "locations.settlement"
+                                        },
+                                        {
+                                            "node": "locations.municipality"
+                                        },
+                                        {
+                                            "node": "locations.nutsCode"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "locationIdentifier"
+                            },
+                            {
+                                "node": "concessionObjectDescription"
+                            },
+                            {
+                                "section": {
+                                    "id": "5.3",
+                                    "label": {
+                                        "bg": "Концесионна територия",
+                                        "en": "Concession territory"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "concessionTerritoryDescription"
+                                        },
+                                        {
+                                            "node": "concessionTerritoryIdentifier"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "hasAccessories"
+                            },
+                            {
+                                "node": "accessoriesDescription"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "contract",
+            "label": {
+                "bg": "Концесионер и концесионен договор",
+                "en": "Concessionaire and concession contract"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "3-a",
+                        "label": {
+                            "bg": "VI. Концесионер",
+                            "en": "VI. Concessionaire"
+                        },
+                        "children": [
+                            {
+                                "section": {
+                                    "id": "6.1",
+                                    "label": {
+                                        "bg": "Данни за концесионера",
+                                        "en": "Concessionaire details"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "concessionaireName"
+                                        },
+                                        {
+                                            "node": "concessionaireEik"
+                                        },
+                                        {
+                                            "node": "concessionaireOtherRegistration"
+                                        },
+                                        {
+                                            "node": "concessionaireNationality"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "concessionaireIsSme"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "3-b",
+                        "label": {
+                            "bg": "VII. Концесионен договор",
+                            "en": "VII. Concession contract"
+                        },
+                        "children": [
+                            {
+                                "node": "contractSigningDate"
+                            },
+                            {
+                                "node": "contractEffectiveDate"
+                            },
+                            {
+                                "node": "contractNotEnteredIntoForce"
+                            },
+                            {
+                                "section": {
+                                    "id": "7.3",
+                                    "label": {
+                                        "bg": "Срок на концесията",
+                                        "en": "Concession term"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "concessionTermMonths"
+                                        },
+                                        {
+                                            "node": "concessionIsMigrated"
+                                        },
+                                        {
+                                            "node": "extensionType"
+                                        },
+                                        {
+                                            "node": "allowedExtensionsMonths"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "node": "concessionEndDate"
+                            },
+                            {
+                                "node": "concessionValue"
+                            },
+                            {
+                                "node": "hasConcessionRemuneration"
+                            },
+                            {
+                                "node": "hasGrantorPayments"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "parties",
+            "label": {
+                "bg": "Подизпълнители и трети лица",
+                "en": "Subcontractors and third parties"
+            },
+            "children": [
+                {
+                    "section": {
+                        "id": "4-a",
+                        "label": {
+                            "bg": "VIII. Подизпълнители",
+                            "en": "VIII. Subcontractors"
+                        },
+                        "children": [
+                            {
+                                "node": "usesSubcontractors"
+                            },
+                            {
+                                "node": "subcontractedSharePercent"
+                            },
+                            {
+                                "section": {
+                                    "id": "subcontractedActivities",
+                                    "label": {
+                                        "bg": "Видове дейности от предмета на концесията, които ще се изпълняват от подизпълнители",
+                                        "en": "Types of activities from the concession subject to be performed by subcontractors"
+                                    },
+                                    "pointNumber": "8.3",
+                                    "repeatable": true,
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "usesSubcontractors",
+                                            "absolute": false
+                                        },
+                                        "value": "yes"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "subcontractedActivities.description"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "section": {
+                        "id": "4-b",
+                        "label": {
+                            "bg": "IX. Трети лица",
+                            "en": "IX. Third parties"
+                        },
+                        "children": [
+                            {
+                                "node": "usesThirdPartyResources"
+                            },
+                            {
+                                "section": {
+                                    "id": "thirdParties",
+                                    "label": {
+                                        "bg": "Трето лице",
+                                        "en": "Third party"
+                                    },
+                                    "pointNumber": "9.2",
+                                    "repeatable": true,
+                                    "visibleWhen": {
+                                        "op": "eq",
+                                        "field": {
+                                            "id": "usesThirdPartyResources",
+                                            "absolute": false
+                                        },
+                                        "value": "yes"
+                                    },
+                                    "children": [
+                                        {
+                                            "node": "thirdParties.name"
+                                        },
+                                        {
+                                            "node": "thirdParties.resource"
+                                        },
+                                        {
+                                            "node": "thirdParties.jointLiability"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "rules": [
+        {
+            "ruleId": "exceptionGroundRequired",
+            "anchorNodeId": "exceptionSection1Item1",
+            "message": {
+                "bg": "Изберете поне едно основание по Раздел I от Приложение № 4 към чл. 26 от ЗК.",
+                "en": "Select at least one ground under Section I of Annex 4 to Art. 26 of the Concessions Act."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "exceptionSection1Item1",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "exceptionSection1Item2",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "exceptionSection1Item3",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "exceptionDefenceSecurity",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "exceptionServices",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "exceptionLottery",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "exceptionElectronicCommunications",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "exceptionControlledEntity",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "eq",
+                        "field": {
+                            "id": "exceptionPublicAuthoritiesCooperation",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "controlledEntityConditionsConfirmed",
+            "anchorNodeId": "similarControl",
+            "message": {
+                "bg": "При избор на Раздел I, т. 8 и трите кумулативни условия трябва да бъдат потвърдени.",
+                "en": "When Section I, item 8 is selected, all three cumulative conditions must be confirmed."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "exceptionControlledEntity",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "and",
+                        "operands": [
+                            {
+                                "op": "eq",
+                                "field": {
+                                    "id": "similarControl",
+                                    "absolute": false
+                                },
+                                "value": "true"
+                            },
+                            {
+                                "op": "eq",
+                                "field": {
+                                    "id": "activityOver80Percent",
+                                    "absolute": false
+                                },
+                                "value": "true"
+                            },
+                            {
+                                "op": "eq",
+                                "field": {
+                                    "id": "noDirectPrivateCapital",
+                                    "absolute": false
+                                },
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "publicAuthoritiesCooperationConditionsConfirmed",
+            "anchorNodeId": "publicAuthoritiesCooperation",
+            "message": {
+                "bg": "При избор на Раздел I, т. 9 и трите кумулативни условия трябва да бъдат потвърдени.",
+                "en": "When Section I, item 9 is selected, all three cumulative conditions must be confirmed."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "exceptionPublicAuthoritiesCooperation",
+                            "absolute": false
+                        },
+                        "value": "true"
+                    },
+                    {
+                        "op": "and",
+                        "operands": [
+                            {
+                                "op": "eq",
+                                "field": {
+                                    "id": "publicAuthoritiesCooperation",
+                                    "absolute": false
+                                },
+                                "value": "true"
+                            },
+                            {
+                                "op": "eq",
+                                "field": {
+                                    "id": "publicInterestOnly",
+                                    "absolute": false
+                                },
+                                "value": "true"
+                            },
+                            {
+                                "op": "eq",
+                                "field": {
+                                    "id": "marketActivityBelow20Percent",
+                                    "absolute": false
+                                },
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "subcontractedActivitiesRequired",
+            "anchorNodeId": "subcontractedActivities.description",
+            "message": {
+                "bg": "Въведете поне една дейност, изпълнявана от подизпълнители.",
+                "en": "Enter at least one activity performed by subcontractors."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "usesSubcontractors",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "compare",
+                        "term": {
+                            "fn": "count",
+                            "field": {
+                                "id": "subcontractedActivities.description",
+                                "absolute": true
+                            }
+                        },
+                        "cmp": ">=",
+                        "value": 1
+                    }
+                ]
+            }
+        },
+        {
+            "ruleId": "thirdPartiesRequired",
+            "anchorNodeId": "thirdParties.name",
+            "message": {
+                "bg": "Въведете поне едно трето лице.",
+                "en": "Enter at least one third party."
+            },
+            "mustHold": {
+                "op": "or",
+                "operands": [
+                    {
+                        "op": "ne",
+                        "field": {
+                            "id": "usesThirdPartyResources",
+                            "absolute": false
+                        },
+                        "value": "yes"
+                    },
+                    {
+                        "op": "compare",
+                        "term": {
+                            "fn": "count",
+                            "field": {
+                                "id": "thirdParties.name",
+                                "absolute": true
+                            }
+                        },
+                        "cmp": ">=",
+                        "value": 1
+                    }
+                ]
+            }
+        }
+    ]
+}

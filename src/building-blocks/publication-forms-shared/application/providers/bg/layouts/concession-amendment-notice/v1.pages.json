@@ -1,0 +1,24 @@
+{
+    "pages": [
+        {
+            "id": "page-1",
+            "sectionId": "grantor-and-concession",
+            "tabSectionIds": ["1", "2", "3"]
+        },
+        {
+            "id": "page-2",
+            "sectionId": "circumstances",
+            "tabSectionIds": []
+        },
+        {
+            "id": "page-3",
+            "sectionId": "contract-changes",
+            "tabSectionIds": ["5.1", "5.2", "5.3"]
+        },
+        {
+            "id": "page-4",
+            "sectionId": "additional-information",
+            "tabSectionIds": ["6", "7", "8"]
+        }
+    ]
+}
