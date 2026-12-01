@@ -1,0 +1,3250 @@
+{
+  "BT-01(c)-Procedure": {
+    "en": "Legal basis of the procedure (ELI - CELEX)",
+    "bg": "Правно основание на процедурата (ELI — CELEX)"
+  },
+  "BT-01(d)-Procedure": {
+    "en": "Legal basis of the procedure (description)",
+    "bg": "Правно основание на процедурата (описание)"
+  },
+  "BT-01(e)-Procedure": {
+    "en": "Legal basis",
+    "bg": "Правно основание"
+  },
+  "BT-01(f)-Procedure": {
+    "en": "Legal basis of the procedure without an identifier (description)",
+    "bg": "Правно основание на процедурата без идентификатор (описание)"
+  },
+  "BT-01-notice": {
+    "en": "Legal basis of the procedure",
+    "bg": "Правно основание на процедурата"
+  },
+  "BT-06-Lot": {
+    "en": "Aim of strategic procurement",
+    "bg": "Цел на стратегическите обществени поръчки"
+  },
+  "BT-09(a)-Procedure": {
+    "en": "Applicable cross-border law",
+    "bg": "Приложимо трансгранично право"
+  },
+  "BT-09(b)-Procedure": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-10-Procedure-Buyer": {
+    "en": "Activity of the contracting authority",
+    "bg": "Дейност на възлагащия орган"
+  },
+  "BT-105-Procedure": {
+    "en": "Type of procedure",
+    "bg": "Вид процедура"
+  },
+  "BT-11-Procedure-Buyer": {
+    "en": "Legal type of the buyer",
+    "bg": "Правна категория на купувача"
+  },
+  "BT-115-Lot": {
+    "en": "The procurement is covered by the Government Procurement Agreement (GPA)",
+    "bg": "Поръчката попада в приложното поле на Споразумението за държавните поръчки (СДП)"
+  },
+  "BT-122-Lot": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-123-Lot": {
+    "en": "An electronic auction is held at the following address",
+    "bg": "Електронен търг се провежда на следния адрес"
+  },
+  "BT-124-Lot": {
+    "en": "URL",
+    "bg": "URL"
+  },
+  "BT-125(i)-Lot": {
+    "en": "Identifier of the previous notice",
+    "bg": "Идентификатор на предишното обявление"
+  },
+  "BT-1251-Lot": {
+    "en": "Identifier of the part of the previous notice",
+    "bg": "Идентификатор на частта от предишното обявление"
+  },
+  "BT-1252-Procedure": {
+    "en": "Identifier of the previous procedure that justifies direct award",
+    "bg": "Идентификатор на предходната процедура, оправдаваща прякото възлагане"
+  },
+  "BT-13(d)-Lot": {
+    "en": "Deadline for requesting additional information",
+    "bg": "Краен срок за искане на допълнителна информация"
+  },
+  "BT-13(t)-Lot": {
+    "en": "Deadline for requesting additional information",
+    "bg": "Краен срок за искане на допълнителна информация"
+  },
+  "BT-130-Lot": {
+    "en": "Estimated date of dispatch of the invitations to submit tenders",
+    "bg": "Очаквана дата на изпращане на поканите за представяне на оферти"
+  },
+  "BT-131(d)-Lot": {
+    "en": "Deadline for receipt of tenders",
+    "bg": "Краен срок за получаване на оферти"
+  },
+  "BT-131(t)-Lot": {
+    "en": "Deadline for receipt of tenders",
+    "bg": "Краен срок за получаване на оферти"
+  },
+  "BT-1311(d)-Lot": {
+    "en": "Deadline for receipt of requests to participate",
+    "bg": "Краен срок за получаване на заявления за участие"
+  },
+  "BT-1311(t)-Lot": {
+    "en": "Deadline for receipt of requests to participate",
+    "bg": "Краен срок за получаване на заявления за участие"
+  },
+  "BT-135-Procedure": {
+    "en": "Other justification",
+    "bg": "Друга обосновка"
+  },
+  "BT-136-Procedure": {
+    "en": "Justification for direct award",
+    "bg": "Обосновка за пряко възлагане"
+  },
+  "BT-137-Lot": {
+    "en": "Lot",
+    "bg": "Обособена позиция"
+  },
+  "BT-137-LotsGroup": {
+    "en": "Group of lots",
+    "bg": "Група обособени позиции"
+  },
+  "BT-13713-LotResult": {
+    "en": "Result lot identifier",
+    "bg": "Резултат — идентификатор на обособена позиция"
+  },
+  "BT-13714-Tender": {
+    "en": "Identifier of lot or group of lots",
+    "bg": "Идентификатор на обособена позиция или група обособени позиции"
+  },
+  "BT-13716-notice": {
+    "en": "Section identifier",
+    "bg": "Идентификатор на раздела"
+  },
+  "BT-1375-Procedure": {
+    "en": "Lots included",
+    "bg": "Включени обособени позиции"
+  },
+  "BT-14-Lot": {
+    "en": "Access to certain procurement documents is restricted",
+    "bg": "Достъпът до някои документи за поръчката е ограничен"
+  },
+  "BT-140-notice": {
+    "en": "Main reason for change",
+    "bg": "Основна причина за промяната"
+  },
+  "BT-141(a)-notice": {
+    "en": "Description of changes",
+    "bg": "Описание на промените"
+  },
+  "BT-142-LotResult": {
+    "en": "Winner selection status",
+    "bg": "Статус на избора на победител"
+  },
+  "BT-144-LotResult": {
+    "en": "The reason why a winner was not chosen",
+    "bg": "Причината, поради която не е избран победител"
+  },
+  "BT-145-Contract": {
+    "en": "Date of the conclusion of the contract",
+    "bg": "Дата на сключване на договора"
+  },
+  "BT-1451-Contract": {
+    "en": "Date on which the winner was chosen",
+    "bg": "Дата, на която е избран победителят"
+  },
+  "BT-15-Lot": {
+    "en": "Address of the procurement documents",
+    "bg": "Адрес на документацията за обществената поръчка"
+  },
+  "BT-150-Contract": {
+    "en": "Identifier of the contract",
+    "bg": "Идентификатор на договора"
+  },
+  "BT-1501(c)-Contract": {
+    "en": "Identifier of the modified contract",
+    "bg": "Идентификатор на модифицирания договор"
+  },
+  "BT-1501(n)-Contract": {
+    "en": "Identifier of the previous contract award notice",
+    "bg": "Идентификатор на предишното уведомление за договор за възлагане"
+  },
+  "BT-1501(p)-Contract": {
+    "en": "Business entity identifier in the previous notice",
+    "bg": "Идентификатор на бизнес единицата в предишното уведомление"
+  },
+  "BT-151-Contract": {
+    "en": "Address of the contract",
+    "bg": "Адрес на договора"
+  },
+  "BT-16-Organization-Company": {
+    "en": "Department",
+    "bg": "Отдел"
+  },
+  "BT-16-Organization-TouchPoint": {
+    "en": "Department",
+    "bg": "Отдел"
+  },
+  "BT-160-Tender": {
+    "en": "Estimated revenue coming from the buyer who granted the concession",
+    "bg": "Прогнозни приходи от купувача, който е предоставил концесията"
+  },
+  "BT-161-NoticeResult": {
+    "en": "Value of all contracts awarded in this notice",
+    "bg": "Стойност на всички договори, възложени с това съобщение"
+  },
+  "BT-162-Tender": {
+    "en": "Estimated revenue coming from the users of the concession",
+    "bg": "Прогнозни приходи от ползвателите на концесията"
+  },
+  "BT-163-Tender": {
+    "en": "Method used for calculating the estimated value of the concession",
+    "bg": "Метод, използван за изчисляване на прогнозната стойност на концесията"
+  },
+  "BT-165-Organization-Company": {
+    "en": "Size of the economic operator",
+    "bg": "Размер на икономическия оператор"
+  },
+  "BT-17-Lot": {
+    "en": "Electronic submission",
+    "bg": "Електронно подаване"
+  },
+  "BT-171-Tender": {
+    "en": "Rank in the list of winners",
+    "bg": "Класиране в списъка на победителите"
+  },
+  "BT-1711-Tender": {
+    "en": "The tender was ranked",
+    "bg": "Офертата е била класирана"
+  },
+  "BT-18-Lot": {
+    "en": "Address for submission",
+    "bg": "Адрес за подаване"
+  },
+  "BT-19-Lot": {
+    "en": "Justification for why electronic submission is not possible",
+    "bg": "Обосновка защо електронното подаване не е възможно"
+  },
+  "BT-193-Tender": {
+    "en": "The tender is a variant",
+    "bg": "Офертата е вариант"
+  },
+  "BT-195(BT-1252)-Procedure": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-135)-Procedure": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-136)-Procedure": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-142)-LotResult": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-144)-LotResult": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-160)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-161)-NoticeResult": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-162)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-163)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-171)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-193)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-539)-Lot": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-539)-LotsGroup": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-540)-Lot": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-540)-LotsGroup": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-541)-Lot-Fixed": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-541)-Lot-Threshold": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-541)-Lot-Weight": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-541)-LotsGroup-Fixed": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-541)-LotsGroup-Threshold": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-541)-LotsGroup-Weight": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-5421)-Lot": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-5421)-LotsGroup": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-5422)-Lot": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-5422)-LotsGroup": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-5423)-Lot": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-5423)-LotsGroup": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-543)-Lot": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-543)-LotsGroup": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-553)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-554)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-555)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-635)-LotResult": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-636)-LotResult": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-712)-LotResult": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-720)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-730)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-731)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-733)-Lot": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-733)-LotsGroup": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-734)-Lot": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-734)-LotsGroup": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-759)-LotResult": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-760)-LotResult": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-773)-Tender": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-195(BT-88)-Procedure": {
+    "en": "Field to publish later",
+    "bg": "Поле за по-късно публикуване"
+  },
+  "BT-196(BT-1252)-Procedure": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-135)-Procedure": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-136)-Procedure": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-142)-LotResult": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-144)-LotResult": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-160)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-161)-NoticeResult": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-162)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-163)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-171)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-193)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-539)-Lot": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-539)-LotsGroup": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-540)-Lot": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-540)-LotsGroup": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-541)-Lot-Fixed": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-541)-Lot-Threshold": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-541)-Lot-Weight": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-541)-LotsGroup-Fixed": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-541)-LotsGroup-Threshold": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-541)-LotsGroup-Weight": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-5421)-Lot": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-5421)-LotsGroup": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-5422)-Lot": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-5422)-LotsGroup": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-5423)-Lot": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-5423)-LotsGroup": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-543)-Lot": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-543)-LotsGroup": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-553)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-554)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-555)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-635)-LotResult": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-636)-LotResult": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-712)-LotResult": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-720)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-730)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-731)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-733)-Lot": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-733)-LotsGroup": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-734)-Lot": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-734)-LotsGroup": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-759)-LotResult": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-760)-LotResult": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-773)-Tender": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-196(BT-88)-Procedure": {
+    "en": "Justification for publishing later",
+    "bg": "Основание за по-късното публикуване"
+  },
+  "BT-197(BT-1252)-Procedure": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-135)-Procedure": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-136)-Procedure": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-142)-LotResult": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-144)-LotResult": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-160)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-161)-NoticeResult": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-162)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-163)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-171)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-193)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-539)-Lot": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-539)-LotsGroup": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-540)-Lot": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-540)-LotsGroup": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-541)-Lot-Fixed": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-541)-Lot-Threshold": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-541)-Lot-Weight": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-541)-LotsGroup-Fixed": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-541)-LotsGroup-Threshold": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-541)-LotsGroup-Weight": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-5421)-Lot": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-5421)-LotsGroup": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-5422)-Lot": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-5422)-LotsGroup": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-5423)-Lot": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-5423)-LotsGroup": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-543)-Lot": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-543)-LotsGroup": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-553)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-554)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-555)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-635)-LotResult": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-636)-LotResult": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-712)-LotResult": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-720)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-730)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-731)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-733)-Lot": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-733)-LotsGroup": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-734)-Lot": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-734)-LotsGroup": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-759)-LotResult": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-760)-LotResult": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-773)-Tender": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-197(BT-88)-Procedure": {
+    "en": "Justification code",
+    "bg": "Код на основанието"
+  },
+  "BT-198(BT-1252)-Procedure": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-135)-Procedure": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-136)-Procedure": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-142)-LotResult": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-144)-LotResult": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-160)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-161)-NoticeResult": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-162)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-163)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-171)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-193)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-539)-Lot": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-539)-LotsGroup": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-540)-Lot": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-540)-LotsGroup": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-541)-Lot-Fixed": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-541)-Lot-Threshold": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-541)-Lot-Weight": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-541)-LotsGroup-Fixed": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-541)-LotsGroup-Threshold": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-541)-LotsGroup-Weight": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-5421)-Lot": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-5421)-LotsGroup": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-5422)-Lot": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-5422)-LotsGroup": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-5423)-Lot": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-5423)-LotsGroup": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-543)-Lot": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-543)-LotsGroup": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-553)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-554)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-555)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-635)-LotResult": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-636)-LotResult": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-712)-LotResult": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-720)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-730)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-731)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-733)-Lot": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-733)-LotsGroup": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-734)-Lot": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-734)-LotsGroup": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-759)-LotResult": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-760)-LotResult": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-773)-Tender": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-198(BT-88)-Procedure": {
+    "en": "Date of when this will be published",
+    "bg": "Дата, на която това ще бъде публикувано"
+  },
+  "BT-200-Contract": {
+    "en": "Reason for modification",
+    "bg": "Причина за изменението"
+  },
+  "BT-201-Contract": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-202-Contract": {
+    "en": "Description of modifications",
+    "bg": "Описание на измененията"
+  },
+  "BT-21-Lot": {
+    "en": "Title",
+    "bg": "Заглавие"
+  },
+  "BT-21-LotsGroup": {
+    "en": "Title",
+    "bg": "Заглавие"
+  },
+  "BT-21-Procedure": {
+    "en": "Title",
+    "bg": "Заглавие"
+  },
+  "BT-22-Lot": {
+    "en": "Internal identifier",
+    "bg": "Вътрешен идентификатор"
+  },
+  "BT-22-LotsGroup": {
+    "en": "Internal identifier",
+    "bg": "Вътрешен идентификатор"
+  },
+  "BT-22-Procedure": {
+    "en": "Internal identifier",
+    "bg": "Вътрешен идентификатор"
+  },
+  "BT-23-Lot": {
+    "en": "Main nature of the contract",
+    "bg": "Естество на поръчката"
+  },
+  "BT-23-Procedure": {
+    "en": "Main nature of the contract",
+    "bg": "Естество на поръчката"
+  },
+  "BT-24-Lot": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-24-LotsGroup": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-24-Procedure": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-25-Lot": {
+    "en": "Quantity",
+    "bg": "Количество"
+  },
+  "BT-26(a)-Lot": {
+    "en": "Classification type",
+    "bg": "Вид на класификацията"
+  },
+  "BT-26(a)-Procedure": {
+    "en": "Classification type",
+    "bg": "Вид на класификацията"
+  },
+  "BT-26(m)-Lot": {
+    "en": "Classification type",
+    "bg": "Вид на класификацията"
+  },
+  "BT-26(m)-Procedure": {
+    "en": "Classification type",
+    "bg": "Вид на класификацията"
+  },
+  "BT-262-Lot": {
+    "en": "Main classification",
+    "bg": "Основна класификация"
+  },
+  "BT-262-Procedure": {
+    "en": "Main classification",
+    "bg": "Основна класификация"
+  },
+  "BT-263-Lot": {
+    "en": "Additional classification",
+    "bg": "Допълнителна класификация"
+  },
+  "BT-263-Procedure": {
+    "en": "Additional classification",
+    "bg": "Допълнителна класификация"
+  },
+  "BT-27-Lot": {
+    "en": "Estimated value excluding VAT",
+    "bg": "Прогнозна стойност, без да се включва ДДС"
+  },
+  "BT-27-LotsGroup": {
+    "en": "Estimated value excluding VAT",
+    "bg": "Прогнозна стойност, без да се включва ДДС"
+  },
+  "BT-27-Procedure": {
+    "en": "Estimated value excluding VAT",
+    "bg": "Прогнозна стойност, без да се включва ДДС"
+  },
+  "BT-300-Lot": {
+    "en": "Additional information",
+    "bg": "Допълнителна информация"
+  },
+  "BT-300-LotsGroup": {
+    "en": "Additional information",
+    "bg": "Допълнителна информация"
+  },
+  "BT-300-Procedure": {
+    "en": "Additional information",
+    "bg": "Допълнителна информация"
+  },
+  "BT-31-Procedure": {
+    "en": "Maximum number of lots for which one tenderer can submit tenders",
+    "bg": "Максимален брой обособени позиции, за които един оферент може да подаде оферти"
+  },
+  "BT-3201-Tender": {
+    "en": "Tender identifier",
+    "bg": "Идентификатор на търга"
+  },
+  "BT-3202-Contract": {
+    "en": "Contract tender identifier",
+    "bg": "Идентификатор на офертата за поръчката"
+  },
+  "BT-33-Procedure": {
+    "en": "Maximum number of lots for which contracts can be awarded to one tenderer",
+    "bg": "Максимален брой обособени позиции, за които могат да бъдат възложени поръчки на един оферент"
+  },
+  "BT-330-Procedure": {
+    "en": "Group identifier",
+    "bg": "Идентификатор на група"
+  },
+  "BT-36-Lot": {
+    "en": "Duration",
+    "bg": "Срок"
+  },
+  "BT-36-Lot-Unit": {
+    "en": "Duration",
+    "bg": "Срок"
+  },
+  "BT-40-Lot": {
+    "en": "The criteria will be used to select the candidates to be invited for the second stage of the procedure",
+    "bg": "Критериите ще бъдат използвани за подбор на кандидатите, които да бъдат поканени за втория етап на процедурата"
+  },
+  "BT-44-Lot": {
+    "en": "Place receiving the prize",
+    "bg": "Място на получаване на наградата"
+  },
+  "BT-45-Lot": {
+    "en": "Additional information",
+    "bg": "Допълнителна информация"
+  },
+  "BT-50-Lot": {
+    "en": "Minimum number of candidates to be invited for the second stage of the procedure",
+    "bg": "Минимален брой кандидати, които да бъдат поканени за втория етап на процедурата"
+  },
+  "BT-500-Organization-Company": {
+    "en": "Official name",
+    "bg": "Официално наименование"
+  },
+  "BT-500-Organization-TouchPoint": {
+    "en": "Official name",
+    "bg": "Официално наименование"
+  },
+  "BT-500-UBO": {
+    "en": "Official name",
+    "bg": "Официално наименование"
+  },
+  "BT-501-Organization-Company": {
+    "en": "Registration number",
+    "bg": "Регистрационен номер"
+  },
+  "BT-5010-Lot": {
+    "en": "Identifier of EU funds",
+    "bg": "Идентификатор на средствата от ЕС"
+  },
+  "BT-5011-Contract": {
+    "en": "Identifier of EU funds",
+    "bg": "Идентификатор на средствата от ЕС"
+  },
+  "BT-502-Organization-Company": {
+    "en": "Contact point",
+    "bg": "Звено за контакт"
+  },
+  "BT-502-Organization-TouchPoint": {
+    "en": "Contact point",
+    "bg": "Звено за контакт"
+  },
+  "BT-503-Organization-Company": {
+    "en": "Telephone",
+    "bg": "Телефон"
+  },
+  "BT-503-Organization-TouchPoint": {
+    "en": "Telephone",
+    "bg": "Телефон"
+  },
+  "BT-503-UBO": {
+    "en": "Telephone",
+    "bg": "Телефон"
+  },
+  "BT-505-Organization-Company": {
+    "en": "Internet address",
+    "bg": "Интернет адрес"
+  },
+  "BT-505-Organization-TouchPoint": {
+    "en": "Internet address",
+    "bg": "Интернет адрес"
+  },
+  "BT-506-Organization-Company": {
+    "en": "Email",
+    "bg": "Електронна поща"
+  },
+  "BT-506-Organization-TouchPoint": {
+    "en": "Email",
+    "bg": "Електронна поща"
+  },
+  "BT-506-UBO": {
+    "en": "Email",
+    "bg": "Електронна поща"
+  },
+  "BT-507-Organization-Company": {
+    "en": "Country subdivision (NUTS)",
+    "bg": "Административно-териториална единица на държавата (NUTS)"
+  },
+  "BT-507-Organization-TouchPoint": {
+    "en": "Country subdivision (NUTS)",
+    "bg": "Административно-териториална единица на държавата (NUTS)"
+  },
+  "BT-507-UBO": {
+    "en": "Country subdivision (NUTS)",
+    "bg": "Административно-териториална единица на държавата (NUTS)"
+  },
+  "BT-5071-Lot": {
+    "en": "Country subdivision (NUTS)",
+    "bg": "Административно-териториална единица на държавата (NUTS)"
+  },
+  "BT-5071-Procedure": {
+    "en": "Country subdivision (NUTS)",
+    "bg": "Административно-териториална единица на държавата (NUTS)"
+  },
+  "BT-508-Procedure-Buyer": {
+    "en": "Buyer profile",
+    "bg": "Профил на купувача"
+  },
+  "BT-509-Organization-Company": {
+    "en": "Information exchange endpoint (URL)",
+    "bg": "Крайна точка за обмен на информация (URL)"
+  },
+  "BT-509-Organization-TouchPoint": {
+    "en": "Information exchange endpoint (URL)",
+    "bg": "Крайна точка за обмен на информация (URL)"
+  },
+  "BT-51-Lot": {
+    "en": "Maximum number of candidates to be invited for the second stage of the procedure",
+    "bg": "Максимален брой кандидати, които да бъдат поканени за втория етап на процедурата"
+  },
+  "BT-510(a)-Organization-Company": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-510(a)-Organization-TouchPoint": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-510(a)-UBO": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-510(b)-Organization-Company": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-510(b)-Organization-TouchPoint": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-510(b)-UBO": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-510(c)-Organization-Company": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-510(c)-Organization-TouchPoint": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-510(c)-UBO": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-5101(a)-Lot": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-5101(a)-Procedure": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-5101(b)-Lot": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-5101(b)-Procedure": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-5101(c)-Lot": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-5101(c)-Procedure": {
+    "en": "Postal address",
+    "bg": "Пощенски адрес"
+  },
+  "BT-512-Organization-Company": {
+    "en": "Postcode",
+    "bg": "Пощенски код"
+  },
+  "BT-512-Organization-TouchPoint": {
+    "en": "Postcode",
+    "bg": "Пощенски код"
+  },
+  "BT-512-UBO": {
+    "en": "Postcode",
+    "bg": "Пощенски код"
+  },
+  "BT-5121-Lot": {
+    "en": "Postcode",
+    "bg": "Пощенски код"
+  },
+  "BT-5121-Procedure": {
+    "en": "Postcode",
+    "bg": "Пощенски код"
+  },
+  "BT-513-Organization-Company": {
+    "en": "Town",
+    "bg": "Град"
+  },
+  "BT-513-Organization-TouchPoint": {
+    "en": "Town",
+    "bg": "Град"
+  },
+  "BT-513-UBO": {
+    "en": "Town",
+    "bg": "Град"
+  },
+  "BT-5131-Lot": {
+    "en": "Town",
+    "bg": "Град"
+  },
+  "BT-5131-Procedure": {
+    "en": "Town",
+    "bg": "Град"
+  },
+  "BT-514-Organization-Company": {
+    "en": "Country",
+    "bg": "Държава"
+  },
+  "BT-514-Organization-TouchPoint": {
+    "en": "Country",
+    "bg": "Държава"
+  },
+  "BT-514-UBO": {
+    "en": "Country",
+    "bg": "Държава"
+  },
+  "BT-5141-Lot": {
+    "en": "Country",
+    "bg": "Държава"
+  },
+  "BT-5141-Procedure": {
+    "en": "Country",
+    "bg": "Държава"
+  },
+  "BT-52-Lot": {
+    "en": "The procedure will take place in successive stages. At each stage, some participants may be eliminated",
+    "bg": "Процедурата ще бъде извършена на няколко последователни етапа. На всеки етап може да бъдат отстранени някои участници"
+  },
+  "BT-531-Lot": {
+    "en": "Additional nature of the contract",
+    "bg": "Допълнителен характер на поръчката"
+  },
+  "BT-531-Procedure": {
+    "en": "Additional nature of the contract",
+    "bg": "Допълнителен характер на поръчката"
+  },
+  "BT-536-Lot": {
+    "en": "Start date",
+    "bg": "Начална дата"
+  },
+  "BT-537-Lot": {
+    "en": "Duration end date",
+    "bg": "Крайна дата на продължителността"
+  },
+  "BT-538-Lot": {
+    "en": "Other duration",
+    "bg": "Друг срок"
+  },
+  "BT-539-Lot": {
+    "en": "Type",
+    "bg": "Вид"
+  },
+  "BT-539-LotsGroup": {
+    "en": "Type",
+    "bg": "Вид"
+  },
+  "BT-54-Lot": {
+    "en": "Description of the options",
+    "bg": "Описание на опциите"
+  },
+  "BT-540-Lot": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-540-LotsGroup": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-541-Lot-FixedNumber": {
+    "en": "Award criterion number",
+    "bg": "Число, свързано с критерия за възлагане"
+  },
+  "BT-541-Lot-ThresholdNumber": {
+    "en": "Award criterion number",
+    "bg": "Число, свързано с критерия за възлагане"
+  },
+  "BT-541-Lot-WeightNumber": {
+    "en": "Award criterion number",
+    "bg": "Число, свързано с критерия за възлагане"
+  },
+  "BT-541-LotsGroup-FixedNumber": {
+    "en": "Award criterion number",
+    "bg": "Число, свързано с критерия за възлагане"
+  },
+  "BT-541-LotsGroup-ThresholdNumber": {
+    "en": "Award criterion number",
+    "bg": "Число, свързано с критерия за възлагане"
+  },
+  "BT-541-LotsGroup-WeightNumber": {
+    "en": "Award criterion number",
+    "bg": "Число, свързано с критерия за възлагане"
+  },
+  "BT-5421-Lot": {
+    "en": "Number is a type of weight",
+    "bg": "Числото е вид тегло"
+  },
+  "BT-5421-LotsGroup": {
+    "en": "Number is a type of weight",
+    "bg": "Числото е вид тегло"
+  },
+  "BT-5422-Lot": {
+    "en": "Number is a fixed value",
+    "bg": "Числото е фиксирана величина"
+  },
+  "BT-5422-LotsGroup": {
+    "en": "Number is a fixed value",
+    "bg": "Числото е фиксирана величина"
+  },
+  "BT-5423-Lot": {
+    "en": "Number is a type of threshold",
+    "bg": "Числото е вид праг"
+  },
+  "BT-5423-LotsGroup": {
+    "en": "Number is a type of threshold",
+    "bg": "Числото е вид праг"
+  },
+  "BT-543-Lot": {
+    "en": "Description of the method to be used if weighting cannot be expressed by criteria",
+    "bg": "Описание на метода, който трябва да се използва, ако претеглянето не може да бъде изразено по критерии"
+  },
+  "BT-543-LotsGroup": {
+    "en": "Description of the method to be used if weighting cannot be expressed by criteria",
+    "bg": "Описание на метода, който трябва да се използва, ако претеглянето не може да бъде изразено по критерии"
+  },
+  "BT-553-Tender": {
+    "en": "Value of subcontracting",
+    "bg": "Стойност на частта от поръчката за подизпълнение"
+  },
+  "BT-554-Tender": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-555-Tender": {
+    "en": "Percentage of subcontracting",
+    "bg": "Процентен дял от поръчката за подизпълнение"
+  },
+  "BT-57-Lot": {
+    "en": "Other information about renewals",
+    "bg": "Друга информация за подновявания"
+  },
+  "BT-578-Lot": {
+    "en": "Security clearance is required",
+    "bg": "Изисква се разрешение за достъп до класифицирана информация"
+  },
+  "BT-58-Lot": {
+    "en": "Maximum renewals",
+    "bg": "Максимален брой подновявания"
+  },
+  "BT-60-Lot": {
+    "en": "The procurement is at least partially financed by European Union funds",
+    "bg": "Обществената поръчка е поне частично финансирана със средства на Европейския съюз"
+  },
+  "BT-610-Procedure-Buyer": {
+    "en": "Activity of the contracting entity",
+    "bg": "Дейност на възложителя"
+  },
+  "BT-6110-Contract": {
+    "en": "Further details of EU funds",
+    "bg": "Допълнителни подробности за средствата от ЕС"
+  },
+  "BT-6140-Lot": {
+    "en": "Further details of EU funds",
+    "bg": "Допълнителни подробности за средствата от ЕС"
+  },
+  "BT-615-Lot": {
+    "en": "Information about restricted documents is available at",
+    "bg": "Информация за документи с ограничен достъп може да бъде намерена на адрес"
+  },
+  "BT-625-Lot": {
+    "en": "Unit",
+    "bg": "Единица"
+  },
+  "BT-63-Lot": {
+    "en": "Variants",
+    "bg": "Варианти"
+  },
+  "BT-630(d)-Lot": {
+    "en": "Deadline for receipt of expressions of interest",
+    "bg": "Краен срок за получаване на заявления за изразяване на интерес"
+  },
+  "BT-630(t)-Lot": {
+    "en": "Deadline for receipt of expressions of interest",
+    "bg": "Краен срок за получаване на заявления за изразяване на интерес"
+  },
+  "BT-631-Lot": {
+    "en": "Estimated date of dispatch of the invitations to confirm interest",
+    "bg": "Очаквана дата на изпращане на поканите за потвърждаване на интерес"
+  },
+  "BT-632-Lot": {
+    "en": "Name",
+    "bg": "Наименование"
+  },
+  "BT-633-Organization": {
+    "en": "The organisation is a natural person",
+    "bg": "Организацията е физическо лице"
+  },
+  "BT-634-Lot": {
+    "en": "This lot will be relaunched",
+    "bg": "Тази обособена позиция ще бъде открита отново"
+  },
+  "BT-634-Procedure": {
+    "en": "This procedure will be relaunched",
+    "bg": "Тази процедура ще бъде открита отново"
+  },
+  "BT-635-LotResult": {
+    "en": "Number of buyer review requests",
+    "bg": "Преразглеждане от купувача (обжалване) — брой на исканията"
+  },
+  "BT-636-LotResult": {
+    "en": "Type of alleged irregularity",
+    "bg": "Вид на предполагаемите нередности"
+  },
+  "BT-644-Lot": {
+    "en": "Value of the prize",
+    "bg": "Стойност на наградата"
+  },
+  "BT-661-Lot": {
+    "en": "There is a maximum number of candidates to be invited for the second stage of the procedure",
+    "bg": "Има максимален брой на кандидатите, които трябва да бъдат поканени за втория етап на процедурата"
+  },
+  "BT-67(a)-Procedure": {
+    "en": "Code",
+    "bg": "Код"
+  },
+  "BT-67(b)-Procedure": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-681-Lot": {
+    "en": "Foreign Subsidies Regulation",
+    "bg": "Регламент за чуждестранните субсидии"
+  },
+  "BT-682-Tender": {
+    "en": "Foreign Subsidies Measures",
+    "bg": "Мерки за чуждестранни субсидии"
+  },
+  "BT-684-Lot": {
+    "en": "International Procurement Instrument measures are applicable",
+    "bg": "Приложими са мерки по Акта за международните обществени поръчки"
+  },
+  "BT-685-LotResult": {
+    "en": "Specific IPI measure",
+    "bg": "Специфична мярка IPI"
+  },
+  "BT-686-LotResult": {
+    "en": "Number of tender applications that fall under this IPI measure",
+    "bg": "Брой на заявките за участие, които попадат под тази мярка IPI"
+  },
+  "BT-687-LotResult": {
+    "en": "Exception to the application of the IPI measure",
+    "bg": "Изключение от прилагането на мярката IPI"
+  },
+  "BT-688-LotResult": {
+    "en": "Overriding reasons relating to the public interest",
+    "bg": "Преобладаващи причини, свързани с обществения интерес"
+  },
+  "BT-70-Lot": {
+    "en": "Conditions relating to the performance of the contract",
+    "bg": "Условия, свързани с изпълнението на договора"
+  },
+  "BT-706-UBO": {
+    "en": "Nationality of the owner",
+    "bg": "Националност на собственика"
+  },
+  "BT-707-Lot": {
+    "en": "Justification for restricting access to certain procurement documents",
+    "bg": "Обосновка за ограничаване на достъпа до определени документи за обществени поръчки"
+  },
+  "BT-708-Lot": {
+    "en": "Languages in which the procurement documents are officially available",
+    "bg": "Езици, на които документацията за обществената поръчка е официално достъпна"
+  },
+  "BT-71-Lot": {
+    "en": "Reserved participation",
+    "bg": "Запазено участие"
+  },
+  "BT-712(a)-LotResult": {
+    "en": "Number of complainants",
+    "bg": "Брой на жалбоподателите"
+  },
+  "BT-712(b)-LotResult": {
+    "en": "Number of complainants",
+    "bg": "Брой на жалбоподателите"
+  },
+  "BT-717-Lot": {
+    "en": "The procurement falls within the scope of the European Parliament and Council 2009/33/EC (Clean Vehicles Directive – CVD)",
+    "bg": "Поръчката е от обхвата на Директива 2009/33/ЕО на Европейския парламент и на Съвета (Директивата за чистите превозни средства — ДЧПС)"
+  },
+  "BT-718-notice": {
+    "en": "The procurement documents were changed on",
+    "bg": "Документацията за обществената поръчка е променена на"
+  },
+  "BT-719-notice": {
+    "en": "Change date of the procurement documents",
+    "bg": "Дата на промяната на документацията за поръчката"
+  },
+  "BT-720-Tender": {
+    "en": "Value of the tender",
+    "bg": "Стойност на офертата"
+  },
+  "BT-721-Contract": {
+    "en": "Title",
+    "bg": "Заглавие"
+  },
+  "BT-722-Contract": {
+    "en": "Name of EU-financed project or programme",
+    "bg": "Наименование на финансирания от ЕС проект или програма"
+  },
+  "BT-7220-Lot": {
+    "en": "EU funds programme",
+    "bg": "Средства от ЕС — програма"
+  },
+  "BT-723-LotResult": {
+    "en": "Category of vehicle",
+    "bg": "Категория на превозното средство"
+  },
+  "BT-726-Lot": {
+    "en": "This procurement is also suitable for small and medium-sized enterprises (SMEs)",
+    "bg": "Тази обществена поръчка е подходяща и за малки и средни предприятия (МСП)"
+  },
+  "BT-726-LotsGroup": {
+    "en": "This procurement is also suitable for small and medium-sized enterprises (SMEs)",
+    "bg": "Тази обществена поръчка е подходяща и за малки и средни предприятия (МСП)"
+  },
+  "BT-727-Lot": {
+    "en": "Other restrictions on the place of performance",
+    "bg": "Други ограничения за мястото на изпълнение"
+  },
+  "BT-727-Procedure": {
+    "en": "Other restrictions on the place of performance",
+    "bg": "Други ограничения за мястото на изпълнение"
+  },
+  "BT-728-Lot": {
+    "en": "Additional information",
+    "bg": "Допълнителна информация"
+  },
+  "BT-728-Procedure": {
+    "en": "Additional information",
+    "bg": "Допълнителна информация"
+  },
+  "BT-730-Tender": {
+    "en": "Subcontracting value is known",
+    "bg": "Стойността на частта от поръчката за подизпълнение е известна"
+  },
+  "BT-731-Tender": {
+    "en": "Subcontracting percentage is known",
+    "bg": "Процентният дял от поръчката за подизпълнение е известен"
+  },
+  "BT-732-Lot": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-733-Lot": {
+    "en": "Justification for not indicating the weighting of the award criteria",
+    "bg": "Обосновка за непосочване на тежестта на критериите за възлагане"
+  },
+  "BT-733-LotsGroup": {
+    "en": "Justification for not indicating the weighting of the award criteria",
+    "bg": "Обосновка за непосочване на тежестта на критериите за възлагане"
+  },
+  "BT-734-Lot": {
+    "en": "Name",
+    "bg": "Наименование"
+  },
+  "BT-734-LotsGroup": {
+    "en": "Name",
+    "bg": "Наименование"
+  },
+  "BT-735-Lot": {
+    "en": "The CVD legal basis to establish which category of procurement procedure applies",
+    "bg": "Правното основание по ДЧПС за определяне на приложимата категория на видовете поръчки"
+  },
+  "BT-735-LotResult": {
+    "en": "The CVD legal basis to establish which category of procurement procedure applies",
+    "bg": "Правното основание по ДЧПС за определяне на приложимата категория на видовете поръчки"
+  },
+  "BT-736-Lot": {
+    "en": "The execution of the contract must be performed within the framework of sheltered employment programmes",
+    "bg": "Изпълнението на договора трябва да се извършва в рамките на програми за създаване на защитени работни места"
+  },
+  "BT-737-Lot": {
+    "en": "Languages in which the procurement documents (or their parts) are unofficially available",
+    "bg": "Езици, на които документацията за обществената поръчка (или части от нея) са неофициално достъпни"
+  },
+  "BT-739-Organization-Company": {
+    "en": "Fax",
+    "bg": "Факс"
+  },
+  "BT-739-Organization-TouchPoint": {
+    "en": "Fax",
+    "bg": "Факс"
+  },
+  "BT-739-UBO": {
+    "en": "Fax",
+    "bg": "Факс"
+  },
+  "BT-740-Procedure-Buyer": {
+    "en": "The buyer is a contracting entity",
+    "bg": "Купувачът е възложител"
+  },
+  "BT-743-Lot": {
+    "en": "Electronic invoicing",
+    "bg": "Електронно фактуриране"
+  },
+  "BT-744-Lot": {
+    "en": "Advanced or qualified electronic signature or seal (as defined in Regulation (EU) No 910/2014) is required",
+    "bg": "Изисква се усъвършенстван или квалифициран електронен подпис или печат (съгласно определенията в Регламент (ЕС) № 910/2014)"
+  },
+  "BT-745-Lot": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-746-Organization": {
+    "en": "The winner is listed on a regulated market",
+    "bg": "Ценните книжа на победителя са допуснати до търговия на регулиран пазар"
+  },
+  "BT-75-Lot": {
+    "en": "Description of the financial guarantee",
+    "bg": "Описание на финансовата гаранция"
+  },
+  "BT-750-Lot": {
+    "en": "Description of selection criterion",
+    "bg": "Описание на критерия за подбор"
+  },
+  "BT-751-Lot": {
+    "en": "A guarantee is required",
+    "bg": "Изисква се гаранция"
+  },
+  "BT-752-Lot-ThresholdNumber": {
+    "en": "Selection criteria second stage invite number",
+    "bg": "Число, свързано с критериите за подбор за участие на втория етап"
+  },
+  "BT-752-Lot-WeightNumber": {
+    "en": "Selection criteria second stage invite number",
+    "bg": "Число, свързано с критериите за подбор за участие на втория етап"
+  },
+  "BT-7531-Lot": {
+    "en": "Number is a type of weight",
+    "bg": "Числото е вид тегло"
+  },
+  "BT-7532-Lot": {
+    "en": "Number is a type of threshold",
+    "bg": "Числото е вид праг"
+  },
+  "BT-754-Lot": {
+    "en": "The use of accessibility criteria for persons with disabilities in the technical specifications",
+    "bg": "Използването на критерии за достъпността за лицата с увреждания в техническите спецификации"
+  },
+  "BT-755-Lot": {
+    "en": "Justification",
+    "bg": "Обосновка"
+  },
+  "BT-758-notice": {
+    "en": "Version of the previous notice to be changed",
+    "bg": "Версия на предишното обявление, което трябва да бъде променено"
+  },
+  "BT-759-LotResult": {
+    "en": "Number of tenders or requests to participate received",
+    "bg": "Броят на получените оферти или заявления за участие"
+  },
+  "BT-76-Lot": {
+    "en": "Legal form that must be taken by a group of tenderers that is awarded a contract",
+    "bg": "Правна форма, която трябва да бъде приета от група оференти, на която е възложена поръчка"
+  },
+  "BT-760-LotResult": {
+    "en": "Type of received submissions",
+    "bg": "Вид на получените оферти или заявления"
+  },
+  "BT-761-Lot": {
+    "en": "A certain legal form must be taken by a group of tenderers that is awarded a contract",
+    "bg": "Групата оференти, на която се възлага поръчката, трябва да има определена правна форма"
+  },
+  "BT-762-notice": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-763-Procedure": {
+    "en": "The tenderer must submit tenders for all lots",
+    "bg": "Оферентът трябва да подаде оферти за всички обособени позиции"
+  },
+  "BT-767-Lot": {
+    "en": "An electronic auction is used",
+    "bg": "Използва се електронен търг"
+  },
+  "BT-768-Contract": {
+    "en": "The contract is awarded within a framework agreement",
+    "bg": "Поръчката е възложена по рамково споразумение"
+  },
+  "BT-769-Lot": {
+    "en": "Tenderers may submit more than one tender",
+    "bg": "Оферентите могат да представят повече от една оферта"
+  },
+  "BT-77-Lot": {
+    "en": "Financial arrangement",
+    "bg": "Финансово споразумение"
+  },
+  "BT-771-Lot": {
+    "en": "Tenderer-related information that can be supplemented after the submission deadline",
+    "bg": "Информация за оферента, която може да се добави след крайния срок за подаване"
+  },
+  "BT-772-Lot": {
+    "en": "Additional information",
+    "bg": "Допълнителна информация"
+  },
+  "BT-773-Tender": {
+    "en": "Subcontracting",
+    "bg": "Възлагане на подизпълнители"
+  },
+  "BT-774-Lot": {
+    "en": "Approach to reducing environmental impacts",
+    "bg": "Подход за намаляване на въздействието върху околната среда"
+  },
+  "BT-775-Lot": {
+    "en": "Social objective promoted",
+    "bg": "Социална цел, чието постигане се насърчава"
+  },
+  "BT-776-Lot": {
+    "en": "Innovation procurement",
+    "bg": "Обществени поръчки за иновации"
+  },
+  "BT-777-Lot": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-78-Lot": {
+    "en": "Deadline for obtaining security clearance",
+    "bg": "Краен срок за получаване на разрешение за достъп до класифицирана информация"
+  },
+  "BT-783-Review": {
+    "en": "Review request or decision",
+    "bg": "Искане или решение за преразглеждане (обжалване)"
+  },
+  "BT-784-Review": {
+    "en": "Review identifier",
+    "bg": "Идентификатор на преразглеждането (обжалването)"
+  },
+  "BT-785-Review": {
+    "en": "Review previous identifier",
+    "bg": "Идентификатор на предходното преразглеждане (обжалване)"
+  },
+  "BT-786-Review": {
+    "en": "Review notice section identifier",
+    "bg": "Идентификатор на разделите от обявлението, отнасящи се до преразглеждането (обжалването)"
+  },
+  "BT-787-Review": {
+    "en": "Review date",
+    "bg": "Дата на преразглеждането (обжалването)"
+  },
+  "BT-788-Review": {
+    "en": "Review title",
+    "bg": "Наименование на преразглеждането (обжалването)"
+  },
+  "BT-789-Review": {
+    "en": "Review description",
+    "bg": "Описание на преразглеждането (обжалването)"
+  },
+  "BT-79-Lot": {
+    "en": "The names and professional qualifications of the staff assigned to perform the contract must be given",
+    "bg": "Трябва да се посочат имената и професионалната квалификация на служителите, на които ще бъде възложено изпълнението на поръчката"
+  },
+  "BT-790-Review": {
+    "en": "Review decision type",
+    "bg": "Преразглеждане (обжалване) — вид решение"
+  },
+  "BT-791-Review": {
+    "en": "Review irregularity type",
+    "bg": "Преразглеждане (обжалване) — вид нередности"
+  },
+  "BT-792-Review": {
+    "en": "Review remedy type",
+    "bg": "Преразглеждане (обжалване) — вид корективни действия"
+  },
+  "BT-793-Review": {
+    "en": "Review remedy value",
+    "bg": "Преразглеждане (обжалване) — стойност на корективните действия"
+  },
+  "BT-794-Review": {
+    "en": "Review URL",
+    "bg": "Преразглеждане (обжалване) — URL адрес"
+  },
+  "BT-795-Review": {
+    "en": "Review request fee",
+    "bg": "Такса за искането за преразглеждане (обжалване)"
+  },
+  "BT-796-Review": {
+    "en": "Review request withdrawn",
+    "bg": "Оттеглено искане за преразглеждане (обжалване)"
+  },
+  "BT-797-Review": {
+    "en": "Date of review request withdrawal",
+    "bg": "Дата на оттегляне на искането за преразглеждане (обжалване)"
+  },
+  "BT-798-Review": {
+    "en": "Reasons for review request withdrawal",
+    "bg": "Причини за оттегляне на искането за преразглеждане (обжалване)"
+  },
+  "BT-799-ReviewBody": {
+    "en": "Review body type",
+    "bg": "Вид орган за преразглеждане (обжалване)"
+  },
+  "BT-801-Lot": {
+    "en": "A non-disclosure agreement is required",
+    "bg": "Изисква се споразумение за неразкриване на информация"
+  },
+  "BT-802-Lot": {
+    "en": "Additional information about the non-disclosure agreement",
+    "bg": "Допълнителна информация за споразумението за неразкриване на информация"
+  },
+  "BT-804-Review": {
+    "en": "Review technical identifier",
+    "bg": "Технически идентификатор за преглед"
+  },
+  "BT-805-Lot": {
+    "en": "Green Procurement Criteria",
+    "bg": "Критерии за екологосъобразна поръчка"
+  },
+  "BT-806-Procedure": {
+    "en": "Source of grounds for exclusion",
+    "bg": "Източник на основанията за изключване"
+  },
+  "BT-807-Review": {
+    "en": "Identifier of review body",
+    "bg": "Идентификатор на органа за преглед"
+  },
+  "BT-808-Review": {
+    "en": "Identifier of review applicant",
+    "bg": "Идентификатор на кандидата за преглед"
+  },
+  "BT-809-Lot": {
+    "en": "Selection criterion",
+    "bg": "Критерий за подбор"
+  },
+  "BT-810-Lot": {
+    "en": "EED applicable",
+    "bg": "EED приложимо"
+  },
+  "BT-811(a)-Lot": {
+    "en": "EED List (Basis)",
+    "bg": "EED списък (Basis)"
+  },
+  "BT-811(a)-LotResult": {
+    "en": "EED list",
+    "bg": "EED списък"
+  },
+  "BT-811(b)-Lot": {
+    "en": "EED List (Item)",
+    "bg": "EED списък (позиция)"
+  },
+  "BT-811(b)-LotResult": {
+    "en": "EED list",
+    "bg": "EED списък"
+  },
+  "BT-812-LotResult": {
+    "en": "Energy efficiency label",
+    "bg": "Етикет за енергийна ефективност"
+  },
+  "BT-813-LotResult": {
+    "en": "Energy efficiency consumption in kWh/year",
+    "bg": "Енергийно потребление в kWh/година"
+  },
+  "BT-814-LotResult": {
+    "en": "Energy savings in kWh/year",
+    "bg": "Енергийни спестявания в kWh/година"
+  },
+  "BT-815-LotResult": {
+    "en": "Energy efficiency quantity",
+    "bg": "Количество енергийна ефективност"
+  },
+  "BT-821-Lot": {
+    "en": "Source of selection criteria",
+    "bg": "Източник на критериите за подбор"
+  },
+  "BT-88-Procedure": {
+    "en": "Main features of the procedure",
+    "bg": "Основни характеристики на процедурата"
+  },
+  "BT-92-Lot": {
+    "en": "Electronic ordering will be used",
+    "bg": "Ще се използва електронно поръчване"
+  },
+  "BT-93-Lot": {
+    "en": "Electronic payment will be used",
+    "bg": "Ще се използва електронно плащане"
+  },
+  "BT-94-Lot": {
+    "en": "This is a recurrent procurement",
+    "bg": "Това е повтаряща се обществена поръчка"
+  },
+  "BT-95-Lot": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "BT-97-Lot": {
+    "en": "Languages in which tenders or requests to participate may be submitted",
+    "bg": "Езици, на които могат да се подават оферти или заявления за участие"
+  },
+  "BT-98-Lot": {
+    "en": "Duration during which the tender must remain valid",
+    "bg": "Продължителност, през която офертата трябва да остане валидна"
+  },
+  "BT-98-Lot-Unit": {
+    "en": "Duration during which the tender must remain valid",
+    "bg": "Продължителност, през която офертата трябва да остане валидна"
+  },
+  "BT-99-Lot": {
+    "en": "Information about review deadlines",
+    "bg": "Информация за крайните срокове за преразглеждане"
+  },
+  "GR-Buyer": {
+    "en": "Contracting party and service provider",
+    "bg": "Договаряща се страна и доставчик на услуги"
+  },
+  "GR-Change": {
+    "en": "Change",
+    "bg": "Промяна"
+  },
+  "GR-ChangeSections": {
+    "en": "Change",
+    "bg": "Промяна"
+  },
+  "GR-ChangedSectionIdentifiers": {
+    "en": "Section to which the change applies",
+    "bg": "Раздел, за който се отнася промяната"
+  },
+  "GR-Company": {
+    "en": "Organisation",
+    "bg": "Организация"
+  },
+  "GR-Company-Address": {
+    "en": "Address",
+    "bg": "Адрес"
+  },
+  "GR-Company-BuyerExclusive": {
+    "en": "Information related exclusively to the buyer",
+    "bg": "Информация, свързана изключително с купувача"
+  },
+  "GR-Company-Contact": {
+    "en": "Contact point",
+    "bg": "Точка за връзка"
+  },
+  "GR-Company-EconomicOperatorExclusive": {
+    "en": "Information related exclusively to the economic operator",
+    "bg": "Информация, свързана изключително с икономическия оператор"
+  },
+  "GR-Contract-Signatory": {
+    "en": "Contract signatory",
+    "bg": "Подписал на договора"
+  },
+  "GR-ContractModification": {
+    "en": "Modification",
+    "bg": "Изменение"
+  },
+  "GR-ContractModification-Modification": {
+    "en": "Contract modification",
+    "bg": "Изменение на договор"
+  },
+  "GR-ContractModification-ModificationReason": {
+    "en": "Reason for contract modification",
+    "bg": "Причина за изменението на договора"
+  },
+  "GR-ContractingAuthority": {
+    "en": "Contracting authority",
+    "bg": "Възлагащ орган"
+  },
+  "GR-ContractingAuthority-Buyer": {
+    "en": "Buyer",
+    "bg": "Купувач"
+  },
+  "GR-FSR": {
+    "en": "Applicability of the Foreign Subsidies Regulation",
+    "bg": "Приложимост на Регламента за чуждестранните субсидии"
+  },
+  "GR-FSR-Measures": {
+    "en": "Measures of Foreign Subsidies Regulation",
+    "bg": "Мерки по Регламента за чуждестранните субсидии"
+  },
+  "GR-Group-Composition-Reference": {
+    "en": "Lots belonging to the group",
+    "bg": "Лот, принадлежащ към групата"
+  },
+  "GR-LOTResult-IPI-Stats": {
+    "en": "Statistics about applied measures",
+    "bg": "Статистика за приложени мерки"
+  },
+  "GR-LateTendererInformation": {
+    "en": "Late tenderer information",
+    "bg": "Просрочена информация за оферента"
+  },
+  "GR-Lot": {
+    "en": "Lot",
+    "bg": "Обособена позиция"
+  },
+  "GR-Lot-AddInfo": {
+    "en": "Organisation providing additional information",
+    "bg": "Организация, предоставяща допълнителна информация"
+  },
+  "GR-Lot-Additional-Nature": {
+    "en": "Additional contract nature",
+    "bg": "Допълнителен вид договор"
+  },
+  "GR-Lot-AdditionalInformation": {
+    "en": "Additional information",
+    "bg": "Допълнителна информация"
+  },
+  "GR-Lot-AuctionTerms": {
+    "en": "Terms of the auction",
+    "bg": "Условия на търга"
+  },
+  "GR-Lot-AwardCriteria": {
+    "en": "Award criteria",
+    "bg": "Критерии за възлагане"
+  },
+  "GR-Lot-AwardCriteria-Criterion": {
+    "en": "Award criterion",
+    "bg": "Критерий за възлагане"
+  },
+  "GR-Lot-AwardCriteria-Criterion-Parameters": {
+    "en": "Award criteria parameters",
+    "bg": "Параметри на критериите за възлагане"
+  },
+  "GR-Lot-AwardCriteria-FixedCriterion-Parameter": {
+    "en": "Fixed value criterion",
+    "bg": "Критерий с фиксирана стойност"
+  },
+  "GR-Lot-AwardCriteria-ThresholdCriterion-Parameter": {
+    "en": "Threshold value criterion",
+    "bg": "Прагов критерий за стойност"
+  },
+  "GR-Lot-AwardCriteria-WeightCriterion-Parameter": {
+    "en": "Weight value criterion",
+    "bg": "Критерий с тегловна стойност"
+  },
+  "GR-Lot-Candidates": {
+    "en": "Candidates",
+    "bg": "Кандидати"
+  },
+  "GR-Lot-ContractExtension": {
+    "en": "Renewals and options",
+    "bg": "Продължавания и опции"
+  },
+  "GR-Lot-Deadline": {
+    "en": "Deadlines for review",
+    "bg": "Крайни срокове за преразглеждане (обжалване)"
+  },
+  "GR-Lot-Deadlines1": {
+    "en": "Deadlines",
+    "bg": "Крайни срокове"
+  },
+  "GR-Lot-Deadlines2": {
+    "en": "Deadlines for expression of interest",
+    "bg": "Срокове за изразяване на интерес"
+  },
+  "GR-Lot-Description": {
+    "en": "Description of the lot",
+    "bg": "Описание на обособената позиция"
+  },
+  "GR-Lot-DocProvider": {
+    "en": "Organisation providing documents",
+    "bg": "Организация, предоставяща документи"
+  },
+  "GR-Lot-DocsAllNonOfficialLanguages": {
+    "en": "Procurement documents in unofficial languages",
+    "bg": "Документи за обществени поръчки на неофициални езици"
+  },
+  "GR-Lot-DocsAllOfficialLanguages": {
+    "en": "Procurement documents in official languages",
+    "bg": "Документи за обществени поръчки на официални езици"
+  },
+  "GR-Lot-DocsNonOfficialLanguage": {
+    "en": "Procurement documents in unofficial language",
+    "bg": "Документи за обществени поръчки на неофициален език"
+  },
+  "GR-Lot-DocsOfficialLanguage": {
+    "en": "Procurement documents in official language",
+    "bg": "Документи за обществени поръчки на официален език"
+  },
+  "GR-Lot-EED": {
+    "en": "Information about EED applicability",
+    "bg": "Информация за приложимостта на EED"
+  },
+  "GR-Lot-EED-Asset": {
+    "en": "Details about the asset",
+    "bg": "Подробности за активите"
+  },
+  "GR-Lot-EED-Products": {
+    "en": "Information about EED assets to be procured",
+    "bg": "Информация за активите на EED, които трябва да бъдат закупени"
+  },
+  "GR-Lot-EInvoicing": {
+    "en": "eInvoicing",
+    "bg": "еФактуриране"
+  },
+  "GR-Lot-EUFunds": {
+    "en": "Use of EU funds",
+    "bg": "Използване на средства от ЕС"
+  },
+  "GR-Lot-EUFunds-Indicator": {
+    "en": "Use of EU financing",
+    "bg": "Използване на финансиране от ЕС"
+  },
+  "GR-Lot-ElectronicSignatureRequired": {
+    "en": "Electronic signature",
+    "bg": "Електронен подпис"
+  },
+  "GR-Lot-EmployLegis": {
+    "en": "Information about employment legislation",
+    "bg": "Информация за трудовото законодателство"
+  },
+  "GR-Lot-EnvironLegis": {
+    "en": "Information about environmental legislation",
+    "bg": "Информация за законодателството в областта на околната среда"
+  },
+  "GR-Lot-Environmental-Impact": {
+    "en": "Environmental impact of the procurement",
+    "bg": "Екологично въздействие от обществените поръчки"
+  },
+  "GR-Lot-ExecutionRequirements": {
+    "en": "Requirements for contract execution",
+    "bg": "Изисквания за изпълнение на договора"
+  },
+  "GR-Lot-FinancialGuarantee": {
+    "en": "Financial guarantee",
+    "bg": "Финансова гаранция"
+  },
+  "GR-Lot-FinancialTerms": {
+    "en": "Financial arrangement",
+    "bg": "Финансово споразумение"
+  },
+  "GR-Lot-FiscalLegis": {
+    "en": "Information about fiscal legislation",
+    "bg": "Информация за данъчното законодателство"
+  },
+  "GR-Lot-GpaAgreement": {
+    "en": "Government Procurement Agreement (GPA)",
+    "bg": "Споразумение за държавните поръчки (СДП)"
+  },
+  "GR-Lot-Green-Procurement": {
+    "en": "Details of the Green Procurement Criteria",
+    "bg": "Детайли за критериите за \"Зелени обществени поръчки\""
+  },
+  "GR-Lot-IPI": {
+    "en": "Information about IPI applicability",
+    "bg": "Информация относно приложимостта на IPI"
+  },
+  "GR-Lot-Innovation-Procurement": {
+    "en": "Innovative acquisition",
+    "bg": "Иновативно придобиване"
+  },
+  "GR-Lot-Mediator": {
+    "en": "Mediation organisation",
+    "bg": "Медиаторска организация"
+  },
+  "GR-Lot-PerformanceTerms": {
+    "en": "Terms of performance",
+    "bg": "Условия за изпълнение"
+  },
+  "GR-Lot-PlaceOfPerformance": {
+    "en": "Place of performance",
+    "bg": "Място на изпълнение"
+  },
+  "GR-Lot-PlannedDuration": {
+    "en": "Estimated duration",
+    "bg": "Планиран срок"
+  },
+  "GR-Lot-PostAwardProcess": {
+    "en": "Post award process",
+    "bg": "Процес след възлагането"
+  },
+  "GR-Lot-PreviousPlanning": {
+    "en": "Previous planning",
+    "bg": "Предишно планиране"
+  },
+  "GR-Lot-PrizeInformation": {
+    "en": "Information about prizes",
+    "bg": "Информация за награди"
+  },
+  "GR-Lot-Procedure": {
+    "en": "Procedure",
+    "bg": "Процедура"
+  },
+  "GR-Lot-ProcurementDocuments": {
+    "en": "Procurement documents",
+    "bg": "Документация за поръчката"
+  },
+  "GR-Lot-ProcurementType": {
+    "en": "Type of procurement",
+    "bg": "Вид обществена поръчка"
+  },
+  "GR-Lot-ProcurementType-Accessibility": {
+    "en": "Accessibility criteria",
+    "bg": "Критерии за достъпност"
+  },
+  "GR-Lot-ProcurementType-Strategic": {
+    "en": "Strategic procurement",
+    "bg": "Стратегическа поръчка"
+  },
+  "GR-Lot-Purpose": {
+    "en": "Purpose",
+    "bg": "Цел"
+  },
+  "GR-Lot-Requirements2SecurityClearance1": {
+    "en": "Requirements",
+    "bg": "Изисквания"
+  },
+  "GR-Lot-ReservedExecution": {
+    "en": "Reserved contract execution",
+    "bg": "Изпълнение на обществена поръчка със запазени права"
+  },
+  "GR-Lot-Review": {
+    "en": "Review",
+    "bg": "Преразглеждане (обжалване)"
+  },
+  "GR-Lot-ReviewInfo": {
+    "en": "Organisation providing review information",
+    "bg": "Организация, предоставяща информация относно преразглеждането (обжалването)"
+  },
+  "GR-Lot-ReviewOrg": {
+    "en": "Review organisation",
+    "bg": "Организация за преразглеждане (обжалване)"
+  },
+  "GR-Lot-Scope": {
+    "en": "Scope of the procurement",
+    "bg": "Обхват на поръчката"
+  },
+  "GR-Lot-Scope-AdditionalClassification": {
+    "en": "Additional classification",
+    "bg": "Допълнителна класификация"
+  },
+  "GR-Lot-Scope-MainClassification": {
+    "en": "Classification",
+    "bg": "Класификация"
+  },
+  "GR-Lot-SecurityClearance2": {
+    "en": "Security clearance",
+    "bg": "Разрешение за достъп до класифицирана информация"
+  },
+  "GR-Lot-SelectionCriteria": {
+    "en": "Selection criteria",
+    "bg": "Критерии за подбор"
+  },
+  "GR-Lot-SelectionCriteria-SecondStageInvite": {
+    "en": "Selection criteria for access to next stage",
+    "bg": "Критерии за подбор за достъп до следващия етап"
+  },
+  "GR-Lot-SelectionCriteria-SecondStageInvite-Threshold": {
+    "en": "Second stage threshold parameter",
+    "bg": "Прагов параметър на втория етап"
+  },
+  "GR-Lot-SelectionCriteria-SecondStageInvite-Weight": {
+    "en": "Second stage weight parameter",
+    "bg": "Тегловен параметър на втория етап"
+  },
+  "GR-Lot-SelectionCriteria-Source": {
+    "en": "Source for selection criteria",
+    "bg": "Източник за критериите за подбор"
+  },
+  "GR-Lot-Social-Objective": {
+    "en": "Social objective of the procurement",
+    "bg": "Социална цел на обществената поръчка"
+  },
+  "GR-Lot-SubmissionInfo": {
+    "en": "Submission info",
+    "bg": "Информация за подаването"
+  },
+  "GR-Lot-SubmissionLanguage": {
+    "en": "Submission language",
+    "bg": "Език за подаване"
+  },
+  "GR-Lot-SubmissionMethod": {
+    "en": "Submission method",
+    "bg": "Метод на подаване"
+  },
+  "GR-Lot-SubmissionTool": {
+    "en": "Ad hoc communication channel",
+    "bg": "Ad hoc канал за комуникация"
+  },
+  "GR-Lot-TenderEval": {
+    "en": "Organisation processing tenders",
+    "bg": "Организация, която обработва офертите"
+  },
+  "GR-Lot-TenderReceipt": {
+    "en": "Organisation receiving tenders",
+    "bg": "Организация, която получава офертите"
+  },
+  "GR-Lot-TenderValidity": {
+    "en": "Tender validity",
+    "bg": "Валидност на офертата"
+  },
+  "GR-Lot-TendererQualification": {
+    "en": "Information about late submission",
+    "bg": "Информация за закъсняло подаване"
+  },
+  "GR-Lot-TenderingTerms": {
+    "en": "Tendering terms",
+    "bg": "Тръжни условия"
+  },
+  "GR-Lot-TenderingTerms-CVD": {
+    "en": "Clean Vehicle Directive information",
+    "bg": "Информация за Директивата за чистите превозни средства"
+  },
+  "GR-Lot-TenderingTerms-CVD-type": {
+    "en": "Clean Vehicle Directive contract type",
+    "bg": "Тип договор съгласно Директивата за чистите превозни средства"
+  },
+  "GR-Lot-Variants": {
+    "en": "Variants",
+    "bg": "Варианти"
+  },
+  "GR-LotResult": {
+    "en": "Result",
+    "bg": "Резултат"
+  },
+  "GR-LotResult-1": {
+    "en": "Lot result identifiers",
+    "bg": "Идентификатори на резултата от партида"
+  },
+  "GR-LotResult-CVD": {
+    "en": "Clean Vehicle Directive information",
+    "bg": "Информация за Директивата за чистите превозни средства"
+  },
+  "GR-LotResult-CVD-Vehicles": {
+    "en": "Information about the assets",
+    "bg": "Информация за активите"
+  },
+  "GR-LotResult-CVD-Vehicles-Statistics": {
+    "en": "Statistics about vehicles",
+    "bg": "Статистика за превозни средства"
+  },
+  "GR-LotResult-Contract-Id-Ref": {
+    "en": "Contract following an award decision",
+    "bg": "Договор след вземане на решение за присъждане"
+  },
+  "GR-LotResult-EED": {
+    "en": "Information about the assets procured under EED",
+    "bg": "Информация за активите, закупени по EED"
+  },
+  "GR-LotResult-EED-AssetDetails": {
+    "en": "Detailed information about the asset",
+    "bg": "Подробна информация за активите"
+  },
+  "GR-LotResult-EED-AssetLabel": {
+    "en": "Energy efficiency label of the asset",
+    "bg": "Енергийна ефективност на актива"
+  },
+  "GR-LotResult-EED-AssetQuantity": {
+    "en": "Quantity of procured assets",
+    "bg": "Количество на закупените активи"
+  },
+  "GR-LotResult-EED-Consumption": {
+    "en": "Yearly energy consumption for the asset",
+    "bg": "Годишно потребление на енергия за актива"
+  },
+  "GR-LotResult-EED-EnergySavings": {
+    "en": "Yearly energy savings for the asset",
+    "bg": "Годишни енергийни спестявания за актива"
+  },
+  "GR-LotResult-EED-Information": {
+    "en": "EED information for the lot",
+    "bg": "EED информация за партида"
+  },
+  "GR-LotResult-Financing-Party": {
+    "en": "Financing organisation",
+    "bg": "Финансираща организация"
+  },
+  "GR-LotResult-IPI": {
+    "en": "Overall information about the IPI",
+    "bg": "Обща информация за IPI"
+  },
+  "GR-LotResult-IPI-Exception": {
+    "en": "Exception to the applied measure",
+    "bg": "Изключение от приложената мярка"
+  },
+  "GR-LotResult-IPI-Measure": {
+    "en": "Details about an applied measure",
+    "bg": "Подробности за приложена мярка"
+  },
+  "GR-LotResult-IPI-Measures": {
+    "en": "Information about all the applied measures",
+    "bg": "Информация за всички приложени мерки"
+  },
+  "GR-LotResult-Parties": {
+    "en": "Parties",
+    "bg": "Страни"
+  },
+  "GR-LotResult-Payer-Party": {
+    "en": "Paying organisation",
+    "bg": "Финансираща организация"
+  },
+  "GR-LotResult-ReceivedSubmissions": {
+    "en": "Received submissions statistics",
+    "bg": "Статистика за получените оферти или заявления"
+  },
+  "GR-LotResult-ReviewComplainants": {
+    "en": "Requests to review",
+    "bg": "Искания за преразглеждане (обжалване)"
+  },
+  "GR-LotResult-ReviewRequests": {
+    "en": "Statistics about review requests",
+    "bg": "Статистически данни за исканията за преразглеждане (обжалване)"
+  },
+  "GR-LotResult-Section": {
+    "en": "Results of lots",
+    "bg": "Резултати по обособените позиции"
+  },
+  "GR-LotResult-Tender-Id-Ref": {
+    "en": "Tender considered for the award decision",
+    "bg": "Предложение, взето предвид при вземане на решение за присъждане"
+  },
+  "GR-LotTender": {
+    "en": "Submitted tender",
+    "bg": "Подадена оферта"
+  },
+  "GR-LotTender-1": {
+    "en": "Tender identifiers",
+    "bg": "Идентификатори на търга"
+  },
+  "GR-LotTender-2": {
+    "en": "Tender concessions",
+    "bg": "Концесии на търга"
+  },
+  "GR-LotTender-Section": {
+    "en": "Tenders",
+    "bg": "Оферти"
+  },
+  "GR-LotTender-Subcontracting": {
+    "en": "Subcontracting",
+    "bg": "Използване на подизпълнители"
+  },
+  "GR-LotsGroup": {
+    "en": "Groups of lots",
+    "bg": "Групи обособени позиции"
+  },
+  "GR-LotsGroup-AdditionalInformation": {
+    "en": "Additional information",
+    "bg": "Допълнителна информация"
+  },
+  "GR-LotsGroup-AwardCriteria": {
+    "en": "Award criteria",
+    "bg": "Критерии за възлагане"
+  },
+  "GR-LotsGroup-AwardCriteria-Criterion": {
+    "en": "Award criteria",
+    "bg": "Критерии за възлагане"
+  },
+  "GR-LotsGroup-AwardCriteria-Criterion-Parameters": {
+    "en": "Award criteria parameters",
+    "bg": "Параметри на критериите за възлагане"
+  },
+  "GR-LotsGroup-AwardCriteria-FixedCriterion-Parameter": {
+    "en": "Fixed value criterion",
+    "bg": "Критерий с фиксирана стойност"
+  },
+  "GR-LotsGroup-AwardCriteria-ThresholdCriterion-Parameter": {
+    "en": "Threshold value criterion",
+    "bg": "Прагов критерий за стойност"
+  },
+  "GR-LotsGroup-AwardCriteria-WeightCriterion-Parameter": {
+    "en": "Weight value criterion",
+    "bg": "Критерий с тегловна стойност"
+  },
+  "GR-LotsGroup-Description": {
+    "en": "Description of the group of lots",
+    "bg": "Описание на групата обособени позиции"
+  },
+  "GR-LotsGroup-Purpose": {
+    "en": "Purpose",
+    "bg": "Цел"
+  },
+  "GR-LotsGroup-Scope": {
+    "en": "Scope of the procurement",
+    "bg": "Обхват на поръчката"
+  },
+  "GR-LotsGroup-TenderingTerms": {
+    "en": "Tendering terms",
+    "bg": "Тръжни условия"
+  },
+  "GR-Modification": {
+    "en": "Contract modification",
+    "bg": "Изменение на договор"
+  },
+  "GR-ModificationSectionsIdentifers": {
+    "en": "Section to be modified",
+    "bg": "Секция, която трябва да бъде променена"
+  },
+  "GR-Nda": {
+    "en": "Description of the NDA",
+    "bg": "Описание на споразумението за неразкриване на информация"
+  },
+  "GR-NoticeResult-Section": {
+    "en": "Result",
+    "bg": "Резултат"
+  },
+  "GR-Organisation-Identifier": {
+    "en": "Company's legal identifier",
+    "bg": "Идентификатор на правното лице на компанията"
+  },
+  "GR-Organisation-UBO-Reference": {
+    "en": "Ultimate beneficial owner",
+    "bg": "Крайният истински собственик"
+  },
+  "GR-Organisations": {
+    "en": "Organisations mentioned in the notice",
+    "bg": "Организации, посочени в обявлението"
+  },
+  "GR-Organisations-Section": {
+    "en": "Organisations",
+    "bg": "Организации"
+  },
+  "GR-Organisations-Subsection": {
+    "en": "Organisations",
+    "bg": "Организации"
+  },
+  "GR-Previous-Notice": {
+    "en": "Previous notice",
+    "bg": "Предишно обявление"
+  },
+  "GR-Procedure": {
+    "en": "Procedure",
+    "bg": "Процедура"
+  },
+  "GR-Procedure-Additional-Nature": {
+    "en": "Additional contract nature",
+    "bg": "Допълнителен вид договор"
+  },
+  "GR-Procedure-AdditionalInformation": {
+    "en": "Additional information",
+    "bg": "Допълнителна информация"
+  },
+  "GR-Procedure-CrossBorderLaw": {
+    "en": "Cross-border law",
+    "bg": "Презгранично право"
+  },
+  "GR-Procedure-Description": {
+    "en": "Description",
+    "bg": "Описание"
+  },
+  "GR-Procedure-DirectAward": {
+    "en": "Direct award",
+    "bg": "Пряко възлагане"
+  },
+  "GR-Procedure-ExclusionGrounds": {
+    "en": "Exclusion grounds",
+    "bg": "Основания за изключване"
+  },
+  "GR-Procedure-ExclusionGrounds-Source": {
+    "en": "Code of source for exclusion grounds",
+    "bg": "Код на източника за основания за изключване"
+  },
+  "GR-Procedure-GroupComposition": {
+    "en": "Composition of a group of lots",
+    "bg": "Състав на група обособени позиции"
+  },
+  "GR-Procedure-LocalLegalBasisNoID": {
+    "en": "Other legal basis without an identifier",
+    "bg": "Друго правно основание без идентификатор"
+  },
+  "GR-Procedure-LocalLegalBasisWithID": {
+    "en": "Other legal basis with an identifier",
+    "bg": "Друго правно основание с идентификатор"
+  },
+  "GR-Procedure-LotDistribution": {
+    "en": "Lot distribution",
+    "bg": "Разпределение на обособените позиции"
+  },
+  "GR-Procedure-MainLegalBasis": {
+    "en": "Legal basis",
+    "bg": "Правно основание"
+  },
+  "GR-Procedure-MaxLots": {
+    "en": "Maximum number of lots",
+    "bg": "Максимален брой обособени позиции"
+  },
+  "GR-Procedure-PlaceOfPerformance": {
+    "en": "Place of performance",
+    "bg": "Място на изпълнение"
+  },
+  "GR-Procedure-Procedure": {
+    "en": "Type of procedure",
+    "bg": "Вид процедура"
+  },
+  "GR-Procedure-Procedure-subsection": {
+    "en": "Details of procedure type",
+    "bg": "Детайли за типа процедура"
+  },
+  "GR-Procedure-Purpose": {
+    "en": "Purpose",
+    "bg": "Цел"
+  },
+  "GR-Procedure-SProvider": {
+    "en": "Service provider",
+    "bg": "Доставчик на услуги"
+  },
+  "GR-Procedure-Scope": {
+    "en": "Scope of the procurement",
+    "bg": "Обхват на поръчката"
+  },
+  "GR-Procedure-Scope-AdditionalClassification": {
+    "en": "Additional classification",
+    "bg": "Допълнителна класификация"
+  },
+  "GR-Procedure-Scope-MainClassification": {
+    "en": "Main classification",
+    "bg": "Основна класификация"
+  },
+  "GR-Procedure-TenderingTerms": {
+    "en": "Tendering terms",
+    "bg": "Тръжни условия"
+  },
+  "GR-Recurrence": {
+    "en": "Information about recurrence",
+    "bg": "Информация за повторяемост"
+  },
+  "GR-ReservedParticipation": {
+    "en": "Reserved procurement",
+    "bg": "Запазена обществена поръчка"
+  },
+  "GR-Result": {
+    "en": "Result of notice",
+    "bg": "Резултат от обявата"
+  },
+  "GR-Review": {
+    "en": "Review",
+    "bg": "Преразглеждане (обжалване)"
+  },
+  "GR-Review-AppealParty": {
+    "en": "Party that initiated the review request",
+    "bg": "Страна, която е инициирала искането за преразглеждане"
+  },
+  "GR-Review-AppealedItem": {
+    "en": "Appealed item",
+    "bg": "Обжалван елемент"
+  },
+  "GR-Review-Decision": {
+    "en": "Decision type",
+    "bg": "Тип решение"
+  },
+  "GR-Review-IrregularityType": {
+    "en": "Irregularity type",
+    "bg": "Тип нередност"
+  },
+  "GR-Review-Party": {
+    "en": "Party dealing with the review",
+    "bg": "Страна, която се занимава с преразглеждането"
+  },
+  "GR-Review-Remedy": {
+    "en": "Remedy type",
+    "bg": "Тип средство за защита"
+  },
+  "GR-Review-Status": {
+    "en": "Status of submitted review requests",
+    "bg": "Състояние на подадените искания за преразглеждане"
+  },
+  "GR-SettledContract": {
+    "en": "Settled contract",
+    "bg": "Сключен договор"
+  },
+  "GR-SettledContract-1": {
+    "en": "Contract",
+    "bg": "Договор"
+  },
+  "GR-SettledContract-2": {
+    "en": "EU funds in contract",
+    "bg": "ЕС фондове в договор"
+  },
+  "GR-SettledContract-Section": {
+    "en": "Contracts",
+    "bg": "Договори"
+  },
+  "GR-SettledContractTenderReference": {
+    "en": "Tender leading to the contract",
+    "bg": "Предложение, водещо до договора"
+  },
+  "GR-Subcontractor": {
+    "en": "Subcontractor",
+    "bg": "Подизпълнител"
+  },
+  "GR-Tender": {
+    "en": "Tender",
+    "bg": "Оферта"
+  },
+  "GR-Tenderer": {
+    "en": "Tendering parties",
+    "bg": "Участници в тръжната процедура"
+  },
+  "GR-Tenderer-Main-Contractor-Id": {
+    "en": "Main contractor",
+    "bg": "Главен изпълнител"
+  },
+  "GR-TenderingParty": {
+    "en": "Tendering party",
+    "bg": "Участник в тръжната процедура"
+  },
+  "GR-TenderingParty-Section": {
+    "en": "Tendering parties",
+    "bg": "Участници в тръжната процедура"
+  },
+  "GR-Touch-Point": {
+    "en": "Specific contact point",
+    "bg": "Конкретна точка за връзка"
+  },
+  "GR-TouchPoint-Address": {
+    "en": "Department address (if different from the main)",
+    "bg": "Адрес на отдела (ако е различен от основния)"
+  },
+  "GR-TouchPoint-Contact": {
+    "en": "Contact point of the department (if different from main)",
+    "bg": "Точка за връзка с отдела (ако е различна от основната)"
+  },
+  "GR-UBO": {
+    "en": "Beneficial owner",
+    "bg": "Действителен собственик"
+  },
+  "GR-UBO-Subsection": {
+    "en": "Beneficial owner",
+    "bg": "Действителен собственик"
+  },
+  "GR-UBO-Winner": {
+    "en": "Nationality of the winner's owner",
+    "bg": "Националност на собственика на победителя"
+  },
+  "GR-Unpublish-BT-1252-Procedure": {
+    "en": "ID of the previous procedure justifying direct award (published later)",
+    "bg": "Идентификатор на предишната процедура, обосноваваща прякото възлагане (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-135-Procedure": {
+    "en": "Description of direct award (published later)",
+    "bg": "Описание на прякото възлагане (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-136-Procedure": {
+    "en": "Direct award justification code (published later)",
+    "bg": "Код на обосновката за пряко възлагане (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-142": {
+    "en": "Winner selection status (published later)",
+    "bg": "Статус на избора на победител (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-144": {
+    "en": "The reason why a winner was not chosen (published later)",
+    "bg": "Причина, поради която не е избран победител (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-160": {
+    "en": "Estimated revenue from the buyer who granted the concession (published later)",
+    "bg": "Прогнозни приходи от купувача, който е възложил концесията (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-160-Tender": {
+    "en": "Estimated revenue from the buyer who granted the concession (published later)",
+    "bg": "Прогнозни приходи от купувача, който е възложил концесията (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-161": {
+    "en": "Value of all contracts awarded in this procedure (published later)",
+    "bg": "Стойност на всички поръчки, възложени по тази процедура (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-161-NoticeResult": {
+    "en": "Notice value (published later)",
+    "bg": "Стойност по обявлението (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-162": {
+    "en": "Estimated revenue coming from the users of the concession (published later)",
+    "bg": "Прогнозни приходи от ползвателите на концесията (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-162-Tender": {
+    "en": "Estimated revenue coming from the users of the concession (published later)",
+    "bg": "Прогнозни приходи от ползвателите на концесията (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-163": {
+    "en": "Method used for calculating the estimated value of the concession (published later)",
+    "bg": "Метод за изчисление на прогнозната стойност на концесията (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-163-Tender": {
+    "en": "Description of concession value (published later)",
+    "bg": "Описание на стойността на концесията (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-171-Tender": {
+    "en": "Rank of tender (published later)",
+    "bg": "Място на офертата в класирането (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-193": {
+    "en": "The tender is a variant (published later)",
+    "bg": "Офертата е вариант (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-539-Lot": {
+    "en": "Type (published later)",
+    "bg": "Вид (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-539-LotsGroup": {
+    "en": "Type (published later)",
+    "bg": "Вид (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-540-Lot": {
+    "en": "Description (published later)",
+    "bg": "Описание (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-540-LotsGroup": {
+    "en": "Description (published later)",
+    "bg": "Описание (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-541-Lot-FixedNumber": {
+    "en": "Fixed value criterion (published later)",
+    "bg": "Критерий с фиксирана стойност (публикува се по-късно)"
+  },
+  "GR-Unpublish-BT-541-Lot-ThresholdNumber": {
+    "en": "Threshold value criterion (published later)",
+    "bg": "Прагов критерий за стойност (публикува се по-късно)"
+  },
+  "GR-Unpublish-BT-541-Lot-WeightNumber": {
+    "en": "Weight value criterion (published later)",
+    "bg": "Критерий с тегловна стойност (публикува се по-късно)"
+  },
+  "GR-Unpublish-BT-541-LotsGroup-FixedNumber": {
+    "en": "Fixed value criterion (published later)",
+    "bg": "Критерий с фиксирана стойност (публикува се по-късно)"
+  },
+  "GR-Unpublish-BT-541-LotsGroup-ThresholdNumber": {
+    "en": "Threshold value criterion (published later)",
+    "bg": "Прагов критерий за стойност (публикува се по-късно)"
+  },
+  "GR-Unpublish-BT-541-LotsGroup-WeightNumber": {
+    "en": "Weight value criterion (published later)",
+    "bg": "Критерий с тегловна стойност (публикува се по-късно)"
+  },
+  "GR-Unpublish-BT-5421-Lot": {
+    "en": "Number is a type of weight (published later)",
+    "bg": "Числото е вид тегло (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-5421-LotsGroup": {
+    "en": "Number is a type of weight (published later)",
+    "bg": "Числото е вид тегло (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-5422-Lot": {
+    "en": "Number is a fixed value (published later)",
+    "bg": "Числото е фиксирана величина (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-5422-LotsGroup": {
+    "en": "Number is a fixed value (published later)",
+    "bg": "Числото е фиксирана величина (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-5423-Lot": {
+    "en": "Number is a type of threshold (published later)",
+    "bg": "Числото е вид праг (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-5423-LotsGroup": {
+    "en": "Number is a type of threshold (published later)",
+    "bg": "Числото е вид праг (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-543-Lot": {
+    "en": "Description of the method to be used if weighting cannot be expressed by criteria (published later)",
+    "bg": "Описание на метода, който трябва да се използва, ако претеглянето не може да бъде изразено по критерии (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-543-LotsGroup": {
+    "en": "Description of the method to be used if weighting cannot be expressed by criteria (published later)",
+    "bg": "Описание на метода, който трябва да се използва, ако претеглянето не може да бъде изразено по критерии (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-553": {
+    "en": "Value of subcontracting (published later)",
+    "bg": "Стойност на частта от поръчката за подизпълнение (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-554": {
+    "en": "Description (published later)",
+    "bg": "Описание (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-555": {
+    "en": "Percentage of subcontracting (published later)",
+    "bg": "Процентен дял от поръчката за подизпълнение (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-635-LotResult": {
+    "en": "Review request irregularity count (published later)",
+    "bg": "Брой на нередностите, посочени в искането за преразглеждане (обжалване) (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-636-LotResult": {
+    "en": "Review request irregularity type (published later)",
+    "bg": "Искане за преразглеждане (обжалване) — вид на нередностите (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-712": {
+    "en": "Number of complainants (published later)",
+    "bg": "Брой жалбоподатели (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-720": {
+    "en": "Value of the result (published later)",
+    "bg": "Стойност на резултата (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-720-Tender": {
+    "en": "Value of the result (published later)",
+    "bg": "Стойност на резултата (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-730": {
+    "en": "Subcontracting value is known (published later)",
+    "bg": "Стойността на частта от поръчката за подизпълнение е известна (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-731": {
+    "en": "Subcontracting percentage is known (published later)",
+    "bg": "Процентният дял от поръчката за подизпълнение е известен (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-733-Lot": {
+    "en": "Justification for not indicating the weighting of the award criteria (published later)",
+    "bg": "Обосновка за това, че не са посочени теглата на критериите за възлагане (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-733-LotsGroup": {
+    "en": "Justification for not indicating the weighting of the award criteria (published later)",
+    "bg": "Обосновка за това, че не са посочени теглата на критериите за възлагане (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-734-Lot": {
+    "en": "Name (published later)",
+    "bg": "Наименование (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-734-LotsGroup": {
+    "en": "Name (published later)",
+    "bg": "Наименование (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-759": {
+    "en": "Number of tenders or requests to participate received (published later)",
+    "bg": "Брой на получените оферти или заявления за участие (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-760": {
+    "en": "Type of received submissions (published later)",
+    "bg": "Вид на получените оферти или заявления (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-773": {
+    "en": "Subcontracting (published later)",
+    "bg": "Използване на подизпълнители (по-късно публикуване)"
+  },
+  "GR-Unpublish-BT-88-Procedure": {
+    "en": "Description of the procedure (published later)",
+    "bg": "Описание на процедурата (по-късно публикуване)"
+  },
+  "GR-Winner": {
+    "en": "Winner",
+    "bg": "Победител"
+  },
+  "OPP-050-Organization": {
+    "en": "Group leader",
+    "bg": "Водач на група"
+  },
+  "OPP-090-Procedure": {
+    "en": "Previous notice",
+    "bg": "Предишно обявление"
+  },
+  "OPT-030-Procedure-SProvider": {
+    "en": "Provided service type",
+    "bg": "Вид на предоставяната услуга"
+  },
+  "OPT-060-Lot": {
+    "en": "Execution requirement code",
+    "bg": "Код на изискването за изпълнение"
+  },
+  "OPT-080-LotResult": {
+    "en": "EED consumption metric",
+    "bg": "EED потребителски метрик"
+  },
+  "OPT-081-LotResult": {
+    "en": "EED savings metric",
+    "bg": "EED спестяване метрик"
+  },
+  "OPT-100-Contract": {
+    "en": "Notice that created the framework agreement",
+    "bg": "Уведомление, което създаде рамковото споразумение"
+  },
+  "OPT-110-Lot-FiscalLegis": {
+    "en": "Web address of tax legislation",
+    "bg": "Уеб адрес на данъчното законодателство"
+  },
+  "OPT-111-Lot-FiscalLegis": {
+    "en": "Tax legislation document ID",
+    "bg": "Идентификационен номер на данъчното законодателство"
+  },
+  "OPT-112-Lot-EnvironLegis": {
+    "en": "Environmental legislation document ID",
+    "bg": "Идентификационен номер на законодателството за околната среда"
+  },
+  "OPT-113-Lot-EmployLegis": {
+    "en": "Employment legislation document ID",
+    "bg": "Идентификационен номер на законодателството за труда"
+  },
+  "OPT-120-Lot-EnvironLegis": {
+    "en": "Web address of environmental legislation",
+    "bg": "Уеб адрес на законодателството за околната среда"
+  },
+  "OPT-130-Lot-EmployLegis": {
+    "en": "Web address of employment legislation",
+    "bg": "Уеб адрес на трудовото законодателство"
+  },
+  "OPT-140-Lot": {
+    "en": "Procurement documents ID",
+    "bg": "Идентификационен номер на документите за обществени поръчки"
+  },
+  "OPT-155-LotResult": {
+    "en": "Vehicle type",
+    "bg": "Тип превозно средство"
+  },
+  "OPT-156-LotResult": {
+    "en": "Number of vehicles",
+    "bg": "Брой на превозните средства"
+  },
+  "OPT-160-UBO": {
+    "en": "Ultimate beneficial owner",
+    "bg": "Крайният ползващ от ползите собственик"
+  },
+  "OPT-170-Tenderer": {
+    "en": "Leader of tendering party",
+    "bg": "Ръководител на участника в тръжната процедура"
+  },
+  "OPT-200-Organization-Company": {
+    "en": "Organisation technical ID (ORG-XXX)",
+    "bg": "Технически идентификатор на организацията (ORG-XXX)"
+  },
+  "OPT-201-Organization-TouchPoint": {
+    "en": "Touch point technical ID (TPO-XXX)",
+    "bg": "Технически идентификатор на контактната точка (TPO-XXX)"
+  },
+  "OPT-202-UBO": {
+    "en": "UBO technical ID (UBO-XXX)",
+    "bg": "Технически идентификатор на крайния ползващ от ползите собственик (UBO-XXX)"
+  },
+  "OPT-210-Tenderer": {
+    "en": "Tendering party technical ID (TPA-XXX)",
+    "bg": "Технически идентификатор на страната по обществената поръчка (TPA-XXX)"
+  },
+  "OPT-211-Tenderer": {
+    "en": "Name of the tendering party",
+    "bg": "Име на страната по обществената поръчка"
+  },
+  "OPT-300-Contract-Signatory": {
+    "en": "Organisation signing the contract",
+    "bg": "Организация, която подписва договора"
+  },
+  "OPT-300-Procedure-Buyer": {
+    "en": "Buyer",
+    "bg": "Купувач"
+  },
+  "OPT-300-Procedure-SProvider": {
+    "en": "Procurement service provider",
+    "bg": "Доставчик на услуги в областта на обществените поръчки"
+  },
+  "OPT-300-Tenderer": {
+    "en": "Tenderer",
+    "bg": "Оферент"
+  },
+  "OPT-301-Lot-AddInfo": {
+    "en": "Organisation providing additional information about the procurement procedure",
+    "bg": "Организация, която предоставя допълнителна информация за процедурата за възлагане"
+  },
+  "OPT-301-Lot-DocProvider": {
+    "en": "Organisation providing offline access to the procurement documents",
+    "bg": "Организация, която предоставя достъп до документацията за поръчката без връзка с интернет"
+  },
+  "OPT-301-Lot-EmployLegis": {
+    "en": "Organisation providing information concerning the general regulatory framework for employment protection and working conditions applicable in the place where the contract is to be performed",
+    "bg": "Организация, която предоставя информация за общата нормативна уредба за защитата на заетостта и условията на труд, приложима на мястото, където ще се изпълнява поръчката"
+  },
+  "OPT-301-Lot-EnvironLegis": {
+    "en": "Organisation providing information concerning the general regulatory framework for environmental protection applicable in the place where the contract is to be performed",
+    "bg": "Организация, която предоставя информация за общата нормативна уредба за опазването на околната среда, приложима на мястото, където ще се изпълнява поръчката"
+  },
+  "OPT-301-Lot-FiscalLegis": {
+    "en": "Organisation providing information concerning the general regulatory framework for taxes applicable in the place where the contract is to be performed",
+    "bg": "Организация, която предоставя информация за общата нормативна уредба за данъците, приложима на мястото, където ще се изпълнява поръчката"
+  },
+  "OPT-301-Lot-Mediator": {
+    "en": "Mediation organisation",
+    "bg": "Медиаторска организация"
+  },
+  "OPT-301-Lot-ReviewInfo": {
+    "en": "Organisation providing more information on the review procedures",
+    "bg": "Организация, предоставяща повече информация за процедурите за преглед (обжалване)"
+  },
+  "OPT-301-Lot-ReviewOrg": {
+    "en": "Review organisation",
+    "bg": "Oрганизация, отговаряща за преразглеждането (обжалването)"
+  },
+  "OPT-301-Lot-TenderEval": {
+    "en": "Organisation processing tenders",
+    "bg": "Организация, която обработва офертите"
+  },
+  "OPT-301-Lot-TenderReceipt": {
+    "en": "Organisation receiving tenders",
+    "bg": "Организация, която получава офертите"
+  },
+  "OPT-301-LotResult-Financing": {
+    "en": "Organisation whose budget is used to pay for the contract",
+    "bg": "Организация, чийто бюджет се използва за плащане за поръчката"
+  },
+  "OPT-301-LotResult-Paying": {
+    "en": "Organisation executing the payment",
+    "bg": "Организация, която извършва плащането"
+  },
+  "OPT-301-Tenderer-MainCont": {
+    "en": "Main contractor to subcontractor",
+    "bg": "Главен изпълнител към подизпълнител"
+  },
+  "OPT-301-Tenderer-SubCont": {
+    "en": "Subcontractor",
+    "bg": "Подизпълнител"
+  },
+  "OPT-302-Organization": {
+    "en": "Organisation filling this role",
+    "bg": "Организация, която изпълнява тази роля"
+  },
+  "OPT-310-Tender": {
+    "en": "Tendering party",
+    "bg": "Сторона по обществената поръчка"
+  },
+  "OPT-315-LotResult": {
+    "en": "Reference to the contract",
+    "bg": "Справка за договора"
+  },
+  "OPT-316-Contract": {
+    "en": "Technical ID of the contract",
+    "bg": "Технически идентификатор на договора"
+  },
+  "OPT-320-LotResult": {
+    "en": "Technical ID of a received tender",
+    "bg": "Технически идентификатор на получената оферта"
+  },
+  "OPT-321-Tender": {
+    "en": "Technical ID of the tender",
+    "bg": "Технически идентификатор на офертата"
+  },
+  "OPT-322-LotResult": {
+    "en": "Technical ID of the lot result (RES-XXX)",
+    "bg": "Технически идентификатор на резултата от партидата (RES-XXX)"
+  }
+}
